@@ -340,7 +340,11 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const { html: tocHtml, toc } = withToc(post.content);
   const parts = splitForCta(tocHtml);
   const faq = extractFaq(post.content);
-  const author = post.author || 'María Fer Calderón';
+  // Autoría consistente (CLAUDE.md §5, E-E-A-T): artículos guardados con autor
+  // vacío o con la marca ("Ferova", "Ferova Agency") se firman a nombre de María
+  // Fernanda; un Person llamado como una empresa confunde a Google y a los LLM.
+  const author = !post.author || /ferova/i.test(post.author) ? 'María Fernanda Calderón' : post.author;
+  const aboutPath = en ? '/en/about-me' : '/sobre-nosotros';
   const published = post.published_at || post.created_at;
   const articleLd = {
     '@context': 'https://schema.org',
@@ -355,7 +359,14 @@ const BlogPost = ({ lang = 'es' }: Props) => {
       ...(post.cover_image ? [{ '@type': 'ImageObject', url: post.cover_image, caption: post.title }] : []),
       ...inlineImages(post.content).map((src) => ({ '@type': 'ImageObject', url: src })),
     ],
-    author: { '@type': 'Person', name: author, url: `${SITE_ORIGIN}${en ? '/en/about-me' : '/sobre-nosotros'}` },
+    author: {
+      '@type': 'Person',
+      name: author,
+      url: `${SITE_ORIGIN}${aboutPath}`,
+      ...(author === 'María Fernanda Calderón'
+        ? { jobTitle: 'Fractional SEO', worksFor: { '@type': 'Organization', name: 'Ferova' }, sameAs: ['https://www.linkedin.com/in/maria-fer-calderon'] }
+        : {}),
+    },
     publisher: { '@type': 'Organization', name: 'Ferova', url: SITE_ORIGIN },
     isPartOf: { '@type': 'Blog', '@id': `${blogUrl}#blog`, url: blogUrl },
     wordCount: wordCount(post.content),
@@ -432,6 +443,20 @@ const BlogPost = ({ lang = 'es' }: Props) => {
               ) : (
                 <article className="prose-blog article-body" dangerouslySetInnerHTML={{ __html: tocHtml }} />
               )}
+              {author === 'María Fernanda Calderón' ? (
+                <section aria-label={en ? 'About the author' : 'Sobre la autora'} className="panel-card mt-14">
+                  <p className="text-xs uppercase tracking-[.16em]" style={{ fontFamily: '"IBM Plex Mono", ui-monospace, monospace' }}>{en ? 'Written by' : 'Escrito por'}</p>
+                  <p className="mt-2 text-xl font-semibold" style={{ fontFamily: 'Poppins, system-ui, sans-serif' }}>María Fernanda Calderón</p>
+                  <p className="fx-muted mt-3 leading-relaxed">
+                    {en
+                      ? 'Senior technical SEO consultant and Fractional SEO at Ferova. She joins agencies as flexible capacity, by task, by the hour or monthly, under white label when the agency needs it.'
+                      : 'Consultora de SEO técnico senior y Fractional SEO en Ferova. Se suma a agencias como capacidad flexible, por tarea, por horas o por mes, bajo marca blanca si la agencia lo necesita.'}
+                  </p>
+                  <Link to={aboutPath} className="fx-text-link mt-4 inline-flex items-center gap-1 font-semibold underline underline-offset-2">
+                    {en ? 'About María Fernanda' : 'Conoce a María Fernanda'} <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                  </Link>
+                </section>
+              ) : null}
               <nav aria-labelledby="servicios-relacionados" className="mt-14 border-t border-[#e7e4f0] pt-10">
                 <h2 id="servicios-relacionados" className="text-2xl">{en ? 'Related services' : 'Servicios relacionados'}</h2>
                 <ul className="mt-6 grid gap-4 sm:grid-cols-3">

@@ -165,7 +165,7 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
           <div className="relative grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
             <div className="offset-visual">
               <figure className="portrait-card m-0">
-                <img src={mafeHero} alt={`Maria Fer Calderón — ${t.linkedinRole}, Ferova Agency`} width={1536} height={1024} loading="lazy" />
+                <img src={mafeHero} alt={`Maria Fer Calderón — ${t.linkedinRole}, Ferova`} width={1200} height={800} loading="lazy" />
                 <figcaption>Bogotá, Colombia · Ferova Agency</figcaption>
               </figure>
             </div>
