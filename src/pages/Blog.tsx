@@ -1,3 +1,4 @@
+import { isRedirectedPath } from '@/lib/redirected-paths';
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Header from '@/components/layout/Header';
@@ -65,11 +66,11 @@ const Blog = ({ lang = 'es' }: Props) => {
           .limit(50);
 
         if (data && data.length > 0) {
-          setDbPosts(data.map((p) => ({
+          setDbPosts(data.filter((p) => !isRedirectedPath(`${lang === 'en' ? '/en' : ''}/blog/${p.slug}`)).map((p) => ({
             slug: p.slug,
             title: p.title,
             excerpt: p.excerpt || '',
-            author: p.author || 'Ferova Agency',
+            author: !p.author || /ferova/i.test(p.author) ? 'María Fernanda Calderón' : p.author,
             date: new Date(p.created_at).toLocaleDateString(lang === 'pt' ? 'pt-BR' : lang === 'en' ? 'en-US' : 'es-ES', { day: 'numeric', month: 'short', year: 'numeric' }),
             readTime: estimateReadTime(p.content || ''),
             category: p.category || 'General',

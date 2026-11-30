@@ -2,6 +2,36 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/costo-sitio-web-profesional-colombia-2",
+      "destination": "/blog/costo-sitio-web-profesional-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/costo-sitio-web-profesional-colombia-2",
+      "destination": "/en/blog/costo-sitio-web-profesional-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ecommerce-seo-expert",
+      "destination": "/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ecommerce-seo-expert",
+      "destination": "/en/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo",
+      "destination": "/en/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/cuanto-cuesta-un-experto-seo-ecommerce",
+      "destination": "/en/blog/ecommerce-seo-expert-costs",
+      "permanent": true
+    },
+    {
       "source": "/pt",
       "destination": "/",
       "permanent": true
