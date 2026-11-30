@@ -72,7 +72,7 @@ export const HOME: Record<Lang, HomeContent> = {
     seoDesc:
       "Encontramos qué está frenando tu empresa y construimos la estrategia, el SEO, la tecnología y la IA que necesita. Especialistas en SEO y GEO para ecommerce en LATAM, Miami y España.",
     hero: {
-      badge: "Ferova Agency · Estrategia, SEO, Tecnología e IA",
+      badge: "Ferova · Estrategia, SEO, Tecnología e IA",
       h1: "Hacemos crecer empresas.",
       sub: "Entendemos primero tu negocio. Después construimos la estrategia, la tecnología y la inteligencia que realmente necesita para crecer.",
       specialization: "Especialistas en SEO y GEO para ecommerce.",
@@ -153,7 +153,7 @@ export const HOME: Record<Lang, HomeContent> = {
     seoDesc:
       "We find what's holding your business back and build the strategy, SEO, technology and AI it needs. Specialists in SEO and GEO for e-commerce in LATAM, Miami and Spain.",
     hero: {
-      badge: "Ferova Agency · Strategy, SEO, Technology & AI",
+      badge: "Ferova · Strategy, SEO, Technology & AI",
       h1: "We grow businesses.",
       sub: "We understand your business first. Then we build the strategy, technology and intelligence it actually needs to grow.",
       specialization: "Specialists in SEO and GEO for e-commerce.",
@@ -234,7 +234,7 @@ export const HOME: Record<Lang, HomeContent> = {
     seoDesc:
       "Descobrimos o que está travando a sua empresa e construímos a estratégia, o SEO, a tecnologia e a IA que ela precisa. Especialistas em SEO e GEO para e-commerce na LATAM, Miami e Espanha.",
     hero: {
-      badge: "Ferova Agency · Estratégia, SEO, Tecnologia e IA",
+      badge: "Ferova · Estratégia, SEO, Tecnologia e IA",
       h1: "Fazemos empresas crescer.",
       sub: "Entendemos primeiro o seu negócio. Depois construímos a estratégia, a tecnologia e a inteligência que ele realmente precisa para crescer.",
       specialization: "Especialistas em SEO e GEO para e-commerce.",

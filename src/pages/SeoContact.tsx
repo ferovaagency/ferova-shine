@@ -13,7 +13,7 @@ const contactLd = {
   name: "Cotizar SEO por horas o tareas con Fera",
   url: "https://seoparaecommerce.co/contacto",
   inLanguage: "es",
-  about: { "@type": "Organization", name: "Ferova Agency", email: "gerencia@seoparaecommerce.co" },
+  about: { "@type": "Organization", name: "Ferova", email: "gerencia@seoparaecommerce.co" },
 };
 
 const engagement: Record<string, string> = {

@@ -28,7 +28,7 @@ const Cookies = ({ lang = 'es' }: Props) => {
     inLanguage: en ? 'en' : 'es',
     version: '2.0',
     dateModified: '2026-08-08',
-    publisher: { '@type': 'Organization', name: 'Ferova Agency' },
+    publisher: { '@type': 'Organization', name: 'Ferova' },
   };
   return <div className="fx-site min-h-screen">
     <SEO title={en ? 'Cookie choices | Ferova' : 'Preferencias de cookies | Ferova'} description={en ? 'Cookies used by Ferova, their duration and how to accept or reject optional categories.' : 'Cookies usadas por Ferova, su duración y cómo aceptar o rechazar categorías opcionales.'} path={path} lang={en ? 'en' : 'es'} noindex={lang === 'pt'} jsonLd={pageLd} breadcrumbs={[{ name: en ? 'Home' : 'Inicio', path: en ? '/en' : '/' }, ...crumbs]} />

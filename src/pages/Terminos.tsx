@@ -54,7 +54,7 @@ const Terminos = ({ lang = 'es' }: Props) => {
     url: `https://seoparaecommerce.co${path}`,
     inLanguage: english ? 'en' : 'es',
     datePublished: '2026-08-08',
-    publisher: { '@type': 'Organization', name: 'Ferova Agency' },
+    publisher: { '@type': 'Organization', name: 'Ferova' },
   };
   return <div className="fx-site min-h-screen">
     <SEO title={english ? 'Agency SEO Service Terms | Ferova' : 'Términos de servicios SEO para agencias | Ferova'} description={english ? 'B2B terms for white-label SEO, web maintenance and landing-page services supplied to agencies.' : 'Términos B2B para SEO white label, mantenimiento web y landing pages prestados a agencias.'} path={path} lang={english ? 'en' : 'es'} noindex={lang === 'pt'} jsonLd={pageLd} breadcrumbs={[{ name: english ? 'Home' : 'Inicio', path: english ? '/en' : '/' }, ...crumbs]} />

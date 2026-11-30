@@ -33,7 +33,7 @@ const Privacidad = ({ lang = 'es' }: Props) => {
     inLanguage: en ? 'en' : 'es',
     version: '2.0',
     dateModified: '2026-08-08',
-    publisher: { '@type': 'Organization', name: 'Ferova Agency' },
+    publisher: { '@type': 'Organization', name: 'Ferova' },
   };
   return <div className="fx-site min-h-screen">
     <SEO title={en ? 'Privacy and AI transparency | Ferova' : 'Privacidad y transparencia de IA | Ferova'} description={en ? 'How Ferova handles personal data, optional cookies and information sent through Fera.' : 'Cómo Ferova trata datos personales, cookies opcionales y la información enviada a Fera.'} path={path} lang={en ? 'en' : 'es'} noindex={lang === 'pt'} jsonLd={pageLd} breadcrumbs={[{ name: en ? 'Home' : 'Inicio', path: en ? '/en' : '/' }, ...crumbs]} />

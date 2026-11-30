@@ -35,7 +35,7 @@ interface SEOProps {
 }
 
 /** Dominio único para los 3 idiomas (i18n por path). */
-const SITE_NAME = 'Ferova Agency';
+const SITE_NAME = 'Ferova';
 
 const LOCALES: Record<Lang, string> = {
   es: 'es_CO',

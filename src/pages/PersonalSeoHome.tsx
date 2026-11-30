@@ -37,7 +37,7 @@ export default function PersonalSeoHome({ lang = "es" }: { lang?: Lang }) {
     "@type": "Person",
     name: "María Fer Calderón",
     jobTitle: en ? "Senior technical SEO consultant" : "Especialista SEO técnico y proyectos web",
-    worksFor: { "@type": "Organization", name: "Ferova Agency" },
+    worksFor: { "@type": "Organization", name: "Ferova" },
     address: { "@type": "PostalAddress", addressLocality: "Bogotá", addressCountry: "CO" },
     sameAs: [LINKEDIN],
     url: `${SITE_ORIGIN}${c.path}`,

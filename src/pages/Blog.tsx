@@ -29,14 +29,14 @@ interface BlogPost {
 
 const staticPosts: Record<string, BlogPost[]> = {
   es: [
-    { slug: 'seo-ecommerce-guia-completa-2025', title: 'SEO para E-commerce: Guía Completa 2025', excerpt: 'Aprende las estrategias más efectivas de SEO para posicionar tu tienda online en Google y aumentar tus ventas orgánicas.', author: 'Ferova Agency', date: '15 Mar 2025', readTime: '12 min', category: 'SEO' },
-    { slug: 'web-apps-vs-wordpress-ecommerce', title: 'Web Apps vs WordPress: ¿Cuál es mejor para tu E-commerce?', excerpt: 'Análisis detallado comparando Web Apps modernas vs WordPress tradicional en velocidad, seguridad, SEO y conversión.', author: 'Ferova Agency', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development' },
-    { slug: 'core-web-vitals-ecommerce', title: 'Core Web Vitals: Cómo mejorarlos en tu tienda online', excerpt: 'Los Core Web Vitals afectan directamente tu posicionamiento en Google. Te enseñamos cómo optimizarlos paso a paso.', author: 'Ferova Agency', date: '5 Mar 2025', readTime: '10 min', category: 'Performance' },
+    { slug: 'seo-ecommerce-guia-completa-2025', title: 'SEO para E-commerce: Guía Completa 2025', excerpt: 'Aprende las estrategias más efectivas de SEO para posicionar tu tienda online en Google y aumentar tus ventas orgánicas.', author: 'Ferova', date: '15 Mar 2025', readTime: '12 min', category: 'SEO' },
+    { slug: 'web-apps-vs-wordpress-ecommerce', title: 'Web Apps vs WordPress: ¿Cuál es mejor para tu E-commerce?', excerpt: 'Análisis detallado comparando Web Apps modernas vs WordPress tradicional en velocidad, seguridad, SEO y conversión.', author: 'Ferova', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development' },
+    { slug: 'core-web-vitals-ecommerce', title: 'Core Web Vitals: Cómo mejorarlos en tu tienda online', excerpt: 'Los Core Web Vitals afectan directamente tu posicionamiento en Google. Te enseñamos cómo optimizarlos paso a paso.', author: 'Ferova', date: '5 Mar 2025', readTime: '10 min', category: 'Performance' },
   ],
   en: [
-    { slug: 'ecommerce-seo-complete-guide-2025', title: 'E-commerce SEO: Complete Guide 2025', excerpt: 'Learn the most effective SEO strategies to rank your online store on Google and increase your organic sales.', author: 'Ferova Agency', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO' },
-    { slug: 'web-apps-vs-wordpress-ecommerce', title: 'Web Apps vs WordPress: Which is better for your E-commerce?', excerpt: 'Detailed analysis comparing modern Web Apps vs traditional WordPress in speed, security, SEO and conversion.', author: 'Ferova Agency', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development' },
-    { slug: 'core-web-vitals-ecommerce', title: 'Core Web Vitals: How to improve them in your online store', excerpt: 'Core Web Vitals directly affect your Google ranking. We teach you how to optimize them step by step.', author: 'Ferova Agency', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance' },
+    { slug: 'ecommerce-seo-complete-guide-2025', title: 'E-commerce SEO: Complete Guide 2025', excerpt: 'Learn the most effective SEO strategies to rank your online store on Google and increase your organic sales.', author: 'Ferova', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO' },
+    { slug: 'web-apps-vs-wordpress-ecommerce', title: 'Web Apps vs WordPress: Which is better for your E-commerce?', excerpt: 'Detailed analysis comparing modern Web Apps vs traditional WordPress in speed, security, SEO and conversion.', author: 'Ferova', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development' },
+    { slug: 'core-web-vitals-ecommerce', title: 'Core Web Vitals: How to improve them in your online store', excerpt: 'Core Web Vitals directly affect your Google ranking. We teach you how to optimize them step by step.', author: 'Ferova', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance' },
   ],
 };
 
@@ -122,7 +122,7 @@ const Blog = ({ lang = 'es' }: Props) => {
       '@type': 'BlogPosting',
       headline: post.title,
       url: `${SITE_ORIGIN}${seo.p}/${post.slug}`,
-      author: { '@type': post.author === 'Ferova Agency' ? 'Organization' : 'Person', name: post.author },
+      author: { '@type': post.author === 'Ferova' ? 'Organization' : 'Person', name: post.author },
       ...(post.publishedAt ? { datePublished: post.publishedAt } : {}),
       ...(post.cover ? { image: post.cover } : {}),
     })),

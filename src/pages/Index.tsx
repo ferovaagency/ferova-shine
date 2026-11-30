@@ -6,7 +6,7 @@ import type { Lang } from "@/config/routes";
 /**
  * Portada. Español e inglés sirven la MISMA página: la de María Fer.
  *
- * Hasta septiembre de 2026 `/en` renderizaba la portada vieja de Ferova Agency
+ * Hasta septiembre de 2026 `/en` renderizaba la portada vieja de Ferova
  * ("We grow businesses.", logo de agencia, menú Capabilities/Pricing). No era
  * una traducción: era otro negocio bajo el mismo dominio. Se retiró al
  * realinear el sitio al posicionamiento de SEO freelance senior.

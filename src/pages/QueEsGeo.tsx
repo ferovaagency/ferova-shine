@@ -42,7 +42,7 @@ const T: Record<Lang, {
     faqs: [
       { q: '¿Quién inventó el término GEO?', a: 'El término "Generative Engine Optimization" aparece formalizado en investigación académica de 2023-2024 sobre cómo optimizar contenido para motores de respuesta generativa, y se popularizó en la industria del marketing digital durante 2024-2025.' },
       { q: '¿GEO reemplaza al SEO?', a: 'No. El SEO sigue siendo la base técnica (velocidad, indexación, arquitectura). El GEO se construye encima: mismas señales de calidad, optimizadas además para citabilidad por IA.' },
-      { q: '¿Cómo sé si mi marca ya aparece en respuestas de IA?', a: 'Pregúntale directamente a ChatGPT, Perplexity o Gemini sobre tu categoría de producto sin mencionar tu marca, y observa si aparece. Ferova Agency ofrece un diagnóstico gratuito de esto.' },
+      { q: '¿Cómo sé si mi marca ya aparece en respuestas de IA?', a: 'Pregúntale directamente a ChatGPT, Perplexity o Gemini sobre tu categoría de producto sin mencionar tu marca, y observa si aparece. Ferova ofrece un diagnóstico gratuito de esto.' },
       { q: '¿Cuánto tiempo toma ver resultados de GEO?', a: 'Los primeros cambios en citabilidad suelen notarse entre 4-8 semanas, más rápido que el SEO tradicional porque los LLM re-indexan contenido con mayor frecuencia que Google.' },
     ],
     cta: 'Solicitar diagnóstico de GEO', ctaSub: 'Te decimos en qué motores de IA ya apareces y en cuáles no.',
@@ -69,7 +69,7 @@ const T: Record<Lang, {
     faqs: [
       { q: 'Quem inventou o termo GEO?', a: 'O termo "Generative Engine Optimization" aparece formalizado em pesquisa acadêmica de 2023-2024 sobre como otimizar conteúdo para motores de resposta generativa, e se popularizou na indústria de marketing digital durante 2024-2025.' },
       { q: 'GEO substitui o SEO?', a: 'Não. O SEO continua sendo a base técnica (velocidade, indexação, arquitetura). O GEO se constrói em cima: mesmos sinais de qualidade, otimizados também para citabilidade por IA.' },
-      { q: 'Como sei se minha marca já aparece em respostas de IA?', a: 'Pergunte diretamente ao ChatGPT, Perplexity ou Gemini sobre sua categoria de produto sem mencionar sua marca, e observe se ela aparece. A Ferova Agency oferece um diagnóstico gratuito disso.' },
+      { q: 'Como sei se minha marca já aparece em respostas de IA?', a: 'Pergunte diretamente ao ChatGPT, Perplexity ou Gemini sobre sua categoria de produto sem mencionar sua marca, e observe se ela aparece. A Ferova oferece um diagnóstico gratuito disso.' },
       { q: 'Quanto tempo leva para ver resultados de GEO?', a: 'As primeiras mudanças em citabilidade costumam ser notadas entre 4-8 semanas, mais rápido que o SEO tradicional porque os LLMs reindexam conteúdo com mais frequência que o Google.' },
     ],
     cta: 'Solicitar diagnóstico de GEO', ctaSub: 'Dizemos em quais motores de IA você já aparece e em quais não.',
@@ -96,7 +96,7 @@ const T: Record<Lang, {
     faqs: [
       { q: 'Who coined the term GEO?', a: 'The term "Generative Engine Optimization" was formalized in 2023-2024 academic research on optimizing content for generative answer engines, and became popular in the digital marketing industry during 2024-2025.' },
       { q: 'Does GEO replace SEO?', a: 'No. SEO remains the technical foundation (speed, indexing, architecture). GEO builds on top: same quality signals, additionally optimized for AI citability.' },
-      { q: 'How do I know if my brand already appears in AI answers?', a: 'Ask ChatGPT, Perplexity or Gemini directly about your product category without mentioning your brand, and see if it comes up. Ferova Agency offers a free diagnosis for this.' },
+      { q: 'How do I know if my brand already appears in AI answers?', a: 'Ask ChatGPT, Perplexity or Gemini directly about your product category without mentioning your brand, and see if it comes up. Ferova offers a free diagnosis for this.' },
       { q: 'How long does it take to see GEO results?', a: 'First changes in citability are usually noticeable within 4-8 weeks, faster than traditional SEO because LLMs re-index content more frequently than Google.' },
     ],
     cta: 'Request a GEO diagnosis', ctaSub: 'We tell you which AI engines already mention you and which don\'t.',

@@ -146,7 +146,7 @@ export default function SeoAbout({ lang = "es" }: { lang?: Lang }) {
     knowsLanguage: ["es", "en"],
     worksFor: {
       "@type": "Organization",
-      name: "Ferova Agency",
+      name: "Ferova",
       sameAs: DIRECTORIES.map((directory) => directory.url),
     },
     image: "https://seoparaecommerce.co/brand/maria-fernanda-calderon.webp",

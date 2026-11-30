@@ -23,7 +23,7 @@ const T: Record<Lang, {
     seoDesc: 'GEO para tiendas WooCommerce y WordPress: schema sin conflictos de plugins, feeds de producto limpios y contenido citable para que la IA recomiende tu tienda.',
     eyebrow: 'GEO para WooCommerce',
     h1: 'GEO para tiendas WooCommerce',
-    answer: 'WooCommerce corre sobre WordPress, donde los plugins de SEO (Yoast, RankMath) suelen generar Schema.org duplicado o conflictivo con el tema. Ferova Agency limpia y consolida el marcado estructurado de tu tienda WooCommerce, asegurando un único JSON-LD válido por producto, para que ChatGPT, Perplexity y Gemini lean una fuente de verdad clara, no señales contradictorias.',
+    answer: 'WooCommerce corre sobre WordPress, donde los plugins de SEO (Yoast, RankMath) suelen generar Schema.org duplicado o conflictivo con el tema. Ferova limpia y consolida el marcado estructurado de tu tienda WooCommerce, asegurando un único JSON-LD válido por producto, para que ChatGPT, Perplexity y Gemini lean una fuente de verdad clara, no señales contradictorias.',
     featuresTitle: 'Qué hacemos en tu tienda WooCommerce',
     features: [
       { icon: Wrench, title: 'Auditoría de plugins', desc: 'Detectamos y resolvemos conflictos de Schema.org entre tu tema, WooCommerce y plugins de SEO instalados.' },
@@ -44,7 +44,7 @@ const T: Record<Lang, {
     seoDesc: 'Otimização GEO específica para lojas WooCommerce/WordPress: schema sem conflitos de plugins, feeds e conteúdo citável por IA.',
     eyebrow: 'GEO para WooCommerce',
     h1: 'GEO para lojas WooCommerce',
-    answer: 'O WooCommerce roda sobre o WordPress, onde plugins de SEO (Yoast, RankMath) costumam gerar Schema.org duplicado ou conflitante com o tema. A Ferova Agency limpa e consolida a marcação estruturada da sua loja WooCommerce, garantindo um único JSON-LD válido por produto, para que ChatGPT, Perplexity e Gemini leiam uma fonte de verdade clara, não sinais contraditórios.',
+    answer: 'O WooCommerce roda sobre o WordPress, onde plugins de SEO (Yoast, RankMath) costumam gerar Schema.org duplicado ou conflitante com o tema. A Ferova limpa e consolida a marcação estruturada da sua loja WooCommerce, garantindo um único JSON-LD válido por produto, para que ChatGPT, Perplexity e Gemini leiam uma fonte de verdade clara, não sinais contraditórios.',
     featuresTitle: 'O que fazemos na sua loja WooCommerce',
     features: [
       { icon: Wrench, title: 'Auditoria de plugins', desc: 'Detectamos e resolvemos conflitos de Schema.org entre seu tema, WooCommerce e plugins de SEO instalados.' },
@@ -65,7 +65,7 @@ const T: Record<Lang, {
     seoDesc: 'GEO for WooCommerce and WordPress stores: schema without plugin conflicts, clean product feeds and citable content so ChatGPT and AI engines recommend you.',
     eyebrow: 'GEO for WooCommerce',
     h1: 'GEO for WooCommerce stores',
-    answer: 'WooCommerce runs on WordPress, where SEO plugins (Yoast, RankMath) often generate duplicate or conflicting Schema.org markup with the theme. Ferova Agency cleans up and consolidates your WooCommerce store\'s structured markup, ensuring a single valid JSON-LD per product, so ChatGPT, Perplexity and Gemini read one clear source of truth instead of contradictory signals.',
+    answer: 'WooCommerce runs on WordPress, where SEO plugins (Yoast, RankMath) often generate duplicate or conflicting Schema.org markup with the theme. Ferova cleans up and consolidates your WooCommerce store\'s structured markup, ensuring a single valid JSON-LD per product, so ChatGPT, Perplexity and Gemini read one clear source of truth instead of contradictory signals.',
     featuresTitle: 'What we do on your WooCommerce store',
     features: [
       { icon: Wrench, title: 'Plugin audit', desc: 'We detect and resolve Schema.org conflicts between your theme, WooCommerce and installed SEO plugins.' },

@@ -23,7 +23,7 @@ const T: Record<Lang, {
     seoDesc: 'GEO para Shopify: metafields, schema Product y Offer, feeds estructurados y contenido citable para que ChatGPT y otros motores de IA recomienden tu catálogo.',
     eyebrow: 'GEO para Shopify',
     h1: 'GEO para tiendas Shopify',
-    answer: 'Shopify expone tu catálogo con metafields y una API que facilita el marcado Schema.org de productos — pero por defecto no está optimizado para que un LLM lo cite. Ferova Agency configura tus metafields, feeds de producto y datos estructurados de Shopify para que ChatGPT, Perplexity y Gemini puedan recomendar tus productos específicos, no solo tu categoría genérica.',
+    answer: 'Shopify expone tu catálogo con metafields y una API que facilita el marcado Schema.org de productos — pero por defecto no está optimizado para que un LLM lo cite. Ferova configura tus metafields, feeds de producto y datos estructurados de Shopify para que ChatGPT, Perplexity y Gemini puedan recomendar tus productos específicos, no solo tu categoría genérica.',
     featuresTitle: 'Qué hacemos en tu tienda Shopify',
     features: [
       { icon: Database, title: 'Schema Product + Offer', desc: 'Marcado estructurado de cada ficha de producto vía metafields y theme.liquid, con precio, disponibilidad y reviews.' },
@@ -44,7 +44,7 @@ const T: Record<Lang, {
     seoDesc: 'Otimização GEO específica para lojas Shopify: metafields, Schema Product/Offer e feeds estruturados para que os LLMs citem seu catálogo.',
     eyebrow: 'GEO para Shopify',
     h1: 'GEO para lojas Shopify',
-    answer: 'O Shopify expõe seu catálogo com metafields e uma API que facilita a marcação Schema.org de produtos — mas por padrão não está otimizado para que um LLM o cite. A Ferova Agency configura seus metafields, feeds de produto e dados estruturados do Shopify para que ChatGPT, Perplexity e Gemini possam recomendar seus produtos específicos, não só sua categoria genérica.',
+    answer: 'O Shopify expõe seu catálogo com metafields e uma API que facilita a marcação Schema.org de produtos — mas por padrão não está otimizado para que um LLM o cite. A Ferova configura seus metafields, feeds de produto e dados estruturados do Shopify para que ChatGPT, Perplexity e Gemini possam recomendar seus produtos específicos, não só sua categoria genérica.',
     featuresTitle: 'O que fazemos na sua loja Shopify',
     features: [
       { icon: Database, title: 'Schema Product + Offer', desc: 'Marcação estruturada de cada ficha de produto via metafields e theme.liquid, com preço, disponibilidade e reviews.' },
@@ -65,7 +65,7 @@ const T: Record<Lang, {
     seoDesc: 'GEO for Shopify stores: metafields, Product and Offer schema, structured feeds and citable content so ChatGPT and other AI engines can recommend your catalog.',
     eyebrow: 'GEO for Shopify',
     h1: 'GEO for Shopify stores',
-    answer: 'Shopify exposes your catalog through metafields and an API that makes Schema.org product markup easy — but it\'s not optimized by default for LLM citation. Ferova Agency configures your Shopify metafields, product feeds and structured data so ChatGPT, Perplexity and Gemini can recommend your specific products, not just your generic category.',
+    answer: 'Shopify exposes your catalog through metafields and an API that makes Schema.org product markup easy — but it\'s not optimized by default for LLM citation. Ferova configures your Shopify metafields, product feeds and structured data so ChatGPT, Perplexity and Gemini can recommend your specific products, not just your generic category.',
     featuresTitle: 'What we do on your Shopify store',
     features: [
       { icon: Database, title: 'Product + Offer schema', desc: 'Structured markup for every product page via metafields and theme.liquid, with price, availability and reviews.' },

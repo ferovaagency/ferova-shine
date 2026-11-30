@@ -121,7 +121,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
     inLanguage: lang,
     about: {
       '@type': 'Organization',
-      name: 'Ferova Agency',
+      name: 'Ferova',
       email: 'gerencia@seoparaecommerce.co',
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: WHATSAPP_URL, email: 'gerencia@seoparaecommerce.co' },
       address: { '@type': 'PostalAddress', streetAddress: 'Cra. 7 #158-78, North Point, Torre 2, Of. 1002', addressLocality: 'Bogotá', addressCountry: 'CO' },

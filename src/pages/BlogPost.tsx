@@ -36,10 +36,10 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
   es: {
     'seo-ecommerce-guia-completa-2025': {
       title: 'SEO para E-commerce: Guía Completa 2025',
-      author: 'Ferova Agency', date: '15 Mar 2025', readTime: '12 min', category: 'SEO',
+      author: 'Ferova', date: '15 Mar 2025', readTime: '12 min', category: 'SEO',
       content: [
         'El SEO para e-commerce es una de las estrategias más rentables para aumentar las ventas de tu tienda online. A diferencia de la publicidad pagada, el tráfico orgánico tiene un costo de adquisición que disminuye con el tiempo.',
-        'En esta guía, cubriremos las estrategias clave que implementamos en Ferova Agency para posicionar tiendas online en las primeras posiciones de Google.',
+        'En esta guía, cubriremos las estrategias clave que implementamos en Ferova para posicionar tiendas online en las primeras posiciones de Google.',
         '## Arquitectura del sitio\n\nUna buena arquitectura de sitio es fundamental para el SEO de e-commerce. Debes asegurarte de que Google pueda rastrear e indexar todas tus páginas de producto de manera eficiente.',
         '## Optimización de fichas de producto\n\nCada ficha de producto es una oportunidad de posicionamiento. Incluye títulos únicos con la keyword principal, meta descriptions persuasivas, descripciones detalladas y datos estructurados.',
         '## Content marketing para e-commerce\n\nEl contenido informativo es clave para atraer tráfico top-of-funnel. Crea guías de compra, comparativas y artículos educativos que posicionen tu marca como autoridad.',
@@ -49,7 +49,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'web-apps-vs-wordpress-ecommerce': {
       title: 'Web Apps vs WordPress: ¿Cuál es mejor para tu E-commerce?',
       seoTitle: 'Web Apps vs WordPress para E-commerce — Ferova',
-      author: 'Ferova Agency', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development',
+      author: 'Ferova', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development',
       content: [
         'La elección de la plataforma correcta puede hacer o deshacer tu negocio online. En este artículo comparamos las Web Apps modernas con WordPress tradicional.',
         '## Velocidad de carga\n\nLas Web Apps cargan en menos de 1 segundo, mientras que un WordPress típico tarda entre 3-8 segundos.',
@@ -61,7 +61,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'core-web-vitals-ecommerce': {
       title: 'Core Web Vitals: Cómo mejorarlos en tu tienda online',
       seoTitle: 'Core Web Vitals para tu tienda online — Ferova',
-      author: 'Ferova Agency', date: '5 Mar 2025', readTime: '10 min', category: 'Performance',
+      author: 'Ferova', date: '5 Mar 2025', readTime: '10 min', category: 'Performance',
       content: [
         'Los Core Web Vitals son métricas de experiencia de usuario que Google utiliza como factor de ranking.',
         '## LCP (Largest Contentful Paint)\n\nEl LCP mide cuánto tarda en renderizarse el elemento más grande visible. Optimiza imágenes con WebP y usa lazy loading.',
@@ -74,10 +74,10 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
   en: {
     'ecommerce-seo-complete-guide-2025': {
       title: 'E-commerce SEO: Complete Guide 2025',
-      author: 'Ferova Agency', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO',
+      author: 'Ferova', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO',
       content: [
         'E-commerce SEO is one of the most profitable strategies to increase your online store sales.',
-        'In this guide, we cover the key strategies we implement at Ferova Agency to rank online stores at the top of Google.',
+        'In this guide, we cover the key strategies we implement at Ferova to rank online stores at the top of Google.',
         '## Site architecture\n\nGood site architecture is fundamental for e-commerce SEO.',
         '## Product page optimization\n\nEach product page is a ranking opportunity.',
         '## Content marketing for e-commerce\n\nInformational content is key to attracting top-of-funnel traffic.',
@@ -86,7 +86,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'web-apps-vs-wordpress-ecommerce': {
       title: 'Web Apps vs WordPress: Which is better for your E-commerce?',
       seoTitle: 'Web Apps vs WordPress for E-commerce — Ferova',
-      author: 'Ferova Agency', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development',
+      author: 'Ferova', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development',
       content: [
         'Choosing the right platform can make or break your online business.',
         '## Loading speed\n\nWeb Apps load in under 1 second, while a typical WordPress site takes 3-8 seconds.',
@@ -96,7 +96,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'core-web-vitals-ecommerce': {
       title: 'Core Web Vitals: How to improve them in your online store',
       seoTitle: 'Core Web Vitals for your online store — Ferova',
-      author: 'Ferova Agency', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance',
+      author: 'Ferova', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance',
       content: [
         'Core Web Vitals are user experience metrics that Google uses as a ranking factor.',
         '## LCP (Largest Contentful Paint)\n\nLCP measures how long the largest visible element takes to render.',
@@ -341,7 +341,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const parts = splitForCta(tocHtml);
   const faq = extractFaq(post.content);
   // Autoría consistente (CLAUDE.md §5, E-E-A-T): artículos guardados con autor
-  // vacío o con la marca ("Ferova", "Ferova Agency") se firman a nombre de María
+  // vacío o con la marca ("Ferova", "Ferova") se firman a nombre de María
   // Fernanda; un Person llamado como una empresa confunde a Google y a los LLM.
   const author = !post.author || /ferova/i.test(post.author) ? 'María Fernanda Calderón' : post.author;
   const aboutPath = en ? '/en/about-me' : '/sobre-nosotros';

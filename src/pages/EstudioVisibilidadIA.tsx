@@ -24,7 +24,7 @@ const T: Record<Lang, {
     seoDesc: 'Ferova mide cuántas tiendas online hispanohablantes son citadas por ChatGPT, Perplexity y Gemini en 2026. Metodología abierta, resultados públicos y hallazgos.',
     eyebrow: 'Estudio 2026',
     h1: 'Estudio de Visibilidad IA en Ecommerce Hispano',
-    answer: 'Este es un estudio en curso de Ferova Agency que audita cuántas tiendas online hispanohablantes de Colombia, LATAM, Miami y España aparecen citadas cuando se le pregunta a ChatGPT, Perplexity, Gemini y Claude por categorías de producto específicas, sin mencionar la marca. Publicamos la metodología completa y actualizamos los resultados a medida que se cierra cada ronda de medición.',
+    answer: 'Este es un estudio en curso de Ferova. Audita cuántas tiendas online hispanohablantes de Colombia, LATAM, Miami y España aparecen citadas cuando se pregunta a ChatGPT, Perplexity, Gemini y Claude por categorías de producto, sin mencionar la marca. Publicamos la metodología completa y actualizamos los resultados a medida que se cierra cada ronda de medición.',
     methodTitle: 'Metodología',
     methodSub: 'Así medimos, para que cualquiera pueda auditar o replicar el estudio.',
     method: [
@@ -39,16 +39,16 @@ const T: Record<Lang, {
     faqs: [
       { q: '¿Cuándo se publican los primeros resultados?', a: 'Publicamos resultados por categoría a medida que cada ronda de medición se completa y valida. Esta página se actualiza con cada nueva ronda.' },
       { q: '¿Puedo incluir mi tienda en el panel?', a: 'Sí, sin costo. Escríbenos por WhatsApp con el link de tu tienda y la categoría de producto principal.' },
-      { q: '¿Cómo evitan sesgar los resultados hacia sus propios clientes?', a: 'El panel incluye tiendas que no son clientes de Ferova Agency. La metodología y las preguntas usadas se publican junto con los resultados para que cualquiera pueda auditar el proceso.' },
+      { q: '¿Cómo evitan sesgar los resultados hacia sus propios clientes?', a: 'El panel incluye tiendas que no son clientes de Ferova. La metodología y las preguntas usadas se publican junto con los resultados para que cualquiera pueda auditar el proceso.' },
     ],
     cta: 'Sumar mi tienda al estudio', ctaSub: 'Participación gratuita, sin compromiso comercial.',
   },
   pt: {
     seoTitle: 'Estudo de Visibilidade IA no E-commerce Hispânico 2026 | Ferova',
-    seoDesc: 'A Ferova Agency mede quantas lojas online hispanofalantes são citadas por ChatGPT, Perplexity e Gemini. Metodologia aberta e resultados públicos.',
+    seoDesc: 'A Ferova mede quantas lojas online hispanofalantes são citadas por ChatGPT, Perplexity e Gemini. Metodologia aberta e resultados públicos.',
     eyebrow: 'Estudo 2026',
     h1: 'Estudo de Visibilidade IA no E-commerce Hispânico',
-    answer: 'Este é um estudo em andamento da Ferova Agency que audita quantas lojas online hispanofalantes da Colômbia, LATAM, Miami e Espanha aparecem citadas quando se pergunta ao ChatGPT, Perplexity, Gemini e Claude por categorias de produto específicas, sem mencionar a marca. Publicamos a metodologia completa e atualizamos os resultados conforme cada rodada de medição é fechada.',
+    answer: 'Este é um estudo em andamento da Ferova que audita quantas lojas online hispanofalantes da Colômbia, LATAM, Miami e Espanha aparecem citadas quando se pergunta ao ChatGPT, Perplexity, Gemini e Claude por categorias de produto específicas, sem mencionar a marca. Publicamos a metodologia completa e atualizamos os resultados conforme cada rodada de medição é fechada.',
     methodTitle: 'Metodologia',
     methodSub: 'É assim que medimos, para que qualquer um possa auditar ou replicar o estudo.',
     method: [
@@ -63,7 +63,7 @@ const T: Record<Lang, {
     faqs: [
       { q: 'Quando os primeiros resultados são publicados?', a: 'Publicamos resultados por categoria conforme cada rodada de medição é concluída e validada. Esta página é atualizada a cada nova rodada.' },
       { q: 'Posso incluir minha loja no painel?', a: 'Sim, sem custo. Fale conosco pelo WhatsApp com o link da sua loja e a categoria de produto principal.' },
-      { q: 'Como vocês evitam enviesar os resultados para seus próprios clientes?', a: 'O painel inclui lojas que não são clientes da Ferova Agency. A metodologia e as perguntas usadas são publicadas junto com os resultados para que qualquer um possa auditar o processo.' },
+      { q: 'Como vocês evitam enviesar os resultados para seus próprios clientes?', a: 'O painel inclui lojas que não são clientes da Ferova. A metodologia e as perguntas usadas são publicadas junto com os resultados para que qualquer um possa auditar o processo.' },
     ],
     cta: 'Somar minha loja ao estudo', ctaSub: 'Participação gratuita, sem compromisso comercial.',
   },
@@ -72,7 +72,7 @@ const T: Record<Lang, {
     seoDesc: 'Ferova measures how many Spanish-speaking online stores get cited by ChatGPT, Perplexity and Gemini in 2026. Open methodology, public results and next steps.',
     eyebrow: '2026 Study',
     h1: 'AI Visibility Study of Spanish-Speaking E-commerce',
-    answer: 'This is an ongoing Ferova Agency study auditing how many Spanish-speaking online stores from Colombia, LATAM, Miami and Spain get cited when ChatGPT, Perplexity, Gemini and Claude are asked about specific product categories, without naming the brand. We publish the full methodology and update results as each measurement round closes.',
+    answer: 'This is an ongoing Ferova study. It audits how many Spanish-speaking online stores from Colombia, LATAM, Miami and Spain get cited when ChatGPT, Perplexity, Gemini and Claude are asked about product categories, without naming the brand. We publish the full methodology and update results as each measurement round closes.',
     methodTitle: 'Methodology',
     methodSub: 'How we measure, so anyone can audit or replicate the study.',
     method: [
@@ -87,7 +87,7 @@ const T: Record<Lang, {
     faqs: [
       { q: 'When are the first results published?', a: 'We publish results by category as each measurement round is completed and validated. This page is updated with every new round.' },
       { q: 'Can I include my store in the panel?', a: 'Yes, at no cost. Message us on WhatsApp with your store link and main product category.' },
-      { q: 'How do you avoid biasing results toward your own clients?', a: 'The panel includes stores that are not Ferova Agency clients. The methodology and questions used are published alongside the results so anyone can audit the process.' },
+      { q: 'How do you avoid biasing results toward your own clients?', a: 'The panel includes stores that are not Ferova clients. The methodology and questions used are published alongside the results so anyone can audit the process.' },
     ],
     cta: 'Add my store to the study', ctaSub: 'Free participation, no commercial commitment.',
   },

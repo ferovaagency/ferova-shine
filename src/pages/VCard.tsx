@@ -11,7 +11,7 @@ export default function VCard() {
   const info = {
     nombre: 'Maria Fernanda Calderon',
     cargo: 'Especialista en GEO y Webapps',
-    empresa: 'Ferova Agency',
+    empresa: 'Ferova',
     telefono: '+17866894686',
     email: 'gerencia@seoparaecommerce.co',
     web: 'https://seoparaecommerce.co',
@@ -73,8 +73,8 @@ export default function VCard() {
   return (
     <div className="fx-site min-h-screen">
       <SEO
-        title="Maria Fernanda Calderon — Ferova Agency | Contacto digital"
-        description="Tarjeta de contacto digital de María Fernanda Calderón, especialista en GEO y Webapps en Ferova Agency: guarda el contacto y escríbele por WhatsApp."
+        title="Maria Fernanda Calderon — Ferova | Contacto digital"
+        description="Tarjeta de contacto digital de María Fernanda Calderón, especialista en GEO y Webapps en Ferova: guarda el contacto y escríbele por WhatsApp."
         path="/contacto-digital"
         lang="es"
         jsonLd={personLd}
@@ -91,7 +91,7 @@ export default function VCard() {
               <div className="flex h-24 w-24 items-center justify-center overflow-hidden rounded-2xl border-4 border-white bg-white shadow-[0_14px_40px_rgb(47_45_86/18%)]">
                 <img
                   src={ferovaLogo}
-                  alt="Ferova Agency"
+                  alt="Ferova"
                   className="h-full w-full object-contain p-2"
                   onError={(e) => {
                     const el = e.target as HTMLImageElement;
@@ -204,7 +204,7 @@ export default function VCard() {
           </button>
 
           <p className="fx-muted mt-5 text-center text-xs">
-            © {new Date().getFullYear()} Ferova Agency
+            © {new Date().getFullYear()} Ferova
           </p>
         </div>
       </main>

@@ -13,7 +13,7 @@ const TestimonialsSection = ({ lang = 'es' }: TestimonialsSectionProps) => {
   const content = {
     es: {
       title: 'Reseñas de nuestros clientes',
-      subtitle: 'Lo que dicen en Google sobre Ferova Agency',
+      subtitle: 'Lo que dicen en Google sobre Ferova',
       badge: 'Google Reviews',
       rating: '5.0',
       reviewCount: '12 reseñas',
@@ -21,7 +21,7 @@ const TestimonialsSection = ({ lang = 'es' }: TestimonialsSectionProps) => {
         {
           name: 'Carlos M.',
           date: 'Hace 2 meses',
-          content: 'Ferova Agency transformó completamente nuestro SEO. En 6 meses aumentamos el tráfico orgánico en 128% y las ventas orgánicas en 95%. Su enfoque boutique y atención personalizada hacen la diferencia.',
+          content: 'Ferova transformó completamente nuestro SEO. En 6 meses aumentamos el tráfico orgánico en 128% y las ventas orgánicas en 95%. Su enfoque boutique y atención personalizada hacen la diferencia.',
           rating: 5,
         },
         {
@@ -46,7 +46,7 @@ const TestimonialsSection = ({ lang = 'es' }: TestimonialsSectionProps) => {
     },
     en: {
       title: 'Client Reviews',
-      subtitle: 'What they say on Google about Ferova Agency',
+      subtitle: 'What they say on Google about Ferova',
       badge: 'Google Reviews',
       rating: '5.0',
       reviewCount: '12 reviews',
@@ -54,7 +54,7 @@ const TestimonialsSection = ({ lang = 'es' }: TestimonialsSectionProps) => {
         {
           name: 'Carlos M.',
           date: '2 months ago',
-          content: 'Ferova Agency completely transformed our SEO. In 6 months we increased organic traffic by 128% and organic sales by 95%. Their boutique approach and personalized attention make the difference.',
+          content: 'Ferova completely transformed our SEO. In 6 months we increased organic traffic by 128% and organic sales by 95%. Their boutique approach and personalized attention make the difference.',
           rating: 5,
         },
         {
@@ -99,7 +99,7 @@ const TestimonialsSection = ({ lang = 'es' }: TestimonialsSectionProps) => {
                   <MapPin className="w-5 h-5 text-gold" />
                 </div>
                 <div className="text-left">
-                  <p className="font-display font-bold text-foreground text-sm">Ferova Agency</p>
+                  <p className="font-display font-bold text-foreground text-sm">Ferova</p>
                   <p className="text-muted-foreground text-xs">{data.badge}</p>
                 </div>
               </div>

@@ -20,8 +20,8 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
     toast({
       title: lang === 'es' ? '¡Confirmado!' : 'Confirmed!',
       description: lang === 'es'
-        ? '¡Cita confirmada! En Ferova Agency estamos listos para empezar.'
-        : 'Appointment confirmed! At Ferova Agency we are ready to start.',
+        ? '¡Cita confirmada! En Ferova estamos listos para empezar.'
+        : 'Appointment confirmed! At Ferova we are ready to start.',
     });
   };
 
@@ -47,7 +47,7 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
         key: 'asesoria30' as const,
         icon: Timer,
         name: 'Asesoría Express',
-        tagline: '¿Llevas días dando vueltas a un problema? Ferova Agency entra en tu negocio para eliminar el ruido y darte la respuesta exacta.',
+        tagline: '¿Llevas días dando vueltas a un problema? Ferova entra en tu negocio para eliminar el ruido y darte la respuesta exacta.',
         usd: 35, cop: 140000,
         includes: [
           { icon: Zap, text: 'Diagnóstico rápido (30 min)' },
@@ -61,7 +61,7 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
         key: 'asesoria60' as const,
         icon: Stethoscope,
         name: 'Asesoría Impacto',
-        tagline: 'No es una charla, es una cirugía a tu estrategia. Ferova Agency audita y reconstruye tu hoja de ruta para que traiga dinero.',
+        tagline: 'No es una charla, es una cirugía a tu estrategia. Ferova audita y reconstruye tu hoja de ruta para que traiga dinero.',
         usd: 55, cop: 220000,
         popular: true,
         includes: [
@@ -90,7 +90,7 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
         key: 'asesoria30' as const,
         icon: Timer,
         name: 'Express Consulting',
-        tagline: 'Been going back and forth on a problem? Ferova Agency steps into your business to cut the noise and give you the exact answer.',
+        tagline: 'Been going back and forth on a problem? Ferova steps into your business to cut the noise and give you the exact answer.',
         usd: 35, cop: 140000,
         includes: [
           { icon: Zap, text: 'Quick diagnosis (30 min)' },
@@ -104,7 +104,7 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
         key: 'asesoria60' as const,
         icon: Stethoscope,
         name: 'Impact Consulting',
-        tagline: 'It\'s not a chat, it\'s surgery on your strategy. Ferova Agency audits and rebuilds your roadmap to bring in revenue.',
+        tagline: 'It\'s not a chat, it\'s surgery on your strategy. Ferova audits and rebuilds your roadmap to bring in revenue.',
         usd: 55, cop: 220000,
         popular: true,
         includes: [
@@ -128,7 +128,7 @@ const AsesoriasMarketing = ({ lang = 'es' }: Props) => {
     name: t.title,
     description: t.sub,
     url: `https://seoparaecommerce.co${path}`,
-    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova Agency' },
+    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova' },
     offers: t.plans.map((plan) => ({ '@type': 'Offer', name: plan.name, price: String(plan.usd), priceCurrency: 'USD' })),
   };
 

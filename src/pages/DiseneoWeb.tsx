@@ -156,7 +156,7 @@ const DiseneoWeb = ({ lang = 'es' }: Props) => {
     '@type': 'Service',
     '@id': 'https://seoparaecommerce.co/servicios/diseno-web#service',
     name: t.planName,
-    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova Agency' },
+    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova' },
     description: t.planTagline,
     areaServed: ['Colombia', 'Latinoamérica', 'Estados Unidos', 'Brasil'],
     offers: { '@type': 'Offer', price: String(DEV_WEB_USD), priceCurrency: 'USD' },

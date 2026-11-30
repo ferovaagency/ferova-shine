@@ -7,7 +7,7 @@ interface BenefitsSectionProps {
 const BenefitsSection = ({ lang = 'es' }: BenefitsSectionProps) => {
   const content = {
     es: {
-      title: '¿Por qué elegir Ferova Agency?',
+      title: '¿Por qué elegir Ferova?',
       subtitle: 'Resultados medibles que impactan directamente en el crecimiento de tu negocio',
       benefits: [
         {
@@ -33,7 +33,7 @@ const BenefitsSection = ({ lang = 'es' }: BenefitsSectionProps) => {
       ]
     },
     en: {
-      title: 'Why choose Ferova Agency?',
+      title: 'Why choose Ferova?',
       subtitle: 'Measurable results that directly impact your business growth',
       benefits: [
         {

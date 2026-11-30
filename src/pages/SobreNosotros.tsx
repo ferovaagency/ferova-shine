@@ -11,7 +11,7 @@ interface Props { lang?: 'es' | 'en' | 'pt'; }
 const SobreNosotros = ({ lang = 'es' }: Props) => {
   const t = lang === 'es' ? {
     badge: 'Agencia Boutique de SEO para Ecommerce',
-    title: 'Sobre Ferova Agency', sub: 'Nacimos en septiembre de 2025 para aumentar las ventas de los Ecommerce con SEO especializado.',
+    title: 'Sobre Ferova', sub: 'Nacimos en septiembre de 2025 para aumentar las ventas de los Ecommerce con SEO especializado.',
     identity: 'Somos una Agencia Boutique de SEO para Ecommerce con un modelo de éxito compartido. Tu crecimiento es nuestro crecimiento.',
     missionTitle: 'Misión', mission: 'Aumentar las ventas de los Ecommerce con SEO especializado.',
     visionTitle: 'Visión', vision: 'Para 2027, ser la firma boutique de SEO referente en Colombia y Florida (EE. UU.).',
@@ -22,20 +22,20 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
       { icon: Heart, title: 'Partnership', desc: 'Trabajamos como una extensión de tu equipo, no como un proveedor externo.' },
       { icon: BookOpen, title: 'Aprendizaje constante', desc: 'El SEO evoluciona cada día. Nosotros también. Innovación continua.' },
     ],
-    diffTitle: 'Lo que hace diferente a Ferova Agency', diffSub: 'No creemos en soluciones genéricas. Trabajamos con estrategias personalizadas; ganamos si tú ganas.',
+    diffTitle: 'Lo que hace diferente a Ferova', diffSub: 'No creemos en soluciones genéricas. Trabajamos con estrategias personalizadas; ganamos si tú ganas.',
     differentiators: [
       { icon: Target, title: 'Modelo basado en resultados', desc: 'Nuestro éxito se mide por el tuyo. Alineamos nuestros objetivos con los de tu negocio.' },
       { icon: Users, title: 'Involucramiento total', desc: 'Trabajamos como una extensión de tu equipo con dedicación completa.' },
       { icon: Handshake, title: 'Aliados estratégicos', desc: 'Más que proveedores, somos socios en tu crecimiento digital.' },
       { icon: Eye, title: 'Transparencia sin tecnicismos', desc: 'Comunicación clara. Entenderás cada decisión y cada resultado.' },
     ],
-    linkedinTitle: 'Conoce a Maria Fer Calderón', linkedinSub: 'Fundadora y estratega SEO de Ferova Agency', linkedinRole: 'SEO Strategist & Founder',
+    linkedinTitle: 'Conoce a Maria Fer Calderón', linkedinSub: 'Fundadora y estratega SEO de Ferova', linkedinRole: 'SEO Strategist & Founder',
     linkedinBio: 'Especialista en SEO para E-commerce con experiencia en posicionamiento orgánico, pauta digital y diseño web. Apasionada por transformar negocios digitales con estrategias basadas en datos.',
     linkedinBtn: 'Ver perfil en LinkedIn',
     ctaTitle: '¿Listo para hacer crecer tu e-commerce?', ctaSub: 'Solicita una cotización y recibe alcance, precio y próximos pasos.', ctaBtn: 'Solicitar cotización',
   } : lang === 'pt' ? {
     badge: 'Agência Boutique de SEO para E-commerce',
-    title: 'Sobre a Ferova Agency', sub: 'Nascemos em setembro de 2025 para aumentar as vendas dos e-commerces com SEO especializado.',
+    title: 'Sobre a Ferova', sub: 'Nascemos em setembro de 2025 para aumentar as vendas dos e-commerces com SEO especializado.',
     identity: 'Somos uma agência boutique de SEO para e-commerce com um modelo de sucesso compartilhado. Seu crescimento é nosso crescimento.',
     missionTitle: 'Missão', mission: 'Aumentar as vendas dos e-commerces com SEO especializado.',
     visionTitle: 'Visão', vision: 'Até 2027, ser a firma boutique de SEO referência na Colômbia e na Flórida (EUA).',
@@ -46,20 +46,20 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
       { icon: Heart, title: 'Parceria', desc: 'Trabalhamos como uma extensão da sua equipe, não como um fornecedor externo.' },
       { icon: BookOpen, title: 'Aprendizado constante', desc: 'O SEO evolui todos os dias. Nós também. Inovação contínua.' },
     ],
-    diffTitle: 'O que diferencia a Ferova Agency', diffSub: 'Não acreditamos em soluções genéricas. Trabalhamos com estratégias personalizadas; ganhamos se você ganha.',
+    diffTitle: 'O que diferencia a Ferova', diffSub: 'Não acreditamos em soluções genéricas. Trabalhamos com estratégias personalizadas; ganhamos se você ganha.',
     differentiators: [
       { icon: Target, title: 'Modelo baseado em resultados', desc: 'Nosso sucesso é medido pelo seu. Alinhamos nossos objetivos com os do seu negócio.' },
       { icon: Users, title: 'Envolvimento total', desc: 'Trabalhamos como uma extensão da sua equipe com dedicação completa.' },
       { icon: Handshake, title: 'Aliados estratégicos', desc: 'Mais que fornecedores, somos parceiros no seu crescimento digital.' },
       { icon: Eye, title: 'Transparência sem jargões', desc: 'Comunicação clara. Você vai entender cada decisão e cada resultado.' },
     ],
-    linkedinTitle: 'Conheça Maria Fer Calderón', linkedinSub: 'Fundadora e estrategista SEO da Ferova Agency', linkedinRole: 'SEO Strategist & Founder',
+    linkedinTitle: 'Conheça Maria Fer Calderón', linkedinSub: 'Fundadora e estrategista SEO da Ferova', linkedinRole: 'SEO Strategist & Founder',
     linkedinBio: 'Especialista em SEO para e-commerce com experiência em posicionamento orgânico, tráfego pago e desenvolvimento web. Apaixonada por transformar negócios digitais com estratégias baseadas em dados.',
     linkedinBtn: 'Ver perfil no LinkedIn',
     ctaTitle: 'Pronto para fazer seu e-commerce crescer?', ctaSub: 'Agende uma consultoria gratuita e descubra quanto sua loja virtual pode crescer.', ctaBtn: 'Solicitar orçamento',
   } : {
     badge: 'Boutique E-commerce SEO Agency',
-    title: 'About Ferova Agency', sub: 'We were born in September 2025 to increase E-commerce sales through specialized SEO.',
+    title: 'About Ferova', sub: 'We were born in September 2025 to increase E-commerce sales through specialized SEO.',
     identity: 'We are a Boutique E-commerce SEO Agency with a shared success model. Your growth is our growth.',
     missionTitle: 'Mission', mission: 'Increase E-commerce sales through specialized SEO.',
     visionTitle: 'Vision', vision: 'By 2027, become the leading boutique SEO firm in Colombia and Florida (USA).',
@@ -70,14 +70,14 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
       { icon: Heart, title: 'Partnership', desc: 'We work as an extension of your team, not as an external vendor.' },
       { icon: BookOpen, title: 'Continuous learning', desc: 'SEO evolves every day. So do we. Continuous innovation.' },
     ],
-    diffTitle: 'What makes Ferova Agency different', diffSub: "We don't believe in generic solutions. We work with personalized strategies; we win if you win.",
+    diffTitle: 'What makes Ferova different', diffSub: "We don't believe in generic solutions. We work with personalized strategies; we win if you win.",
     differentiators: [
       { icon: Target, title: 'Results-based model', desc: 'Our success is measured by yours. We align our goals with your business.' },
       { icon: Users, title: 'Total involvement', desc: 'We work as an extension of your team with complete dedication.' },
       { icon: Handshake, title: 'Strategic allies', desc: 'More than providers, we are partners in your digital growth.' },
       { icon: Eye, title: 'Transparency without jargon', desc: 'Clear communication. You will understand every decision and result.' },
     ],
-    linkedinTitle: 'Meet Maria Fer Calderón', linkedinSub: 'Founder & SEO Strategist at Ferova Agency', linkedinRole: 'SEO Strategist & Founder',
+    linkedinTitle: 'Meet Maria Fer Calderón', linkedinSub: 'Founder & SEO Strategist at Ferova', linkedinRole: 'SEO Strategist & Founder',
     linkedinBio: 'E-commerce SEO specialist with experience in organic positioning, digital advertising and web design. Passionate about transforming digital businesses with data-driven strategies.',
     linkedinBtn: 'View LinkedIn Profile',
     ctaTitle: 'Ready to grow your e-commerce?', ctaSub: 'Book a free consultation and discover how much your online store can grow.', ctaBtn: 'Request a quote',
@@ -88,10 +88,10 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
   );
 
   const seo = lang === 'en'
-    ? { t: 'About Ferova Agency — Boutique E-commerce SEO', d: 'Boutique e-commerce SEO agency founded by María Fer Calderón. Shared-success model focused on growing online stores.', p: '/en/about' }
+    ? { t: 'About Ferova — Boutique E-commerce SEO', d: 'Boutique e-commerce SEO agency founded by María Fer Calderón. Shared-success model focused on growing online stores.', p: '/en/about' }
     : lang === 'pt'
-    ? { t: 'Sobre a Ferova Agency — Agência boutique de SEO', d: 'Agência boutique de SEO para e-commerce fundada por María Fer Calderón. Modelo de sucesso compartilhado focado em crescer lojas virtuais.', p: '/pt/sobre-nos' }
-    : { t: 'Sobre Ferova Agency — Agencia boutique de SEO', d: 'Agencia boutique de SEO para ecommerce fundada por María Fer Calderón. Modelo de éxito compartido enfocado en crecer tiendas online.', p: '/nosotros' };
+    ? { t: 'Sobre a Ferova — Agência boutique de SEO', d: 'Agência boutique de SEO para e-commerce fundada por María Fer Calderón. Modelo de sucesso compartilhado focado em crescer lojas virtuais.', p: '/pt/sobre-nos' }
+    : { t: 'Sobre Ferova — Agencia boutique de SEO', d: 'Agencia boutique de SEO para ecommerce fundada por María Fer Calderón. Modelo de éxito compartido enfocado en crecer tiendas online.', p: '/nosotros' };
 
   const home = lang === 'en' ? { name: 'Home', path: '/en' } : lang === 'pt' ? { name: 'Início', path: '/pt' } : { name: 'Inicio', path: '/' };
   const crumbs = [{ name: t.title, path: seo.p }];
@@ -104,7 +104,7 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
     inLanguage: lang,
     about: {
       '@type': 'Organization',
-      name: 'Ferova Agency',
+      name: 'Ferova',
       founder: { '@type': 'Person', name: 'María Fer Calderón', sameAs: ['https://www.linkedin.com/in/maria-fer-calderon'] },
     },
   };
@@ -166,7 +166,7 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
             <div className="offset-visual">
               <figure className="portrait-card m-0">
                 <img src={mafeHero} alt={`Maria Fer Calderón — ${t.linkedinRole}, Ferova`} width={1200} height={800} loading="lazy" />
-                <figcaption>Bogotá, Colombia · Ferova Agency</figcaption>
+                <figcaption>Bogotá, Colombia · Ferova</figcaption>
               </figure>
             </div>
             <div>
@@ -174,7 +174,7 @@ const SobreNosotros = ({ lang = 'es' }: Props) => {
               <h2 className="text-3xl leading-tight sm:text-4xl lg:text-5xl lg:leading-[1.15]">{t.linkedinTitle}</h2>
               <p className="mt-6 text-xl font-semibold" style={{ fontFamily: 'Poppins, system-ui, sans-serif' }}>Maria Fer Calderón</p>
               <p className="mt-1 font-semibold text-[#541014]">{t.linkedinRole}</p>
-              <p className="fx-muted mt-1 text-sm">Bogotá, Colombia · Ferova Agency</p>
+              <p className="fx-muted mt-1 text-sm">Bogotá, Colombia · Ferova</p>
               <p className="fx-muted mt-5 leading-relaxed sm:text-lg">{t.linkedinBio}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a href="https://www.linkedin.com/in/maria-fer-calderon" target="_blank" rel="noopener noreferrer" className="fx-btn">
