@@ -9,7 +9,7 @@ import { useAnalytics } from '@/hooks/useAnalytics';
 import SEO from '@/components/SEO';
 import { getPrerenderPost, isPrerendering } from '@/lib/prerender-store';
 import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, pickVariant, type BlogRowI18n } from '@/lib/blog-i18n';
-import { extractFaq, inlineImages, splitForCta, withToc, wordCount } from '@/lib/article-landing';
+import { extractFaq, inlineImages, relatedSpecialties, splitForCta, withToc, wordCount } from '@/lib/article-landing';
 import { SITE_ORIGIN } from '@/config/routes';
 import { CtaBand, FxLink, openFera as openFeraChat } from '@/components/fx/primitives';
 
@@ -334,6 +334,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   // El artículo es una landing (CLAUDE.md §3): héroe, portada, índice, llamada a
   // Fera a mitad del texto, cierre vino y schemas completos.
   const en = lang === 'en';
+  const specialties = relatedSpecialties(en ? 'en' : 'es', post.title, post.keyword, post.category, slug);
   const url = `${SITE_ORIGIN}${postPath}`;
   const blogUrl = `${SITE_ORIGIN}${blogBase}`;
   const { html: tocHtml, toc } = withToc(post.content);
@@ -431,6 +432,19 @@ const BlogPost = ({ lang = 'es' }: Props) => {
               ) : (
                 <article className="prose-blog article-body" dangerouslySetInnerHTML={{ __html: tocHtml }} />
               )}
+              <nav aria-labelledby="servicios-relacionados" className="mt-14 border-t border-[#e7e4f0] pt-10">
+                <h2 id="servicios-relacionados" className="text-2xl">{en ? 'Related services' : 'Servicios relacionados'}</h2>
+                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                  {specialties.map((s) => (
+                    <li key={s.to}>
+                      <Link to={s.to} className="link-tile group flex h-full flex-col gap-2">
+                        <span className="flex items-center justify-between gap-3 font-semibold">{s.label} <ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" /></span>
+                        <span className="fx-muted text-sm leading-relaxed">{s.hint}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             </div>
             <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
               {toc.length > 1 ? (
