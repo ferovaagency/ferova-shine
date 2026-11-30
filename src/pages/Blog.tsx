@@ -97,7 +97,7 @@ const Blog = ({ lang = 'es' }: Props) => {
   });
 
   const seo = lang === 'en'
-    ? { t: 'E-commerce Blog — SEO, Web Apps & AI | Ferova Agency', d: 'Guides and strategies to grow your online store: SEO, conversion, web apps and AI for e-commerce.', p: '/en/blog' }
+    ? { t: 'E-commerce Blog — SEO, Web Apps & AI | Ferova', d: 'Technical SEO guides for agencies and ecommerce teams: audits, migrations, catalog architecture, white label delivery and AI search, by María Fernanda Calderón.', p: '/en/blog' }
     : lang === 'pt'
     ? { t: 'Blog de E-commerce — SEO, Web Apps e IA | Ferova', d: 'Guias e estratégias para crescer sua loja virtual: SEO, conversão, web apps e IA para e-commerce.', p: '/pt/blog' }
     : { t: 'Blog de E-commerce — SEO, Web Apps e IA | Ferova', d: 'Guías y estrategias para hacer crecer tu tienda online: SEO, conversión, web apps e IA para e-commerce.', p: '/blog' };

@@ -6,6 +6,8 @@ export type SeoSpecialtyContent = {
   path: string;
   /** <title> exacto. Si falta: `${title} | siteName`. */
   metaTitle?: string;
+  /** Meta description para Google (150–160). Si falta, se usa `description`, que también es la entradilla del héroe. */
+  metaDescription?: string;
   /** Imagen para redes (og:image). Si falta, la de por defecto del sitio. */
   ogImage?: string;
   eyebrow: string;
@@ -44,9 +46,11 @@ export type SeoSpecialtyContent = {
 const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   agencies: {
     path: "/seo-para-agencias",
-    metaTitle: "SEO marca blanca para agencias: ecommerce y SEO técnico | Ferova",
+    metaDescription:
+      "SEO marca blanca para agencias: auditorías técnicas, catálogos y migraciones bajo tu marca, con precios publicados y sin contratos largos ni cuota de entrada.",
+    metaTitle: "SEO marca blanca para agencias y ecommerce | Ferova",
     eyebrow: "SEO MARCA BLANCA · ECOMMERCE Y SEO TÉCNICO",
-    title: "SEO marca blanca para agencias que venden ecommerce y SEO técnico.",
+    title: "SEO marca blanca para agencias que venden SEO técnico.",
     description:
       "Servicio de SEO marca blanca para agencias: auditorías, arquitectura de catálogos y migraciones entregadas bajo tu marca, con tu logo en cada reporte. Trabajo técnico senior de María Fernanda Calderón, Fractional SEO en Ferova, con precios publicados y garantía por escrito.",
     problem:
@@ -154,8 +158,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   audit: {
     path: "/auditoria-seo-tecnica",
+    metaDescription:
+      "Auditoría SEO técnica para agencias y tiendas online: rastreo, indexación, arquitectura y rendimiento en un plan priorizado y entregado bajo tu marca.",
+    metaTitle: "Auditoría SEO técnica para agencias y ecommerce | Ferova",
     eyebrow: "AUDITORÍA SEO TÉCNICA",
-    title: "Encuentra qué está frenando el crecimiento antes de seguir acumulando tareas SEO.",
+    title: "Auditoría SEO técnica: qué frena tu sitio y qué arreglar primero.",
     description:
       "Una auditoría técnica profunda para convertir problemas de rastreo, indexación, arquitectura y rendimiento en un plan de decisiones priorizado.",
     problem:
@@ -184,8 +191,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   migrations: {
     path: "/migraciones-seo",
+    metaDescription:
+      "Migraciones SEO para agencias y ecommerce: inventario, mapeo de URLs, redirecciones, QA y monitoreo para cambiar de plataforma sin perder tráfico orgánico.",
+    metaTitle: "Migraciones SEO sin perder tráfico orgánico | Ferova",
     eyebrow: "MIGRACIONES SEO",
-    title: "Cambia de plataforma, dominio o arquitectura sin improvisar con tu tráfico orgánico.",
+    title: "Migraciones SEO: cambia de plataforma sin perder tu tráfico.",
     description:
       "Planificación, inventario, mapeo de URLs, QA y monitoreo para reducir el riesgo SEO antes, durante y después de una migración.",
     problem:
@@ -230,9 +240,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
 const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   agencies: {
     path: "/en/white-label-seo-for-agencies",
-    metaTitle: "White Label SEO Services for Ecommerce & Technical SEO | Ferova",
+    metaDescription:
+      "White label SEO services for agencies: technical audits, catalog architecture and migrations under your brand, with published pricing and no long contracts.",
+    metaTitle: "White Label SEO for Agencies and Ecommerce | Ferova",
     eyebrow: "WHITE LABEL SEO SERVICES · ECOMMERCE & TECHNICAL SEO",
-    title: "White label SEO services for agencies that sell ecommerce and technical SEO.",
+    title: "White label SEO for agencies that sell technical SEO.",
     description:
       "White label SEO services for agencies: audits, catalogue architecture and platform migrations delivered under your brand, with your logo on every report. Senior technical work by María Fernanda Calderón, Fractional SEO at Ferova, with published prices and a written guarantee.",
     problem:
@@ -369,8 +381,11 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   audit: {
     path: "/en/technical-seo-audit-services",
+    metaDescription:
+      "Technical SEO audit services for agencies and online stores: crawling, indexation, architecture and performance turned into a prioritised, white label plan.",
+    metaTitle: "Technical SEO Audit Services for Agencies | Ferova",
     eyebrow: "TECHNICAL SEO AUDIT",
-    title: "Find what is actually blocking growth before adding more SEO tasks to the backlog.",
+    title: "Technical SEO audit services: find what is blocking growth first.",
     description:
       "A deep technical audit that turns crawling, indexation, architecture and performance problems into a prioritised set of decisions.",
     problem:
@@ -399,8 +414,11 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   migrations: {
     path: "/en/seo-migration-services",
+    metaDescription:
+      "SEO migration services for agencies and ecommerce: URL inventory and mapping, redirects, QA in staging and post-launch monitoring to protect organic traffic.",
+    metaTitle: "SEO Migration Services for Ecommerce Sites | Ferova",
     eyebrow: "SEO MIGRATIONS",
-    title: "Change platform, domain or architecture without improvising with your organic traffic.",
+    title: "SEO migration services: change platforms without losing traffic.",
     description:
       "Planning, inventory, URL mapping, QA and monitoring to reduce SEO risk before, during and after a migration.",
     problem:
@@ -597,7 +615,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     metaTitle: "Cobertura SEO en vacaciones para agencias | Ferova",
     ogImage: "/campaigns/holiday-seo-coverage.jpg",
     eyebrow: "COBERTURA SEO EN VACACIONES · 19 DIC – 6 ENE",
-    title: "Cobertura SEO en vacaciones: tus clientes atendidos mientras tu equipo descansa.",
+    title: "Cobertura SEO en vacaciones para que descanses sin pendientes.",
     description:
       "Mantenimiento web y SEO de tus clientes en vacaciones: monitoreo diario, urgencias técnicas y tareas del 19 de diciembre al 6 de enero por USD 900, 15 horas.",
     problem:
@@ -684,7 +702,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     metaTitle: "Holiday SEO Coverage for Agencies | Ferova",
     ogImage: "/campaigns/holiday-seo-coverage.jpg",
     eyebrow: "HOLIDAY SEO COVERAGE · DEC 19 – JAN 6",
-    title: "Holiday SEO coverage: your clients looked after while your team is away.",
+    title: "Holiday SEO coverage: client sites covered while you're away.",
     description:
       "Holiday website maintenance and SEO for agency clients: daily monitoring, urgent fixes and scheduled work from December 19 to January 6, USD 900 with 15 hours.",
     problem:

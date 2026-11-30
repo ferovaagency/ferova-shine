@@ -19,8 +19,8 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'GEO para WooCommerce: que la IA cite tu tienda WordPress | Ferova Agency',
-    seoDesc: 'Optimización GEO específica para tiendas WooCommerce/WordPress: schema sin conflictos de plugins, feeds y contenido citable por IA.',
+    seoTitle: 'GEO para WooCommerce: que la IA cite tu tienda WordPress | Ferova',
+    seoDesc: 'GEO para tiendas WooCommerce y WordPress: schema sin conflictos de plugins, feeds de producto limpios y contenido citable para que la IA recomiende tu tienda.',
     eyebrow: 'GEO para WooCommerce',
     h1: 'GEO para tiendas WooCommerce',
     answer: 'WooCommerce corre sobre WordPress, donde los plugins de SEO (Yoast, RankMath) suelen generar Schema.org duplicado o conflictivo con el tema. Ferova Agency limpia y consolida el marcado estructurado de tu tienda WooCommerce, asegurando un único JSON-LD válido por producto, para que ChatGPT, Perplexity y Gemini lean una fuente de verdad clara, no señales contradictorias.',
@@ -40,7 +40,7 @@ const T: Record<Lang, {
     cta: 'Cotizar GEO para mi tienda WooCommerce', ctaSub: 'Auditoría inicial gratuita de plugins y schema actual.',
   },
   pt: {
-    seoTitle: 'GEO para WooCommerce: faça a IA citar sua loja WordPress | Ferova Agency',
+    seoTitle: 'GEO para WooCommerce: faça a IA citar sua loja WordPress | Ferova',
     seoDesc: 'Otimização GEO específica para lojas WooCommerce/WordPress: schema sem conflitos de plugins, feeds e conteúdo citável por IA.',
     eyebrow: 'GEO para WooCommerce',
     h1: 'GEO para lojas WooCommerce',
@@ -61,8 +61,8 @@ const T: Record<Lang, {
     cta: 'Cotar GEO para minha loja WooCommerce', ctaSub: 'Auditoria inicial gratuita de plugins e schema atual.',
   },
   en: {
-    seoTitle: 'GEO for WooCommerce: get AI to cite your WordPress store | Ferova Agency',
-    seoDesc: 'GEO optimization specific to WooCommerce/WordPress stores: conflict-free schema, feeds and AI-citable content.',
+    seoTitle: 'GEO for WooCommerce: get AI to cite your WordPress store | Ferova',
+    seoDesc: 'GEO for WooCommerce and WordPress stores: schema without plugin conflicts, clean product feeds and citable content so ChatGPT and AI engines recommend you.',
     eyebrow: 'GEO for WooCommerce',
     h1: 'GEO for WooCommerce stores',
     answer: 'WooCommerce runs on WordPress, where SEO plugins (Yoast, RankMath) often generate duplicate or conflicting Schema.org markup with the theme. Ferova Agency cleans up and consolidates your WooCommerce store\'s structured markup, ensuring a single valid JSON-LD per product, so ChatGPT, Perplexity and Gemini read one clear source of truth instead of contradictory signals.',

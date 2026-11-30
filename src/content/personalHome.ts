@@ -67,9 +67,9 @@ export interface PersonalHomeContent {
 
 const ES: PersonalHomeContent = {
   path: "/",
-  seoTitle: "María Fer · SEO técnico y proyectos web para agencias | Ferova",
+  seoTitle: "María Fer · SEO técnico y web para agencias | Ferova",
   seoDesc:
-    "Criterio técnico, implementación y entregas documentadas para agencias. Trabaja con María Fer por tarea, horas o capacidad mensual.",
+    "SEO técnico senior para agencias: auditorías, migraciones y SEO para ecommerce en marca blanca. Trabaja con María Fer por tarea, por horas o capacidad mensual.",
   heroEyebrow: "Tu aliada técnica para agencias",
   heroTitleA: "Soy María Fer. Me sumo a tu equipo para resolver ",
   heroTitleEm: "SEO y web.",
@@ -202,7 +202,7 @@ const EN: PersonalHomeContent = {
   path: "/en",
   seoTitle: "María Fer · Senior technical SEO for agencies | Ferova",
   seoDesc:
-    "Technical judgement, implementation and documented deliverables for agencies. Work with María Fer by task, by hours, or as monthly capacity. White label available.",
+    "Technical SEO for agencies from María Fer, Fractional SEO at Ferova: judgement, implementation and documented deliverables by task, hour or month, white label.",
   heroEyebrow: "Your technical partner for agencies",
   heroTitleA: "I'm María Fer. I join your team to resolve ",
   heroTitleEm: "SEO and web.",

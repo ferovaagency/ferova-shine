@@ -100,7 +100,7 @@ export default function SeoSpecialtyPage({
     <div className="fx-site min-h-screen">
       <SEO
         title={content.metaTitle ?? `${content.title} | ${ui.siteName}`}
-        description={content.description}
+        description={content.metaDescription ?? content.description}
         path={content.path}
         lang={lang}
         image={content.ogImage}

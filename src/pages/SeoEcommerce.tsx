@@ -215,7 +215,7 @@ const SeoEcommerce = ({ lang = 'es' }: Props) => {
   };
 
   const seo = lang === 'en'
-    ? { t: 'E-commerce SEO + GEO + AEO — Ferova Agency', d: 'SEO for online stores that ranks on Google and gets cited by ChatGPT, Perplexity and AI Overviews. Generative Engine Optimization (GEO) included.', p: '/en/services/ecommerce-seo' }
+    ? { t: 'E-commerce SEO + GEO + AEO — Ferova', d: 'Ecommerce SEO for online stores that need to rank on Google and get cited by ChatGPT, Perplexity and AI Overviews, with catalog architecture and GEO included.', p: '/en/services/ecommerce-seo' }
     : lang === 'pt'
     ? { t: 'SEO para E-commerce + GEO + AEO — Ferova', d: 'SEO para lojas virtuais que ranqueia no Google e é citado por ChatGPT, Perplexity e AI Overviews. GEO (Generative Engine Optimization) incluído.', p: '/pt/seo-ecommerce' }
     : { t: 'SEO para Ecommerce + GEO + IAO — Ferova', d: 'SEO para tiendas online que posiciona en Google y es citado por ChatGPT, Perplexity y AI Overviews. GEO (Generative Engine Optimization) incluido.', p: '/servicios/seo-ecommerce' };

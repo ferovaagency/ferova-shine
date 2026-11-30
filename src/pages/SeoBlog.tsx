@@ -98,7 +98,7 @@ export default function SeoBlog() {
 
   return (
     <div className="fx-site min-h-screen">
-      <SEO title="Blog de SEO técnico, ecommerce y búsqueda con IA | Ferova" description="Análisis y guías sobre SEO técnico, ecommerce, trabajo con agencias, migraciones y preparación para nuevas interfaces de búsqueda." path="/blog" lang="es" breadcrumbs={BREADCRUMBS} jsonLd={blogSchema} />
+      <SEO title="Blog de SEO técnico, ecommerce y búsqueda con IA | Ferova" description="Blog de SEO técnico para agencias y ecommerce: guías sobre auditorías, migraciones, arquitectura de catálogos y preparación para búsquedas con IA, con criterio." path="/blog" lang="es" breadcrumbs={BREADCRUMBS} jsonLd={blogSchema} />
       <Header lang="es" />
       <main id="contenido-principal" className="pt-20">
         <PageHero

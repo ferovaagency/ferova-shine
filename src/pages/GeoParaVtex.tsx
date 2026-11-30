@@ -19,8 +19,8 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'GEO para VTEX: citabilidad de IA para ecommerce enterprise LATAM | Ferova Agency',
-    seoDesc: 'GEO enterprise para operaciones VTEX en LATAM: catálogos grandes, VTEX IO, arquitectura headless y datos estructurados a escala.',
+    seoTitle: 'GEO para VTEX: que la IA cite tu ecommerce enterprise | Ferova',
+    seoDesc: 'GEO enterprise para tiendas VTEX en LATAM: catálogos grandes, VTEX IO, arquitectura headless y datos estructurados a escala para que la IA cite tu ecommerce.',
     eyebrow: 'GEO para VTEX · Enterprise',
     h1: 'GEO para operaciones VTEX',
     answer: 'VTEX domina el ecommerce enterprise en LATAM, pero sus catálogos grandes y arquitecturas headless/VTEX IO requieren un enfoque distinto al de una tienda pequeña: automatización de Schema.org a nivel de miles de SKUs, no ediciones manuales. Ferova Agency implementa GEO a escala para operaciones VTEX, integrando con tu catálogo maestro y tu equipo técnico interno.',
@@ -40,7 +40,7 @@ const T: Record<Lang, {
     cta: 'Agendar diagnóstico enterprise VTEX', ctaSub: 'Llamada de 30 minutos con tu equipo técnico y de marketing.',
   },
   pt: {
-    seoTitle: 'GEO para VTEX: citabilidade de IA para e-commerce enterprise LATAM | Ferova Agency',
+    seoTitle: 'GEO para VTEX: citabilidade de IA para e-commerce enterprise LATAM | Ferova',
     seoDesc: 'GEO enterprise para operações VTEX na LATAM: catálogos grandes, VTEX IO, arquitetura headless e dados estruturados em escala.',
     eyebrow: 'GEO para VTEX · Enterprise',
     h1: 'GEO para operações VTEX',
@@ -61,8 +61,8 @@ const T: Record<Lang, {
     cta: 'Agendar diagnóstico enterprise VTEX', ctaSub: 'Chamada de 30 minutos com sua equipe técnica e de marketing.',
   },
   en: {
-    seoTitle: 'GEO for VTEX: AI citability for enterprise LATAM e-commerce | Ferova Agency',
-    seoDesc: 'Enterprise GEO for VTEX operations in LATAM: large catalogs, VTEX IO, headless architecture and structured data at scale.',
+    seoTitle: 'GEO for VTEX: get AI to cite your enterprise store | Ferova',
+    seoDesc: 'Enterprise GEO for VTEX stores in LATAM: large catalogs, VTEX IO, headless architecture and structured data at scale so AI engines can cite your ecommerce.',
     eyebrow: 'GEO for VTEX · Enterprise',
     h1: 'GEO for VTEX operations',
     answer: 'VTEX dominates enterprise e-commerce in LATAM, but its large catalogs and headless/VTEX IO architectures need a different approach than a small store: automated Schema.org at the scale of thousands of SKUs, not manual edits. Ferova Agency implements GEO at scale for VTEX operations, integrating with your master catalog and internal technical team.',

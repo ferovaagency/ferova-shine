@@ -23,8 +23,8 @@ const T: Record<Lang, {
 }> = {
   es: {
     seoTitle: 'Evaluador de preparación para AI Search | Ferova',
-    seoDesc: 'Autoevalúa las bases técnicas, de contenido y autoridad de tu ecommerce para AI Search. Resultado orientativo; no mide menciones reales.',
-    h1: '¿Qué tan preparada está tu marca para aparecer en respuestas de IA?',
+    seoDesc: 'Autoevalúa en cinco preguntas las bases técnicas, de contenido y autoridad de tu ecommerce para AI Search. Resultado orientativo: no mide menciones reales.',
+    h1: 'Evaluador de preparación para AI Search: ¿está lista tu marca?',
     answer: 'Responde cinco preguntas para revisar las bases técnicas, de contenido y autoridad que pueden ayudar a que una marca sea comprendida por motores como ChatGPT, Perplexity y Gemini. Es una autoevaluación orientativa: no mide visibilidad, menciones reales ni garantiza apariciones.',
     questions: [
       { id: 'schema', label: '¿Tu web tiene datos estructurados Schema.org (Organization, Product, FAQPage)?' },
@@ -42,7 +42,7 @@ const T: Record<Lang, {
     cta: 'Solicitar diagnóstico completo por WhatsApp', ctaSub: 'Enviamos tu resultado y una lectura personalizada.',
   },
   pt: {
-    seoTitle: 'Calculadora de Visibilidade IA para E-commerce | Ferova Agency',
+    seoTitle: 'Calculadora de Visibilidade IA para E-commerce | Ferova',
     seoDesc: 'Responda 5 perguntas e descubra o quão citável é sua loja online para ChatGPT, Perplexity e Gemini. Grátis, resultado imediato.',
     h1: 'Calculadora de Visibilidade IA',
     answer: 'Responda estas 5 perguntas sobre sua loja online e obtenha uma pontuação estimada de quão preparada sua marca está para ser citada por ChatGPT, Perplexity e Gemini. É uma estimativa rápida, não uma auditoria completa — para isso oferecemos um diagnóstico gratuito pelo WhatsApp.',
@@ -62,8 +62,8 @@ const T: Record<Lang, {
     cta: 'Solicitar diagnóstico completo pelo WhatsApp', ctaSub: 'Enviamos seu resultado e uma leitura personalizada.',
   },
   en: {
-    seoTitle: 'AI Visibility Calculator for E-commerce | Ferova Agency',
-    seoDesc: 'Answer 5 questions and find out how citable your online store is for ChatGPT, Perplexity and Gemini. Free, instant result.',
+    seoTitle: 'AI Visibility Calculator for E-commerce | Ferova',
+    seoDesc: 'Answer five questions to check the technical, content and authority basics that help ChatGPT, Perplexity and Gemini understand your store. Free, instant result.',
     h1: 'AI Visibility Calculator',
     answer: 'Answer these 5 questions about your online store and get an estimated score of how ready your brand is to be cited by ChatGPT, Perplexity and Gemini. It\'s a quick estimate, not a full audit — for that we offer a free diagnosis over WhatsApp.',
     questions: [

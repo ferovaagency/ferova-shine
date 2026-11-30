@@ -40,7 +40,7 @@ const faqs = [
 ];
 
 const PATH = "/servicios/seo-ecommerce";
-const DESCRIPTION = "Consultoría SEO senior para ecommerce: arquitectura de catálogo, SEO técnico, migraciones, contenido y preparación para AI Search.";
+const DESCRIPTION = "Consultoría SEO senior para ecommerce: arquitectura de catálogo, SEO técnico, migraciones, contenido y preparación para AI Search en Shopify, WooCommerce y más.";
 
 /** /servicios/seo-ecommerce con el sistema de diseño de Ferova. */
 export default function SeoEcommerceEs() {
@@ -59,7 +59,7 @@ export default function SeoEcommerceEs() {
   return (
     <div className="fx-site min-h-screen">
       <SEO
-        title="SEO para Ecommerce: estrategia técnica y crecimiento orgánico | Ferova"
+        title="SEO para ecommerce: estrategia técnica y orgánica | Ferova"
         description={DESCRIPTION}
         path={PATH}
         lang="es"
@@ -70,7 +70,7 @@ export default function SeoEcommerceEs() {
       <main id="contenido-principal" className="pt-20">
         <PageHero
           eyebrow="SEO para ecommerce"
-          title="Convierte la complejidad de tu ecommerce en una arquitectura que Google pueda entender y el negocio pueda aprovechar."
+          title="SEO para ecommerce: una arquitectura que Google entienda y venda."
           intro="Trabajo con catálogos, categorías, facetas, productos y equipos técnicos para detectar bloqueos, priorizar oportunidades y construir crecimiento orgánico sostenible."
           breadcrumbs={crumbs}
         >

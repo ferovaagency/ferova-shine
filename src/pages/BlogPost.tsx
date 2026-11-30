@@ -260,7 +260,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
     };
     return (
       <div className="fx-site min-h-screen">
-        <SEO title={staticPost.seoTitle || `${staticPost.title} — Ferova Agency`} description={staticPost.content[0]?.slice(0, 155) || staticPost.title} path={postPath} lang={lang} type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Blog', path: blogBase }, { name: staticPost.title, path: postPath }]} />
+        <SEO title={staticPost.seoTitle || `${staticPost.title} — Ferova`} description={staticPost.content[0]?.slice(0, 155) || staticPost.title} path={postPath} lang={lang} type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Blog', path: blogBase }, { name: staticPost.title, path: postPath }]} />
         <Header currentLang={lang} />
         <main id="contenido-principal" className="pt-20">
           <section className="page-hero on-dark grid-field">
@@ -321,7 +321,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const postPath = `${blogBase}/${slug}`;
   // Mantiene el título entre 30 y 60 caracteres, incluyendo la marca
   const buildSeoTitle = (raw: string) => {
-    const brand = ' — Ferova Agency';
+    const brand = ' — Ferova';
     const full = `${raw}${brand}`;
     if (full.length <= 60) return full;
     const short = ' — Ferova';

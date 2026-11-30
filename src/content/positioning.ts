@@ -270,7 +270,7 @@ export const POSITIONING: Record<PositioningKind, PositioningContent> = {
 
     metaTitle: "Map Ranking Alternative for Ecommerce White Label SEO",
     metaDescription:
-      "Map Ranking is built for local SEO and Google Maps. If your agency's clients are online stores, compare scope, prices and fit with an ecommerce and technical SEO white label partner.",
+      "Map Ranking is built for local SEO and Google Maps. If your agency's clients are online stores, compare scope, pricing and fit with an ecommerce SEO partner.",
 
     eyebrow: "Comparison · White label SEO · Ecommerce",
     h1: "A Map Ranking alternative for agencies whose clients sell online",

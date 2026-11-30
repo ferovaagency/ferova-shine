@@ -20,8 +20,8 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'Estudio de Visibilidad IA en Ecommerce Hispano 2026 | Ferova Agency',
-    seoDesc: 'Ferova Agency mide cuántas tiendas online hispanohablantes son citadas por ChatGPT, Perplexity y Gemini. Metodología abierta y resultados públicos.',
+    seoTitle: 'Estudio de Visibilidad IA en Ecommerce Hispano 2026 | Ferova',
+    seoDesc: 'Ferova mide cuántas tiendas online hispanohablantes son citadas por ChatGPT, Perplexity y Gemini en 2026. Metodología abierta, resultados públicos y hallazgos.',
     eyebrow: 'Estudio 2026',
     h1: 'Estudio de Visibilidad IA en Ecommerce Hispano',
     answer: 'Este es un estudio en curso de Ferova Agency que audita cuántas tiendas online hispanohablantes de Colombia, LATAM, Miami y España aparecen citadas cuando se le pregunta a ChatGPT, Perplexity, Gemini y Claude por categorías de producto específicas, sin mencionar la marca. Publicamos la metodología completa y actualizamos los resultados a medida que se cierra cada ronda de medición.',
@@ -44,7 +44,7 @@ const T: Record<Lang, {
     cta: 'Sumar mi tienda al estudio', ctaSub: 'Participación gratuita, sin compromiso comercial.',
   },
   pt: {
-    seoTitle: 'Estudo de Visibilidade IA no E-commerce Hispânico 2026 | Ferova Agency',
+    seoTitle: 'Estudo de Visibilidade IA no E-commerce Hispânico 2026 | Ferova',
     seoDesc: 'A Ferova Agency mede quantas lojas online hispanofalantes são citadas por ChatGPT, Perplexity e Gemini. Metodologia aberta e resultados públicos.',
     eyebrow: 'Estudo 2026',
     h1: 'Estudo de Visibilidade IA no E-commerce Hispânico',
@@ -68,8 +68,8 @@ const T: Record<Lang, {
     cta: 'Somar minha loja ao estudo', ctaSub: 'Participação gratuita, sem compromisso comercial.',
   },
   en: {
-    seoTitle: 'AI Visibility Study of Spanish-Speaking E-commerce 2026 | Ferova Agency',
-    seoDesc: 'Ferova Agency measures how many Spanish-speaking online stores get cited by ChatGPT, Perplexity and Gemini. Open methodology, public results.',
+    seoTitle: 'AI Visibility Study of Spanish-Speaking E-commerce 2026 | Ferova',
+    seoDesc: 'Ferova measures how many Spanish-speaking online stores get cited by ChatGPT, Perplexity and Gemini in 2026. Open methodology, public results and next steps.',
     eyebrow: '2026 Study',
     h1: 'AI Visibility Study of Spanish-Speaking E-commerce',
     answer: 'This is an ongoing Ferova Agency study auditing how many Spanish-speaking online stores from Colombia, LATAM, Miami and Spain get cited when ChatGPT, Perplexity, Gemini and Claude are asked about specific product categories, without naming the brand. We publish the full methodology and update results as each measurement round closes.',

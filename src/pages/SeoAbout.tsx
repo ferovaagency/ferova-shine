@@ -71,8 +71,8 @@ const COPY = {
   },
   en: {
     path: "/en/about-me",
-    title: "María Fernanda Calderón, Fractional SEO | Ferova",
-    desc: "María Fernanda Calderón, Fractional SEO at Ferova: senior technical and white label SEO for agencies and ecommerce, with traceable decisions and direct collaboration.",
+    title: "About María Fernanda Calderón, Fractional SEO | Ferova",
+    desc: "María Fernanda Calderón, Fractional SEO at Ferova: senior technical and white label SEO for agencies and ecommerce, with traceable decisions and direct work.",
     home: "Home", crumb: "About me",
     eyebrow: "About me",
     h1: "Senior judgement for SEO decisions that cannot be improvised.",

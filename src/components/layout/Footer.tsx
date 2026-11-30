@@ -156,6 +156,8 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
                 <img
                   src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
                   alt="TechBehemoths Verification"
+                  width={48}
+                  height={48}
                   loading="lazy"
                   className="h-12 w-auto"
                 />

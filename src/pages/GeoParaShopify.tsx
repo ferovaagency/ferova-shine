@@ -19,8 +19,8 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'GEO para Shopify: que ChatGPT recomiende tu tienda | Ferova Agency',
-    seoDesc: 'Optimización GEO específica para tiendas Shopify: metafields, Schema Product/Offer y feeds estructurados para que los LLM citen tu catálogo.',
+    seoTitle: 'GEO para Shopify: que ChatGPT recomiende tu tienda | Ferova',
+    seoDesc: 'GEO para Shopify: metafields, schema Product y Offer, feeds estructurados y contenido citable para que ChatGPT y otros motores de IA recomienden tu catálogo.',
     eyebrow: 'GEO para Shopify',
     h1: 'GEO para tiendas Shopify',
     answer: 'Shopify expone tu catálogo con metafields y una API que facilita el marcado Schema.org de productos — pero por defecto no está optimizado para que un LLM lo cite. Ferova Agency configura tus metafields, feeds de producto y datos estructurados de Shopify para que ChatGPT, Perplexity y Gemini puedan recomendar tus productos específicos, no solo tu categoría genérica.',
@@ -40,7 +40,7 @@ const T: Record<Lang, {
     cta: 'Cotizar GEO para mi tienda Shopify', ctaSub: 'Auditoría inicial gratuita de tu catálogo y schema actual.',
   },
   pt: {
-    seoTitle: 'GEO para Shopify: faça o ChatGPT recomendar sua loja | Ferova Agency',
+    seoTitle: 'GEO para Shopify: faça o ChatGPT recomendar sua loja | Ferova',
     seoDesc: 'Otimização GEO específica para lojas Shopify: metafields, Schema Product/Offer e feeds estruturados para que os LLMs citem seu catálogo.',
     eyebrow: 'GEO para Shopify',
     h1: 'GEO para lojas Shopify',
@@ -61,8 +61,8 @@ const T: Record<Lang, {
     cta: 'Cotar GEO para minha loja Shopify', ctaSub: 'Auditoria inicial gratuita do seu catálogo e schema atual.',
   },
   en: {
-    seoTitle: 'GEO for Shopify: get ChatGPT to recommend your store | Ferova Agency',
-    seoDesc: 'GEO optimization specific to Shopify stores: metafields, Product/Offer Schema and structured feeds so LLMs cite your catalog.',
+    seoTitle: 'GEO for Shopify: get ChatGPT to recommend your store | Ferova',
+    seoDesc: 'GEO for Shopify stores: metafields, Product and Offer schema, structured feeds and citable content so ChatGPT and other AI engines can recommend your catalog.',
     eyebrow: 'GEO for Shopify',
     h1: 'GEO for Shopify stores',
     answer: 'Shopify exposes your catalog through metafields and an API that makes Schema.org product markup easy — but it\'s not optimized by default for LLM citation. Ferova Agency configures your Shopify metafields, product feeds and structured data so ChatGPT, Perplexity and Gemini can recommend your specific products, not just your generic category.',

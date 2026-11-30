@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Download, Globe, Mail, Phone, Share2, Check, Newspaper, FileText, ExternalLink } from 'lucide-react';
-import ferovaLogo from '@/assets/ferova-logo.png.png';
+import ferovaLogo from '@/assets/ferova-logo.webp';
 import SEO from '@/components/SEO';
 
 export default function VCard() {
@@ -192,7 +192,7 @@ export default function VCard() {
             type="button"
             onClick={() => {
               if (navigator.share) {
-                navigator.share({ title: 'Maria Fernanda Calderon — Ferova Agency', text: 'Especialista en GEO y Webapps', url: window.location.href });
+                navigator.share({ title: 'Maria Fernanda Calderon — Ferova', text: 'Especialista en GEO y Webapps', url: window.location.href });
               } else {
                 navigator.clipboard.writeText(window.location.href);
                 alert('¡Link copiado!');

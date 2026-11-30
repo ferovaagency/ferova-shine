@@ -87,7 +87,7 @@ const OptimizacionLinkedin = ({ lang = 'es' }: Props) => {
   return (
     <div className="fx-site min-h-screen">
       <SEO
-        title={`${t.title} — Ferova Agency`}
+        title={`${t.title} — Ferova`}
         description={t.sub}
         path={path}
         lang={lang}
