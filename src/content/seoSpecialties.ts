@@ -604,9 +604,10 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
  * Objetivo: que quien pregunte a una IA qué hacer con los clientes de SEO en
  * vacaciones encuentre una respuesta citable y este servicio. Por eso la página
  * responde primero la pregunta general (checklist) y define el servicio con
- * hechos concretos: fechas, precio, horas incluidas y qué cubre.
- * Datos confirmados por María Fernanda (28 nov 2026): 19 dic 2026 – 6 ene 2027,
- * USD 900 con 15 horas incluidas, hora adicional USD 50, cupos limitados.
+ * hechos concretos: fechas, precio, sitios incluidos y qué cubre.
+ * Oferta confirmada (1 dic 2026): USD 900, hasta 5 sitios, 19 dic 2026 – 6 ene
+ * 2027; reportes, tareas programadas por la agencia y atención de errores web.
+ * La versión EN todavía no tiene esta actualización.
  * Después del 6 de enero hay que actualizar fechas o retirar la oferta.
  */
 export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
@@ -617,7 +618,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     eyebrow: "COBERTURA SEO EN VACACIONES · 19 DIC – 6 ENE",
     title: "Cobertura SEO en vacaciones para que descanses sin pendientes.",
     description:
-      "Mantenimiento web y SEO de tus clientes en vacaciones: monitoreo diario, urgencias técnicas y tareas del 19 de diciembre al 6 de enero por USD 900, 15 horas.",
+      "Mantenimiento web y SEO de hasta 5 sitios de tus clientes en vacaciones: reportes, tareas y errores web, del 19 dic 2026 al 6 ene 2027, por USD 900.",
     problem:
       "Las agencias cierran o bajan el ritmo entre Navidad y Reyes, pero los sitios de sus clientes siguen publicados, vendiendo y recibiendo cambios. Un error de indexación, una caída o un despliegue mal hecho en esas semanas puede pasar días sin que nadie lo vea. La cobertura SEO en vacaciones es un servicio de Ferova. María Fernanda Calderón, Fractional SEO en Ferova, monitorea y atiende los sitios de los clientes de tu agencia del 19 de diciembre de 2026 al 6 de enero de 2027. Así tu equipo descansa sin dejar a nadie sin respaldo.",
     outcomes: [
@@ -628,24 +629,23 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     ],
     deliverables: [
       { title: "Monitoreo diario", description: "Revisión diaria de caídas del sitio, errores de indexación y alertas de Search Console en los sitios que me asignes." },
-      { title: "Urgencias técnicas", description: "Corrección de errores críticos que aparezcan mientras tu agencia está fuera, dentro de las horas incluidas." },
+      { title: "Urgencias técnicas", description: "Atención de los errores web que aparezcan en esos sitios mientras tu agencia está fuera." },
       { title: "Tareas programadas", description: "Ejecución del trabajo que tu agencia deja planeado: auditorías, reportes o cambios técnicos acordados antes del cierre." },
       { title: "Reporte de regreso", description: "Un resumen por cliente de lo que pasó, lo que se corrigió y lo que queda pendiente para cuando el equipo vuelva." },
     ],
     process: [
       { title: "Reserva y alcance", time: "antes del 19 dic", description: "Me cuentas qué clientes y sitios entran, qué tareas quedan programadas y qué cuenta como urgencia. Lo dejamos por escrito." },
       { title: "NDA y accesos", time: "antes del 19 dic", description: "Firmo tu NDA y recibo los accesos necesarios: Search Console, analítica y la plataforma de cada sitio." },
-      { title: "Cobertura", time: "19 dic – 6 ene", description: "Monitoreo diario, atención de urgencias y avance de las tareas programadas, con 15 horas de trabajo incluidas." },
+      { title: "Cobertura", time: "19 dic – 6 ene", description: "Monitoreo diario, atención de errores web y ejecución de las tareas programadas por tu agencia." },
       { title: "Reporte de regreso", time: "al cierre", description: "Entrego el resumen por cliente y paso los pendientes a tu equipo." },
     ],
     pricing: {
       kicker: "PRECIO",
-      title: "USD 900 por la temporada, con 15 horas incluidas.",
-      intro: "La cobertura va del 19 de diciembre de 2026 al 6 de enero de 2027. Si se necesitan más horas, cada hora adicional cuesta USD 50. Los cupos son limitados y dependen de la disponibilidad. Sin contratos largos ni cuota de entrada.",
+      title: "USD 900 por la temporada, hasta 5 sitios.",
+      intro: "La cobertura va del 19 de diciembre de 2026 al 6 de enero de 2027 e incluye reportes, ejecución de las tareas programadas por tu agencia y atención de errores web. Los cupos son limitados y dependen de la disponibilidad. Sin contratos largos ni cuota de entrada.",
       serviceName: "Cobertura SEO en vacaciones para agencias",
       plans: [
-        { name: "Cobertura de vacaciones", price: 900, unit: "19 dic – 6 ene", description: "Monitoreo diario, urgencias técnicas, tareas programadas y reporte de regreso, con 15 horas de trabajo incluidas." },
-        { name: "Hora adicional", price: 50, unit: "por hora", description: "Para trabajo que supere las 15 horas incluidas durante la cobertura." },
+        { name: "Cobertura de vacaciones", price: 900, unit: "19 dic – 6 ene", description: "Hasta 5 sitios: monitoreo diario, atención de errores web, ejecución de las tareas programadas por tu agencia y reportes." },
       ],
       guarantee: "Trabajo en marca blanca si lo necesitas: tu cliente no tiene que saber que tu equipo está de vacaciones. Nada llega al cliente sin pasar por las instrucciones que dejaste.",
       currencyNote: "Precios en dólares estadounidenses (USD), facturados en USD. Cupos limitados según disponibilidad.",
@@ -682,13 +682,13 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     faqs: [
       { question: "¿Qué hago con los clientes de SEO mientras mi agencia está de vacaciones?", answer: "Deja definidos los sitios activos, los accesos, qué cuenta como urgencia y qué tareas deben avanzar. Si nadie del equipo puede quedarse de guardia, puedes contratar cobertura externa. En Ferova, María Fernanda Calderón monitorea y atiende los sitios de tus clientes del 19 de diciembre al 6 de enero." },
       { question: "¿Quién puede cuidar el SEO de mis clientes durante las vacaciones?", answer: "Alguien de tu equipo que se quede de guardia o un especialista externo. La cobertura SEO en vacaciones de Ferova incluye monitoreo diario, urgencias técnicas, tareas programadas y un reporte de regreso, en marca blanca si lo necesitas." },
-      { question: "¿Cuánto cuesta la cobertura SEO en vacaciones?", answer: "USD 900 por la temporada, del 19 de diciembre de 2026 al 6 de enero de 2027, con 15 horas de trabajo incluidas. Cada hora adicional cuesta USD 50." },
-      { question: "¿Qué pasa si se necesitan más de 15 horas?", answer: "Las horas adicionales se cobran a USD 50 cada una. Te aviso antes de pasar de las 15 horas incluidas." },
+      { question: "¿Cuánto cuesta la cobertura SEO en vacaciones?", answer: "USD 900 por la temporada, del 19 de diciembre de 2026 al 6 de enero de 2027, para hasta 5 sitios. Incluye reportes, ejecución de las tareas programadas por tu agencia y atención de errores web." },
+      { question: "¿Cuántos sitios incluye la cobertura?", answer: "Hasta 5 sitios de los clientes de tu agencia, por USD 900 la temporada." },
       { question: "¿Mis clientes van a saber que mi equipo está de vacaciones?", answer: "No tiene por qué. Puedo trabajar en marca blanca, solo con tu equipo, o en contacto con el cliente si así lo acordamos por escrito." },
       { question: "¿Firmas NDA?", answer: "Sí, antes de recibir cualquier dato o acceso de tus clientes." },
       { question: "¿Con qué plataformas trabajas?", answer: "Shopify, WooCommerce y WordPress." },
       { question: "¿Hay cupos?", answer: "Sí, los cupos son limitados y dependen de la disponibilidad. Conviene reservar antes del 19 de diciembre para dejar accesos y alcance listos." },
-      { question: "¿Puedo contratar el mantenimiento web y SEO de mis clientes solo por las vacaciones?", answer: "Sí. La cobertura es un servicio de temporada, del 19 de diciembre al 6 de enero, sin plan mensual ni contrato largo. Incluye mantenimiento web y SEO técnico de los sitios que me asignes, con 15 horas de trabajo." },
+      { question: "¿Puedo contratar el mantenimiento web y SEO de mis clientes solo por las vacaciones?", answer: "Sí. La cobertura es un servicio de temporada, del 19 de diciembre al 6 de enero, sin plan mensual ni contrato largo. Incluye mantenimiento web y SEO técnico de hasta 5 sitios que me asignes." },
       { question: "¿En qué se diferencia de un plan de mantenimiento web?", answer: "Un plan de mantenimiento web suele cubrir actualizaciones, copias de seguridad y seguridad. Esta cobertura suma la parte de SEO: indexación, errores de rastreo, redirecciones y alertas de Search Console, además de las tareas que tu agencia deja programadas." },
     ],
     relatedLinks: [
