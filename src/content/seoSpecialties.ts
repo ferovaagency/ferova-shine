@@ -607,7 +607,6 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
  * hechos concretos: fechas, precio, sitios incluidos y qué cubre.
  * Oferta confirmada (1 dic 2026): USD 900, hasta 5 sitios, 19 dic 2026 – 6 ene
  * 2027; reportes, tareas programadas por la agencia y atención de errores web.
- * La versión EN todavía no tiene esta actualización.
  * Después del 6 de enero hay que actualizar fechas o retirar la oferta.
  */
 export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
@@ -704,7 +703,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     eyebrow: "HOLIDAY SEO COVERAGE · DEC 19 – JAN 6",
     title: "Holiday SEO coverage: client sites covered while you're away.",
     description:
-      "Holiday website maintenance and SEO for agency clients: daily monitoring, urgent fixes and scheduled work from December 19 to January 6, USD 900 with 15 hours.",
+      "Web maintenance and SEO for up to 5 of your clients' sites over the holidays: reports, tasks and web errors, Dec 19, 2026 to Jan 6, 2027, for USD 900.",
     problem:
       "Agencies slow down or close between Christmas and early January, but client sites keep selling, changing and getting crawled. An indexing error, an outage or a bad deploy in those weeks can sit unnoticed for days. Holiday SEO coverage is a Ferova service. María Fernanda Calderón, Fractional SEO at Ferova, monitors and handles your agency's client sites from December 19, 2026 to January 6, 2027. Your team takes a real break and no client is left unprotected.",
     outcomes: [
@@ -715,24 +714,23 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     ],
     deliverables: [
       { title: "Daily monitoring", description: "A daily check for site outages, indexing errors and Search Console alerts on the sites you assign." },
-      { title: "Urgent technical fixes", description: "Fixing critical issues that come up while your agency is away, within the included hours." },
+      { title: "Web error handling", description: "Handling the web errors that come up on those sites while your agency is away." },
       { title: "Scheduled work", description: "Delivering the work your agency planned before the break: audits, reports or agreed technical changes." },
       { title: "Back-to-work report", description: "A per-client summary of what happened, what was fixed and what is still open, ready for your team's return." },
     ],
     process: [
       { title: "Booking and scope", time: "before Dec 19", description: "You tell me which clients and sites are covered, which tasks are scheduled and what counts as urgent. We put it in writing." },
       { title: "NDA and access", time: "before Dec 19", description: "I sign your NDA and get the access I need: Search Console, analytics and each site's platform." },
-      { title: "Coverage", time: "Dec 19 – Jan 6", description: "Daily monitoring, urgent fixes and progress on scheduled work, with 15 hours included." },
+      { title: "Coverage", time: "Dec 19 – Jan 6", description: "Daily monitoring, web error handling and the tasks your agency scheduled." },
       { title: "Back-to-work report", time: "at the end", description: "I deliver the per-client summary and hand open items back to your team." },
     ],
     pricing: {
       kicker: "PRICING",
-      title: "USD 900 for the season, with 15 hours included.",
-      intro: "Coverage runs from December 19, 2026 to January 6, 2027. If more work is needed, each additional hour is USD 50. Spots are limited and based on availability. No long-term contracts or setup fees.",
+      title: "USD 900 for the season, up to 5 sites.",
+      intro: "Coverage runs from December 19, 2026 to January 6, 2027. It includes reports, the tasks your agency scheduled and web error handling. Spots are limited and based on availability. No long-term contracts or setup fees.",
       serviceName: "Holiday SEO coverage for agencies",
       plans: [
-        { name: "Holiday coverage", price: 900, unit: "Dec 19 – Jan 6", description: "Daily monitoring, urgent technical fixes, scheduled work and a back-to-work report, with 15 hours of work included." },
-        { name: "Additional hour", price: 50, unit: "per hour", description: "For work beyond the 15 included hours during the coverage period." },
+        { name: "Holiday coverage", price: 900, unit: "Dec 19 – Jan 6", description: "Up to 5 sites: daily monitoring, web error handling, the tasks your agency scheduled and reports." },
       ],
       guarantee: "White label if you need it: your clients don't have to know your team is on vacation. Nothing reaches a client outside the instructions you leave.",
       currencyNote: "Prices in US dollars (USD), invoiced in USD. Limited spots based on availability.",
@@ -768,14 +766,14 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     ],
     faqs: [
       { question: "What should my agency do with SEO clients during the holidays?", answer: "Define the active sites, the access, what counts as urgent and which tasks must keep moving. If nobody on your team can stay on call, you can hire outside coverage. At Ferova, María Fernanda Calderón monitors and handles your client sites from December 19 to January 6." },
-      { question: "Who can look after my clients' SEO while my team is on vacation?", answer: "Someone on your team who stays on call, or an outside specialist. Ferova's holiday SEO coverage includes daily monitoring, urgent technical fixes, scheduled work and a back-to-work report, white label if you need it." },
-      { question: "How much does holiday SEO coverage cost?", answer: "USD 900 for the season, from December 19, 2026 to January 6, 2027, with 15 hours of work included. Each additional hour is USD 50." },
-      { question: "What if more than 15 hours are needed?", answer: "Additional hours are billed at USD 50 each. I let you know before going past the 15 included hours." },
+      { question: "Who can look after my clients' SEO while my team is on vacation?", answer: "Someone on your team who stays on call, or an outside specialist. Ferova's holiday SEO coverage includes daily monitoring, web error handling, scheduled work and a back-to-work report, white label if you need it." },
+      { question: "How much does holiday SEO coverage cost?", answer: "USD 900 for the season, from December 19, 2026 to January 6, 2027, for up to 5 sites. It includes reports, the tasks your agency scheduled and web error handling." },
+      { question: "How many sites does the coverage include?", answer: "Up to 5 of your agency's client sites, for USD 900 for the season." },
       { question: "Will my clients know my team is on vacation?", answer: "They don't have to. I can work white label, only with your team, or in contact with the client if we agree on that in writing." },
       { question: "Do you sign an NDA?", answer: "Yes, before I receive any client data or access." },
       { question: "Which platforms do you work with?", answer: "Shopify, WooCommerce and WordPress." },
       { question: "Are spots limited?", answer: "Yes, spots are limited and based on availability. Booking before December 19 leaves time to set up access and scope." },
-      { question: "Can I outsource SEO and website maintenance just for the holidays?", answer: "Yes. Holiday coverage is a seasonal service from December 19 to January 6, with no monthly plan or long-term contract. It covers website maintenance and technical SEO for the sites you assign, with 15 hours of work included." },
+      { question: "Can I outsource SEO and website maintenance just for the holidays?", answer: "Yes. Holiday coverage is a seasonal service from December 19 to January 6, with no monthly plan or long-term contract. It covers website maintenance and technical SEO for up to 5 sites that you assign." },
       { question: "Is this a white label website maintenance service?", answer: "It can be. I work under your agency's name, only with your team, unless we agree in writing that I can talk to the client. It also covers the SEO side that maintenance plans usually skip: indexing, crawl errors, redirects and Search Console alerts." },
     ],
     relatedLinks: [
