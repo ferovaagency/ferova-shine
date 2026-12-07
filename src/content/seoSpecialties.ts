@@ -6,6 +6,8 @@ export type SeoSpecialtyContent = {
   path: string;
   /** <title> exacto. Si falta: `${title} | siteName`. */
   metaTitle?: string;
+  /** Meta description para Google (150–160). Si falta, se usa `description`, que también es la entradilla del héroe. */
+  metaDescription?: string;
   /** Imagen para redes (og:image). Si falta, la de por defecto del sitio. */
   ogImage?: string;
   eyebrow: string;
@@ -44,9 +46,11 @@ export type SeoSpecialtyContent = {
 const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   agencies: {
     path: "/seo-para-agencias",
-    metaTitle: "SEO marca blanca para agencias: ecommerce y SEO técnico | Ferova",
+    metaDescription:
+      "SEO marca blanca para agencias: auditorías técnicas, catálogos y migraciones bajo tu marca, con precios publicados y sin contratos largos ni cuota de entrada.",
+    metaTitle: "SEO marca blanca para agencias y ecommerce | Ferova",
     eyebrow: "SEO MARCA BLANCA · ECOMMERCE Y SEO TÉCNICO",
-    title: "SEO marca blanca para agencias que venden ecommerce y SEO técnico.",
+    title: "SEO marca blanca para agencias que venden SEO técnico.",
     description:
       "Servicio de SEO marca blanca para agencias: auditorías, arquitectura de catálogos y migraciones entregadas bajo tu marca, con tu logo en cada reporte. Trabajo técnico senior de María Fernanda Calderón, Fractional SEO en Ferova, con precios publicados y garantía por escrito.",
     problem:
@@ -111,7 +115,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
         paragraphs: [
           "La mayoría de los programas de SEO marca blanca están diseñados para negocios locales: un perfil de Google Business, citaciones, reseñas y unas cuantas páginas de servicio. Ese modelo funciona para un consultorio o un taller. No sirve para una tienda con 5.000 productos, 40 filtros y tres caminos para llegar al mismo artículo.",
           "En ecommerce, los ingresos orgánicos los deciden las plantillas, no las páginas sueltas. Una regla de la navegación facetada puede crear decenas de miles de URLs rastreables. Las variantes de producto pueden repartir señales entre duplicados. Los productos agotados necesitan una política, no redirects improvisados. Una migración de plataforma puede borrar años de posiciones en un fin de semana.",
-          "Para ese trabajo está pensado este servicio. Tu agencia conserva el cliente y la relación; yo aporto la profundidad técnica para diagnosticar, priorizar por impacto en ventas y explicarlo de forma que tu equipo lo pueda defender.",
+          "Para ese trabajo está pensado este servicio. Tu agencia conserva el cliente y la relación. Yo aporto la profundidad técnica para diagnosticar, priorizar por impacto en ventas y explicarlo de forma que tu equipo lo pueda defender.",
         ],
       },
       {
@@ -154,8 +158,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   audit: {
     path: "/auditoria-seo-tecnica",
+    metaDescription:
+      "Auditoría SEO técnica para agencias y tiendas online: rastreo, indexación, arquitectura y rendimiento en un plan priorizado y entregado bajo tu marca.",
+    metaTitle: "Auditoría SEO técnica para agencias y ecommerce | Ferova",
     eyebrow: "AUDITORÍA SEO TÉCNICA",
-    title: "Encuentra qué está frenando el crecimiento antes de seguir acumulando tareas SEO.",
+    title: "Auditoría SEO técnica: qué frena tu sitio y qué arreglar primero.",
     description:
       "Una auditoría técnica profunda para convertir problemas de rastreo, indexación, arquitectura y rendimiento en un plan de decisiones priorizado.",
     problem:
@@ -184,8 +191,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   migrations: {
     path: "/migraciones-seo",
+    metaDescription:
+      "Migraciones SEO para agencias y ecommerce: inventario, mapeo de URLs, redirecciones, QA y monitoreo para cambiar de plataforma sin perder tráfico orgánico.",
+    metaTitle: "Migraciones SEO sin perder tráfico orgánico | Ferova",
     eyebrow: "MIGRACIONES SEO",
-    title: "Cambia de plataforma, dominio o arquitectura sin improvisar con tu tráfico orgánico.",
+    title: "Migraciones SEO: cambia de plataforma sin perder tu tráfico.",
     description:
       "Planificación, inventario, mapeo de URLs, QA y monitoreo para reducir el riesgo SEO antes, durante y después de una migración.",
     problem:
@@ -230,9 +240,11 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
 const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   agencies: {
     path: "/en/white-label-seo-for-agencies",
-    metaTitle: "White Label SEO Services for Ecommerce & Technical SEO | Ferova",
+    metaDescription:
+      "White label SEO services for agencies: technical audits, catalog architecture and migrations under your brand, with published pricing and no long contracts.",
+    metaTitle: "White Label SEO for Agencies and Ecommerce | Ferova",
     eyebrow: "WHITE LABEL SEO SERVICES · ECOMMERCE & TECHNICAL SEO",
-    title: "White label SEO services for agencies that sell ecommerce and technical SEO.",
+    title: "White label SEO for agencies that sell technical SEO.",
     description:
       "White label SEO services for agencies: audits, catalogue architecture and platform migrations delivered under your brand, with your logo on every report. Senior technical work by María Fernanda Calderón, Fractional SEO at Ferova, with published prices and a written guarantee.",
     problem:
@@ -297,7 +309,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
         paragraphs: [
           "Most white label SEO programs are designed around local businesses: a Google Business Profile, citations, reviews and a handful of service pages. That model works for a dentist or a plumber. It doesn't transfer to a store with 5,000 products, 40 filters and three ways to reach the same item.",
           "In ecommerce, organic revenue is decided by templates, not by individual pages. One rule in the faceted navigation can create tens of thousands of crawlable URLs. Product variants can split ranking signals across duplicates. Out-of-stock and discontinued products need a policy, not ad hoc redirects. A platform migration can erase years of rankings in a weekend if the URL map is wrong.",
-          "That is the work this white label SEO service is built for. Your agency keeps the client and the relationship; I bring the technical depth to diagnose those problems, prioritise them by revenue impact and explain them in a way your team can defend.",
+          "That is the work this white label SEO service is built for. Your agency keeps the client and the relationship. I bring the technical depth to diagnose those problems, rank them by revenue impact and explain them in a way your team can defend.",
         ],
       },
       {
@@ -369,8 +381,11 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   audit: {
     path: "/en/technical-seo-audit-services",
+    metaDescription:
+      "Technical SEO audit services for agencies and online stores: crawling, indexation, architecture and performance turned into a prioritised, white label plan.",
+    metaTitle: "Technical SEO Audit Services for Agencies | Ferova",
     eyebrow: "TECHNICAL SEO AUDIT",
-    title: "Find what is actually blocking growth before adding more SEO tasks to the backlog.",
+    title: "Technical SEO audit services: find what is blocking growth first.",
     description:
       "A deep technical audit that turns crawling, indexation, architecture and performance problems into a prioritised set of decisions.",
     problem:
@@ -399,8 +414,11 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
   },
   migrations: {
     path: "/en/seo-migration-services",
+    metaDescription:
+      "SEO migration services for agencies and ecommerce: URL inventory and mapping, redirects, QA in staging and post-launch monitoring to protect organic traffic.",
+    metaTitle: "SEO Migration Services for Ecommerce Sites | Ferova",
     eyebrow: "SEO MIGRATIONS",
-    title: "Change platform, domain or architecture without improvising with your organic traffic.",
+    title: "SEO migration services: change platforms without losing traffic.",
     description:
       "Planning, inventory, URL mapping, QA and monitoring to reduce SEO risk before, during and after a migration.",
     problem:
@@ -538,7 +556,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
     {
       heading: "Cuándo conviene contratar SEO por horas",
       paragraphs: [
-        "El modelo por horas sirve cuando tu agencia ya vende SEO o desarrollo web y necesita criterio técnico senior varias veces al mes, pero no lo suficiente para un cargo de tiempo completo. Es el caso típico de agencias de performance, de desarrollo o de ecommerce con varios clientes activos.",
+        "El modelo por horas sirve cuando tu agencia ya vende SEO o desarrollo web y necesita criterio técnico senior varias veces al mes. No lo suficiente para un cargo de tiempo completo. Es el caso típico de agencias de performance, de desarrollo o de ecommerce con varios clientes activos.",
         "Si solo necesitas una entrega concreta, como la auditoría de un sitio o el QA de una migración, te conviene más la tarea con precio cerrado. Si tienes un cliente que necesita trabajo continuo, el plan por sitio es más simple de presupuestar.",
       ],
     },
@@ -558,7 +576,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
     {
       heading: "Por horas, por tarea o por sitio",
       paragraphs: [
-        "Las tres modalidades tienen el mismo nivel técnico y la misma garantía. Cambia la forma de presupuestar: el bloque de horas te da flexibilidad para varios clientes, la tarea fija el precio de una entrega concreta y el plan por sitio cubre el trabajo continuo de un solo cliente.",
+        "Las tres modalidades tienen el mismo nivel técnico y la misma garantía. Cambia la forma de presupuestar. El bloque de horas te da flexibilidad para varios clientes. La tarea fija el precio de una entrega concreta. El plan por sitio cubre el trabajo continuo de un solo cliente.",
       ],
     },
   ],
@@ -586,9 +604,10 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
  * Objetivo: que quien pregunte a una IA qué hacer con los clientes de SEO en
  * vacaciones encuentre una respuesta citable y este servicio. Por eso la página
  * responde primero la pregunta general (checklist) y define el servicio con
- * hechos concretos: fechas, precio, horas incluidas y qué cubre.
- * Datos confirmados por María Fernanda (28 nov 2026): 19 dic 2026 – 6 ene 2027,
- * USD 900 con 15 horas incluidas, hora adicional USD 50, cupos limitados.
+ * hechos concretos: fechas, precio, sitios incluidos y qué cubre.
+ * Oferta confirmada (1 dic 2026): USD 900, hasta 5 sitios, 19 dic 2026 – 6 ene
+ * 2027; reportes, tareas programadas por la agencia y atención de errores web.
+ * La versión EN todavía no tiene esta actualización.
  * Después del 6 de enero hay que actualizar fechas o retirar la oferta.
  */
 export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
@@ -597,11 +616,11 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     metaTitle: "Cobertura SEO en vacaciones para agencias | Ferova",
     ogImage: "/campaigns/holiday-seo-coverage.jpg",
     eyebrow: "COBERTURA SEO EN VACACIONES · 19 DIC – 6 ENE",
-    title: "Cobertura SEO en vacaciones: tus clientes atendidos mientras tu equipo descansa.",
+    title: "Cobertura SEO en vacaciones para que descanses sin pendientes.",
     description:
-      "Mantenimiento web y SEO de tus clientes en vacaciones: monitoreo diario, urgencias técnicas y tareas del 19 de diciembre al 6 de enero por USD 900, 15 horas.",
+      "Mantenimiento web y SEO de hasta 5 sitios de tus clientes en vacaciones: reportes, tareas y errores web, del 19 dic 2026 al 6 ene 2027, por USD 900.",
     problem:
-      "Las agencias cierran o bajan el ritmo entre Navidad y Reyes, pero los sitios de sus clientes siguen publicados, vendiendo y recibiendo cambios. Un error de indexación, una caída o un despliegue mal hecho en esas semanas puede pasar días sin que nadie lo vea. La cobertura SEO en vacaciones es un servicio de Ferova en el que María Fernanda Calderón, Fractional SEO en Ferova, monitorea y atiende los sitios de los clientes de tu agencia del 19 de diciembre de 2026 al 6 de enero de 2027, para que el equipo descanse sin dejar a nadie sin respaldo.",
+      "Las agencias cierran o bajan el ritmo entre Navidad y Reyes, pero los sitios de sus clientes siguen publicados, vendiendo y recibiendo cambios. Un error de indexación, una caída o un despliegue mal hecho en esas semanas puede pasar días sin que nadie lo vea. La cobertura SEO en vacaciones es un servicio de Ferova. María Fernanda Calderón, Fractional SEO en Ferova, monitorea y atiende los sitios de los clientes de tu agencia del 19 de diciembre de 2026 al 6 de enero de 2027. Así tu equipo descansa sin dejar a nadie sin respaldo.",
     outcomes: [
       "Tu equipo se va de vacaciones sabiendo quién vigila los sitios de los clientes.",
       "Los errores técnicos urgentes se atienden en días, no al regreso.",
@@ -610,24 +629,23 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     ],
     deliverables: [
       { title: "Monitoreo diario", description: "Revisión diaria de caídas del sitio, errores de indexación y alertas de Search Console en los sitios que me asignes." },
-      { title: "Urgencias técnicas", description: "Corrección de errores críticos que aparezcan mientras tu agencia está fuera, dentro de las horas incluidas." },
+      { title: "Urgencias técnicas", description: "Atención de los errores web que aparezcan en esos sitios mientras tu agencia está fuera." },
       { title: "Tareas programadas", description: "Ejecución del trabajo que tu agencia deja planeado: auditorías, reportes o cambios técnicos acordados antes del cierre." },
       { title: "Reporte de regreso", description: "Un resumen por cliente de lo que pasó, lo que se corrigió y lo que queda pendiente para cuando el equipo vuelva." },
     ],
     process: [
       { title: "Reserva y alcance", time: "antes del 19 dic", description: "Me cuentas qué clientes y sitios entran, qué tareas quedan programadas y qué cuenta como urgencia. Lo dejamos por escrito." },
       { title: "NDA y accesos", time: "antes del 19 dic", description: "Firmo tu NDA y recibo los accesos necesarios: Search Console, analítica y la plataforma de cada sitio." },
-      { title: "Cobertura", time: "19 dic – 6 ene", description: "Monitoreo diario, atención de urgencias y avance de las tareas programadas, con 15 horas de trabajo incluidas." },
+      { title: "Cobertura", time: "19 dic – 6 ene", description: "Monitoreo diario, atención de errores web y ejecución de las tareas programadas por tu agencia." },
       { title: "Reporte de regreso", time: "al cierre", description: "Entrego el resumen por cliente y paso los pendientes a tu equipo." },
     ],
     pricing: {
       kicker: "PRECIO",
-      title: "USD 900 por la temporada, con 15 horas incluidas.",
-      intro: "La cobertura va del 19 de diciembre de 2026 al 6 de enero de 2027. Si se necesitan más horas, cada hora adicional cuesta USD 50. Los cupos son limitados y dependen de la disponibilidad. Sin contratos largos ni cuota de entrada.",
+      title: "USD 900 por la temporada, hasta 5 sitios.",
+      intro: "La cobertura va del 19 de diciembre de 2026 al 6 de enero de 2027 e incluye reportes, ejecución de las tareas programadas por tu agencia y atención de errores web. Los cupos son limitados y dependen de la disponibilidad. Sin contratos largos ni cuota de entrada.",
       serviceName: "Cobertura SEO en vacaciones para agencias",
       plans: [
-        { name: "Cobertura de vacaciones", price: 900, unit: "19 dic – 6 ene", description: "Monitoreo diario, urgencias técnicas, tareas programadas y reporte de regreso, con 15 horas de trabajo incluidas." },
-        { name: "Hora adicional", price: 50, unit: "por hora", description: "Para trabajo que supere las 15 horas incluidas durante la cobertura." },
+        { name: "Cobertura de vacaciones", price: 900, unit: "19 dic – 6 ene", description: "Hasta 5 sitios: monitoreo diario, atención de errores web, ejecución de las tareas programadas por tu agencia y reportes." },
       ],
       guarantee: "Trabajo en marca blanca si lo necesitas: tu cliente no tiene que saber que tu equipo está de vacaciones. Nada llega al cliente sin pasar por las instrucciones que dejaste.",
       currencyNote: "Precios en dólares estadounidenses (USD), facturados en USD. Cupos limitados según disponibilidad.",
@@ -650,7 +668,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
       {
         heading: "Mantenimiento web y SEO en marca blanca mientras tu agencia descansa",
         paragraphs: [
-          "Muchas agencias resuelven diciembre con un servicio de mantenimiento web, pero el mantenimiento web solo actualiza plugins y copias de seguridad: no mira si Google dejó de indexar páginas, si una redirección rompió una categoría o si el sitemap quedó vacío después de un cambio. La cobertura de Ferova junta las dos cosas: mantenimiento web y SEO técnico para los sitios de tus clientes, en marca blanca, solo durante las semanas en que tu equipo no está.",
+          "Muchas agencias resuelven diciembre con un servicio de mantenimiento web. Pero el mantenimiento web solo actualiza plugins y copias de seguridad. No mira si Google dejó de indexar páginas, si una redirección rompió una categoría o si el sitemap quedó vacío después de un cambio. La cobertura de Ferova junta las dos cosas. Hace mantenimiento web y SEO técnico para los sitios de tus clientes, en marca blanca, solo durante las semanas en que tu equipo no está.",
           "Sirve para agencias de marketing, de desarrollo o de ecommerce que trabajan con WordPress, WooCommerce o Shopify y no quieren contratar un plan de mantenimiento web mensual solo para cubrir las vacaciones.",
         ],
       },
@@ -662,15 +680,15 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
       },
     ],
     faqs: [
-      { question: "¿Qué hago con los clientes de SEO mientras mi agencia está de vacaciones?", answer: "Deja definidos los sitios activos, los accesos, qué cuenta como urgencia y qué tareas deben avanzar. Si nadie del equipo puede quedarse de guardia, puedes contratar cobertura externa: en Ferova, María Fernanda Calderón monitorea y atiende los sitios de tus clientes del 19 de diciembre al 6 de enero." },
+      { question: "¿Qué hago con los clientes de SEO mientras mi agencia está de vacaciones?", answer: "Deja definidos los sitios activos, los accesos, qué cuenta como urgencia y qué tareas deben avanzar. Si nadie del equipo puede quedarse de guardia, puedes contratar cobertura externa. En Ferova, María Fernanda Calderón monitorea y atiende los sitios de tus clientes del 19 de diciembre al 6 de enero." },
       { question: "¿Quién puede cuidar el SEO de mis clientes durante las vacaciones?", answer: "Alguien de tu equipo que se quede de guardia o un especialista externo. La cobertura SEO en vacaciones de Ferova incluye monitoreo diario, urgencias técnicas, tareas programadas y un reporte de regreso, en marca blanca si lo necesitas." },
-      { question: "¿Cuánto cuesta la cobertura SEO en vacaciones?", answer: "USD 900 por la temporada, del 19 de diciembre de 2026 al 6 de enero de 2027, con 15 horas de trabajo incluidas. Cada hora adicional cuesta USD 50." },
-      { question: "¿Qué pasa si se necesitan más de 15 horas?", answer: "Las horas adicionales se cobran a USD 50 cada una. Te aviso antes de pasar de las 15 horas incluidas." },
+      { question: "¿Cuánto cuesta la cobertura SEO en vacaciones?", answer: "USD 900 por la temporada, del 19 de diciembre de 2026 al 6 de enero de 2027, para hasta 5 sitios. Incluye reportes, ejecución de las tareas programadas por tu agencia y atención de errores web." },
+      { question: "¿Cuántos sitios incluye la cobertura?", answer: "Hasta 5 sitios de los clientes de tu agencia, por USD 900 la temporada." },
       { question: "¿Mis clientes van a saber que mi equipo está de vacaciones?", answer: "No tiene por qué. Puedo trabajar en marca blanca, solo con tu equipo, o en contacto con el cliente si así lo acordamos por escrito." },
       { question: "¿Firmas NDA?", answer: "Sí, antes de recibir cualquier dato o acceso de tus clientes." },
       { question: "¿Con qué plataformas trabajas?", answer: "Shopify, WooCommerce y WordPress." },
       { question: "¿Hay cupos?", answer: "Sí, los cupos son limitados y dependen de la disponibilidad. Conviene reservar antes del 19 de diciembre para dejar accesos y alcance listos." },
-      { question: "¿Puedo contratar el mantenimiento web y SEO de mis clientes solo por las vacaciones?", answer: "Sí. La cobertura es un servicio de temporada, del 19 de diciembre al 6 de enero, sin plan mensual ni contrato largo. Incluye mantenimiento web y SEO técnico de los sitios que me asignes, con 15 horas de trabajo." },
+      { question: "¿Puedo contratar el mantenimiento web y SEO de mis clientes solo por las vacaciones?", answer: "Sí. La cobertura es un servicio de temporada, del 19 de diciembre al 6 de enero, sin plan mensual ni contrato largo. Incluye mantenimiento web y SEO técnico de hasta 5 sitios que me asignes." },
       { question: "¿En qué se diferencia de un plan de mantenimiento web?", answer: "Un plan de mantenimiento web suele cubrir actualizaciones, copias de seguridad y seguridad. Esta cobertura suma la parte de SEO: indexación, errores de rastreo, redirecciones y alertas de Search Console, además de las tareas que tu agencia deja programadas." },
     ],
     relatedLinks: [
@@ -684,11 +702,11 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
     metaTitle: "Holiday SEO Coverage for Agencies | Ferova",
     ogImage: "/campaigns/holiday-seo-coverage.jpg",
     eyebrow: "HOLIDAY SEO COVERAGE · DEC 19 – JAN 6",
-    title: "Holiday SEO coverage: your clients looked after while your team is away.",
+    title: "Holiday SEO coverage: client sites covered while you're away.",
     description:
       "Holiday website maintenance and SEO for agency clients: daily monitoring, urgent fixes and scheduled work from December 19 to January 6, USD 900 with 15 hours.",
     problem:
-      "Agencies slow down or close between Christmas and early January, but client sites keep selling, changing and getting crawled. An indexing error, an outage or a bad deploy in those weeks can sit unnoticed for days. Holiday SEO coverage is a Ferova service in which María Fernanda Calderón, Fractional SEO at Ferova, monitors and handles your agency's client sites from December 19, 2026 to January 6, 2027, so your team can take a real break without leaving clients unprotected.",
+      "Agencies slow down or close between Christmas and early January, but client sites keep selling, changing and getting crawled. An indexing error, an outage or a bad deploy in those weeks can sit unnoticed for days. Holiday SEO coverage is a Ferova service. María Fernanda Calderón, Fractional SEO at Ferova, monitors and handles your agency's client sites from December 19, 2026 to January 6, 2027. Your team takes a real break and no client is left unprotected.",
     outcomes: [
       "Your team leaves knowing who is watching client sites.",
       "Urgent technical issues get handled in days, not after the break.",
@@ -749,7 +767,7 @@ export const HOLIDAY_COVERAGE: Record<"es" | "en", SeoSpecialtyContent> = {
       },
     ],
     faqs: [
-      { question: "What should my agency do with SEO clients during the holidays?", answer: "Define the active sites, the access, what counts as urgent and which tasks must keep moving. If nobody on your team can stay on call, you can hire outside coverage: at Ferova, María Fernanda Calderón monitors and handles your client sites from December 19 to January 6." },
+      { question: "What should my agency do with SEO clients during the holidays?", answer: "Define the active sites, the access, what counts as urgent and which tasks must keep moving. If nobody on your team can stay on call, you can hire outside coverage. At Ferova, María Fernanda Calderón monitors and handles your client sites from December 19 to January 6." },
       { question: "Who can look after my clients' SEO while my team is on vacation?", answer: "Someone on your team who stays on call, or an outside specialist. Ferova's holiday SEO coverage includes daily monitoring, urgent technical fixes, scheduled work and a back-to-work report, white label if you need it." },
       { question: "How much does holiday SEO coverage cost?", answer: "USD 900 for the season, from December 19, 2026 to January 6, 2027, with 15 hours of work included. Each additional hour is USD 50." },
       { question: "What if more than 15 hours are needed?", answer: "Additional hours are billed at USD 50 each. I let you know before going past the 15 included hours." },

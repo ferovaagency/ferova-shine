@@ -9,7 +9,7 @@ import { useAnalytics } from '@/hooks/useAnalytics';
 import SEO from '@/components/SEO';
 import { getPrerenderPost, isPrerendering } from '@/lib/prerender-store';
 import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, pickVariant, type BlogRowI18n } from '@/lib/blog-i18n';
-import { extractFaq, inlineImages, splitForCta, withToc, wordCount } from '@/lib/article-landing';
+import { extractFaq, inlineImages, relatedSpecialties, splitForCta, withToc, wordCount } from '@/lib/article-landing';
 import { SITE_ORIGIN } from '@/config/routes';
 import { CtaBand, FxLink, openFera as openFeraChat } from '@/components/fx/primitives';
 
@@ -36,10 +36,10 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
   es: {
     'seo-ecommerce-guia-completa-2025': {
       title: 'SEO para E-commerce: Guía Completa 2025',
-      author: 'Ferova Agency', date: '15 Mar 2025', readTime: '12 min', category: 'SEO',
+      author: 'Ferova', date: '15 Mar 2025', readTime: '12 min', category: 'SEO',
       content: [
         'El SEO para e-commerce es una de las estrategias más rentables para aumentar las ventas de tu tienda online. A diferencia de la publicidad pagada, el tráfico orgánico tiene un costo de adquisición que disminuye con el tiempo.',
-        'En esta guía, cubriremos las estrategias clave que implementamos en Ferova Agency para posicionar tiendas online en las primeras posiciones de Google.',
+        'En esta guía, cubriremos las estrategias clave que implementamos en Ferova para posicionar tiendas online en las primeras posiciones de Google.',
         '## Arquitectura del sitio\n\nUna buena arquitectura de sitio es fundamental para el SEO de e-commerce. Debes asegurarte de que Google pueda rastrear e indexar todas tus páginas de producto de manera eficiente.',
         '## Optimización de fichas de producto\n\nCada ficha de producto es una oportunidad de posicionamiento. Incluye títulos únicos con la keyword principal, meta descriptions persuasivas, descripciones detalladas y datos estructurados.',
         '## Content marketing para e-commerce\n\nEl contenido informativo es clave para atraer tráfico top-of-funnel. Crea guías de compra, comparativas y artículos educativos que posicionen tu marca como autoridad.',
@@ -49,7 +49,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'web-apps-vs-wordpress-ecommerce': {
       title: 'Web Apps vs WordPress: ¿Cuál es mejor para tu E-commerce?',
       seoTitle: 'Web Apps vs WordPress para E-commerce — Ferova',
-      author: 'Ferova Agency', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development',
+      author: 'Ferova', date: '10 Mar 2025', readTime: '8 min', category: 'Web Development',
       content: [
         'La elección de la plataforma correcta puede hacer o deshacer tu negocio online. En este artículo comparamos las Web Apps modernas con WordPress tradicional.',
         '## Velocidad de carga\n\nLas Web Apps cargan en menos de 1 segundo, mientras que un WordPress típico tarda entre 3-8 segundos.',
@@ -61,7 +61,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'core-web-vitals-ecommerce': {
       title: 'Core Web Vitals: Cómo mejorarlos en tu tienda online',
       seoTitle: 'Core Web Vitals para tu tienda online — Ferova',
-      author: 'Ferova Agency', date: '5 Mar 2025', readTime: '10 min', category: 'Performance',
+      author: 'Ferova', date: '5 Mar 2025', readTime: '10 min', category: 'Performance',
       content: [
         'Los Core Web Vitals son métricas de experiencia de usuario que Google utiliza como factor de ranking.',
         '## LCP (Largest Contentful Paint)\n\nEl LCP mide cuánto tarda en renderizarse el elemento más grande visible. Optimiza imágenes con WebP y usa lazy loading.',
@@ -74,10 +74,10 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
   en: {
     'ecommerce-seo-complete-guide-2025': {
       title: 'E-commerce SEO: Complete Guide 2025',
-      author: 'Ferova Agency', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO',
+      author: 'Ferova', date: 'Mar 15, 2025', readTime: '12 min', category: 'SEO',
       content: [
         'E-commerce SEO is one of the most profitable strategies to increase your online store sales.',
-        'In this guide, we cover the key strategies we implement at Ferova Agency to rank online stores at the top of Google.',
+        'In this guide, we cover the key strategies we implement at Ferova to rank online stores at the top of Google.',
         '## Site architecture\n\nGood site architecture is fundamental for e-commerce SEO.',
         '## Product page optimization\n\nEach product page is a ranking opportunity.',
         '## Content marketing for e-commerce\n\nInformational content is key to attracting top-of-funnel traffic.',
@@ -86,7 +86,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'web-apps-vs-wordpress-ecommerce': {
       title: 'Web Apps vs WordPress: Which is better for your E-commerce?',
       seoTitle: 'Web Apps vs WordPress for E-commerce — Ferova',
-      author: 'Ferova Agency', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development',
+      author: 'Ferova', date: 'Mar 10, 2025', readTime: '8 min', category: 'Web Development',
       content: [
         'Choosing the right platform can make or break your online business.',
         '## Loading speed\n\nWeb Apps load in under 1 second, while a typical WordPress site takes 3-8 seconds.',
@@ -96,7 +96,7 @@ const staticPosts: Record<string, Record<string, { title: string; seoTitle?: str
     'core-web-vitals-ecommerce': {
       title: 'Core Web Vitals: How to improve them in your online store',
       seoTitle: 'Core Web Vitals for your online store — Ferova',
-      author: 'Ferova Agency', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance',
+      author: 'Ferova', date: 'Mar 5, 2025', readTime: '10 min', category: 'Performance',
       content: [
         'Core Web Vitals are user experience metrics that Google uses as a ranking factor.',
         '## LCP (Largest Contentful Paint)\n\nLCP measures how long the largest visible element takes to render.',
@@ -260,7 +260,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
     };
     return (
       <div className="fx-site min-h-screen">
-        <SEO title={staticPost.seoTitle || `${staticPost.title} — Ferova Agency`} description={staticPost.content[0]?.slice(0, 155) || staticPost.title} path={postPath} lang={lang} type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Blog', path: blogBase }, { name: staticPost.title, path: postPath }]} />
+        <SEO title={staticPost.seoTitle || `${staticPost.title} — Ferova`} description={staticPost.content[0]?.slice(0, 155) || staticPost.title} path={postPath} lang={lang} type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Blog', path: blogBase }, { name: staticPost.title, path: postPath }]} />
         <Header currentLang={lang} />
         <main id="contenido-principal" className="pt-20">
           <section className="page-hero on-dark grid-field">
@@ -321,7 +321,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const postPath = `${blogBase}/${slug}`;
   // Mantiene el título entre 30 y 60 caracteres, incluyendo la marca
   const buildSeoTitle = (raw: string) => {
-    const brand = ' — Ferova Agency';
+    const brand = ' — Ferova';
     const full = `${raw}${brand}`;
     if (full.length <= 60) return full;
     const short = ' — Ferova';
@@ -334,12 +334,17 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   // El artículo es una landing (CLAUDE.md §3): héroe, portada, índice, llamada a
   // Fera a mitad del texto, cierre vino y schemas completos.
   const en = lang === 'en';
+  const specialties = relatedSpecialties(en ? 'en' : 'es', post.title, post.keyword, post.category, slug);
   const url = `${SITE_ORIGIN}${postPath}`;
   const blogUrl = `${SITE_ORIGIN}${blogBase}`;
   const { html: tocHtml, toc } = withToc(post.content);
   const parts = splitForCta(tocHtml);
   const faq = extractFaq(post.content);
-  const author = post.author || 'María Fer Calderón';
+  // Autoría consistente (CLAUDE.md §5, E-E-A-T): artículos guardados con autor
+  // vacío o con la marca ("Ferova", "Ferova") se firman a nombre de María
+  // Fernanda; un Person llamado como una empresa confunde a Google y a los LLM.
+  const author = !post.author || /ferova/i.test(post.author) ? 'María Fernanda Calderón' : post.author;
+  const aboutPath = en ? '/en/about-me' : '/sobre-nosotros';
   const published = post.published_at || post.created_at;
   const articleLd = {
     '@context': 'https://schema.org',
@@ -354,7 +359,14 @@ const BlogPost = ({ lang = 'es' }: Props) => {
       ...(post.cover_image ? [{ '@type': 'ImageObject', url: post.cover_image, caption: post.title }] : []),
       ...inlineImages(post.content).map((src) => ({ '@type': 'ImageObject', url: src })),
     ],
-    author: { '@type': 'Person', name: author, url: `${SITE_ORIGIN}${en ? '/en/about-me' : '/sobre-nosotros'}` },
+    author: {
+      '@type': 'Person',
+      name: author,
+      url: `${SITE_ORIGIN}${aboutPath}`,
+      ...(author === 'María Fernanda Calderón'
+        ? { jobTitle: 'Fractional SEO', worksFor: { '@type': 'Organization', name: 'Ferova' }, sameAs: ['https://www.linkedin.com/in/maria-fer-calderon'] }
+        : {}),
+    },
     publisher: { '@type': 'Organization', name: 'Ferova', url: SITE_ORIGIN },
     isPartOf: { '@type': 'Blog', '@id': `${blogUrl}#blog`, url: blogUrl },
     wordCount: wordCount(post.content),
@@ -431,6 +443,33 @@ const BlogPost = ({ lang = 'es' }: Props) => {
               ) : (
                 <article className="prose-blog article-body" dangerouslySetInnerHTML={{ __html: tocHtml }} />
               )}
+              {author === 'María Fernanda Calderón' ? (
+                <section aria-label={en ? 'About the author' : 'Sobre la autora'} className="panel-card mt-14">
+                  <p className="text-xs uppercase tracking-[.16em]" style={{ fontFamily: '"IBM Plex Mono", ui-monospace, monospace' }}>{en ? 'Written by' : 'Escrito por'}</p>
+                  <p className="mt-2 text-xl font-semibold" style={{ fontFamily: 'Poppins, system-ui, sans-serif' }}>María Fernanda Calderón</p>
+                  <p className="fx-muted mt-3 leading-relaxed">
+                    {en
+                      ? 'Senior technical SEO consultant and Fractional SEO at Ferova. She joins agencies as flexible capacity, by task, by the hour or monthly, under white label when the agency needs it.'
+                      : 'Consultora de SEO técnico senior y Fractional SEO en Ferova. Se suma a agencias como capacidad flexible, por tarea, por horas o por mes, bajo marca blanca si la agencia lo necesita.'}
+                  </p>
+                  <Link to={aboutPath} className="fx-text-link mt-4 inline-flex items-center gap-1 font-semibold underline underline-offset-2">
+                    {en ? 'About María Fernanda' : 'Conoce a María Fernanda'} <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
+                  </Link>
+                </section>
+              ) : null}
+              <nav aria-labelledby="servicios-relacionados" className="mt-14 border-t border-[#e7e4f0] pt-10">
+                <h2 id="servicios-relacionados" className="text-2xl">{en ? 'Related services' : 'Servicios relacionados'}</h2>
+                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                  {specialties.map((s) => (
+                    <li key={s.to}>
+                      <Link to={s.to} className="link-tile group flex h-full flex-col gap-2">
+                        <span className="flex items-center justify-between gap-3 font-semibold">{s.label} <ArrowUpRight aria-hidden="true" className="h-4 w-4 shrink-0" /></span>
+                        <span className="fx-muted text-sm leading-relaxed">{s.hint}</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
             </div>
             <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
               {toc.length > 1 ? (

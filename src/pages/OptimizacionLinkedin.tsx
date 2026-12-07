@@ -80,14 +80,14 @@ const OptimizacionLinkedin = ({ lang = 'es' }: Props) => {
     name: t.title,
     description: t.sub,
     url: `https://seoparaecommerce.co${path}`,
-    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova Agency' },
+    provider: { '@type': 'Organization', '@id': 'https://seoparaecommerce.co/#organization', name: 'Ferova' },
     offers: { '@type': 'Offer', name: t.planName, price: String(LINKEDIN_USD), priceCurrency: 'USD' },
   };
 
   return (
     <div className="fx-site min-h-screen">
       <SEO
-        title={`${t.title} — Ferova Agency`}
+        title={`${t.title} — Ferova`}
         description={t.sub}
         path={path}
         lang={lang}

@@ -2,6 +2,121 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/costo-sitio-web-profesional-colombia-2",
+      "destination": "/blog/costo-sitio-web-profesional-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/costo-sitio-web-profesional-colombia-2",
+      "destination": "/en/blog/costo-sitio-web-profesional-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ecommerce-seo-expert",
+      "destination": "/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ecommerce-seo-expert",
+      "destination": "/en/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo",
+      "destination": "/en/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/cuanto-cuesta-un-experto-seo-ecommerce",
+      "destination": "/en/blog/ecommerce-seo-expert-costs",
+      "permanent": true
+    },
+    {
+      "source": "/pt",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/casos-de-sucesso",
+      "destination": "/casos-de-exito",
+      "permanent": true
+    },
+    {
+      "source": "/pt/contato",
+      "destination": "/contacto",
+      "permanent": true
+    },
+    {
+      "source": "/pt/recursos",
+      "destination": "/recursos",
+      "permanent": true
+    },
+    {
+      "source": "/pt/seo-ecommerce",
+      "destination": "/servicios/seo-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/pt/o-que-e-geo",
+      "destination": "/que-es-geo",
+      "permanent": true
+    },
+    {
+      "source": "/pt/geo-vs-seo",
+      "destination": "/geo-vs-seo",
+      "permanent": true
+    },
+    {
+      "source": "/pt/geo-para-shopify",
+      "destination": "/geo-para-shopify",
+      "permanent": true
+    },
+    {
+      "source": "/pt/geo-para-woocommerce",
+      "destination": "/geo-para-woocommerce",
+      "permanent": true
+    },
+    {
+      "source": "/pt/geo-para-vtex",
+      "destination": "/geo-para-vtex",
+      "permanent": true
+    },
+    {
+      "source": "/pt/estudo-visibilidade-ia-ecommerce-hispano-2026",
+      "destination": "/estudio-visibilidad-ia-ecommerce-hispano-2026",
+      "permanent": true
+    },
+    {
+      "source": "/pt/ferramentas/calculadora-visibilidade-ia",
+      "destination": "/recursos/herramientas/evaluador-preparacion-ai-search",
+      "permanent": true
+    },
+    {
+      "source": "/pt/termos",
+      "destination": "/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/pt/privacidade",
+      "destination": "/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cookies",
+      "destination": "/cookies",
+      "permanent": true
+    },
+    {
+      "source": "/pt/casos-de-sucesso/:slug",
+      "destination": "/casos-de-exito/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/herramientas/calculadora-visibilidad-ia",
+      "destination": "/recursos/herramientas/evaluador-preparacion-ai-search",
+      "permanent": true
+    },
+    {
       "source": "/blog/wordpress-vs-magento-ecommerce",
       "destination": "/migraciones-seo",
       "permanent": true
@@ -778,6 +893,25 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
     }
   ]
 }

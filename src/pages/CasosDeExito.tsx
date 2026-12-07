@@ -97,7 +97,7 @@ export const casesData = {
 const COPY = {
   en: {
     t: 'Case Studies — SEO and Web Development | Ferova',
-    d: 'Case studies from the Ferova portfolio: Netpower IT, All For All, three Florida preschools and Caro Color. What was done, how it was measured and where each number comes from.',
+    d: 'Ferova case studies: Netpower IT, All For All, three Florida preschools and Caro Color. What was done, how it was measured and where each number comes from.',
     p: '/en/case-studies',
     home: 'Home', homePath: '/en', crumb: 'Case studies',
     eyebrow: 'Ferova portfolio',

@@ -37,7 +37,7 @@ export default function PersonalSeoHome({ lang = "es" }: { lang?: Lang }) {
     "@type": "Person",
     name: "María Fer Calderón",
     jobTitle: en ? "Senior technical SEO consultant" : "Especialista SEO técnico y proyectos web",
-    worksFor: { "@type": "Organization", name: "Ferova Agency" },
+    worksFor: { "@type": "Organization", name: "Ferova" },
     address: { "@type": "PostalAddress", addressLocality: "Bogotá", addressCountry: "CO" },
     sameAs: [LINKEDIN],
     url: `${SITE_ORIGIN}${c.path}`,
@@ -192,7 +192,7 @@ export default function PersonalSeoHome({ lang = "es" }: { lang?: Lang }) {
           <div className="relative grid gap-12 lg:grid-cols-2 lg:items-center lg:gap-20">
             <div className="offset-visual">
               <figure className="portrait-card m-0">
-                <img src={mafeHero} alt={c.portraitAlt} width={1536} height={1024} loading="lazy" />
+                <img src={mafeHero} alt={c.portraitAlt} width={1200} height={800} loading="lazy" />
                 <figcaption>{c.portraitCaption}</figcaption>
               </figure>
             </div>

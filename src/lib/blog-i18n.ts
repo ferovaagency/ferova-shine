@@ -55,6 +55,7 @@ const ENTITIES: Record<string, string> = {
 export function decodeEntities(value: string): string {
   return value
     .replace(/&#(\d+);/g, (_, code) => String.fromCodePoint(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
     .replace(/&[a-zA-Z]+;/g, (m) => ENTITIES[m] ?? m);
 }
 

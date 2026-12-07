@@ -1,3 +1,4 @@
+import { isRedirectedPath } from "@/lib/redirected-paths";
 import { useEffect, useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Search } from "lucide-react";
@@ -60,7 +61,7 @@ export default function SeoBlog() {
       const supabase = await getSupabase();
       const { data } = await supabase.from("blog_posts").select("slug, title, excerpt, category, content, published_at, cover_image").eq("language", "es").eq("active", true).in("site_origin", [...BLOG_SITE_ORIGINS]).lte("published_at", new Date().toISOString()).order("published_at", { ascending: false }).limit(50);
       if (!active || !data) return;
-      setDbPosts(data.map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt || "Artículo del archivo editorial SEO.", category: categoryFromDb(p.category), readTime: readTime(p.content || ""), publishedAt: p.published_at || undefined, cover: p.cover_image || undefined })));
+      setDbPosts(data.filter((p) => !isRedirectedPath(`/blog/${p.slug}`)).map((p) => ({ slug: p.slug, title: p.title, excerpt: p.excerpt || "Artículo del archivo editorial SEO.", category: categoryFromDb(p.category), readTime: readTime(p.content || ""), publishedAt: p.published_at || undefined, cover: p.cover_image || undefined })));
     };
     void load();
     return () => { active = false; };
@@ -98,7 +99,7 @@ export default function SeoBlog() {
 
   return (
     <div className="fx-site min-h-screen">
-      <SEO title="Blog de SEO técnico, ecommerce y búsqueda con IA | Ferova" description="Análisis y guías sobre SEO técnico, ecommerce, trabajo con agencias, migraciones y preparación para nuevas interfaces de búsqueda." path="/blog" lang="es" breadcrumbs={BREADCRUMBS} jsonLd={blogSchema} />
+      <SEO title="Blog de SEO técnico, ecommerce y búsqueda con IA | Ferova" description="Blog de SEO técnico para agencias y ecommerce: guías sobre auditorías, migraciones, arquitectura de catálogos y preparación para búsquedas con IA, con criterio." path="/blog" lang="es" breadcrumbs={BREADCRUMBS} jsonLd={blogSchema} />
       <Header lang="es" />
       <main id="contenido-principal" className="pt-20">
         <PageHero

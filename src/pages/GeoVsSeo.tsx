@@ -20,8 +20,8 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'GEO vs SEO: diferencias, tabla comparativa | Ferova Agency',
-    seoDesc: 'GEO y SEO no son lo mismo. Compara objetivo, canal, señales y métricas de cada disciplina para saber cuál necesita tu ecommerce.',
+    seoTitle: 'GEO vs SEO: diferencias, tabla comparativa | Ferova',
+    seoDesc: 'GEO y SEO no son lo mismo. Compara objetivo, canal, señales y métricas de cada disciplina para decidir cuál necesita primero tu ecommerce y cómo combinarlas.',
     h1: 'GEO vs SEO: ¿en qué se diferencian?',
     answer: 'El SEO posiciona tu sitio en la lista de resultados de Google mediante keywords, backlinks y velocidad técnica. El GEO optimiza para que motores de IA como ChatGPT, Perplexity y Gemini citen tu marca dentro de su respuesta, trabajando entidades, datos estructurados y citabilidad semántica. No son excluyentes: el GEO se construye sobre una base sólida de SEO técnico.',
     tableTitle: 'Tabla comparativa',
@@ -44,7 +44,7 @@ const T: Record<Lang, {
     cta: 'Solicitar diagnóstico SEO + GEO', ctaSub: 'Auditamos ambas disciplinas en un solo diagnóstico gratuito.',
   },
   pt: {
-    seoTitle: 'GEO vs SEO: diferenças, tabela comparativa | Ferova Agency',
+    seoTitle: 'GEO vs SEO: diferenças, tabela comparativa | Ferova',
     seoDesc: 'GEO e SEO não são a mesma coisa. Compare objetivo, canal, sinais e métricas de cada disciplina para saber qual seu e-commerce precisa.',
     h1: 'GEO vs SEO: qual a diferença?',
     answer: 'O SEO posiciona seu site na lista de resultados do Google via palavras-chave, backlinks e velocidade técnica. O GEO otimiza para que motores de IA como ChatGPT, Perplexity e Gemini citem sua marca dentro da resposta, trabalhando entidades, dados estruturados e citabilidade semântica. Não são excludentes: o GEO se constrói sobre uma base sólida de SEO técnico.',
@@ -68,8 +68,8 @@ const T: Record<Lang, {
     cta: 'Solicitar diagnóstico SEO + GEO', ctaSub: 'Auditamos as duas disciplinas em um único diagnóstico gratuito.',
   },
   en: {
-    seoTitle: 'GEO vs SEO: differences, comparison table | Ferova Agency',
-    seoDesc: 'GEO and SEO are not the same. Compare goal, channel, signals and metrics for each discipline to know which your e-commerce needs.',
+    seoTitle: 'GEO vs SEO: differences, comparison table | Ferova',
+    seoDesc: 'GEO and SEO are not the same. Compare goal, channel, signals and metrics for each discipline to decide which your ecommerce needs first and how to combine them.',
     h1: 'GEO vs SEO: what\'s the difference?',
     answer: 'SEO ranks your site in Google\'s results list through keywords, backlinks and technical speed. GEO optimizes so AI engines like ChatGPT, Perplexity and Gemini cite your brand inside their answer, working entities, structured data and semantic citability. They\'re not mutually exclusive: GEO is built on a solid technical SEO foundation.',
     tableTitle: 'Comparison table',

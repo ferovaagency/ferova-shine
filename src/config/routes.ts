@@ -110,23 +110,23 @@ const TYPE_DEFAULTS: Record<RouteType, { priority: number; changefreq: ChangeFre
 export const ROUTES: RouteDef[] = [
   // ── Core ──────────────────────────────────────────────────────────────
   { id: "home", type: "core", indexable: true, prerender: true, priority: 1.0, changefreq: "weekly",
-    paths: { es: "/", en: "/en", pt: "/pt" } },
+    paths: { es: "/", en: "/en" } },
 
 
   { id: "casos-de-exito", type: "content", indexable: true, prerender: true, priority: 0.8, changefreq: "monthly",
-    paths: { es: "/casos-de-exito", en: "/en/case-studies", pt: "/pt/casos-de-sucesso" } },
+    paths: { es: "/casos-de-exito", en: "/en/case-studies" } },
   { id: "contacto", type: "core", indexable: true, prerender: true, priority: 0.6,
-    paths: { es: "/contacto", en: "/en/contact", pt: "/pt/contato" } },
+    paths: { es: "/contacto", en: "/en/contact" } },
   { id: "blog", type: "content", indexable: true, prerender: true, priority: 0.8, changefreq: "daily",
-    paths: { es: "/blog", en: "/en/blog", pt: "/pt/blog" } },
+    paths: { es: "/blog", en: "/en/blog" } },
   { id: "recursos", type: "resource", indexable: true, prerender: true, priority: 0.7,
-    paths: { es: "/recursos", en: "/en/resources", pt: "/pt/recursos" } },
+    paths: { es: "/recursos", en: "/en/resources" } },
   { id: "newsletter", type: "newsletter", indexable: true, prerender: true,
     paths: { es: "/newsletter", en: "/en/newsletter" } },
 
   // ── Servicios ─────────────────────────────────────────────────────────
   { id: "seo-ecommerce", type: "service", indexable: true, prerender: true, priority: 0.9,
-    paths: { es: "/servicios/seo-ecommerce", en: "/en/services/ecommerce-seo", pt: "/pt/seo-ecommerce" } },
+    paths: { es: "/servicios/seo-ecommerce", en: "/en/services/ecommerce-seo" } },
   // EN alineado a keyword verificada: "white label seo for agencies" 880/mes · KD 15 · CPC $42.28
   { id: "seo-para-agencias", type: "service", indexable: true, prerender: true, priority: 0.9,
     paths: { es: "/seo-para-agencias", en: "/en/white-label-seo-for-agencies" } },
@@ -170,40 +170,38 @@ export const ROUTES: RouteDef[] = [
 
   // ── Clúster GEO ───────────────────────────────────────────────────────
   { id: "que-es-geo", type: "geo", indexable: true, prerender: true, priority: 0.9,
-    paths: { es: "/que-es-geo", en: "/en/what-is-geo", pt: "/pt/o-que-e-geo" } },
+    paths: { es: "/que-es-geo", en: "/en/what-is-geo" } },
   { id: "geo-vs-seo", type: "geo", indexable: true, prerender: true, priority: 0.9,
-    paths: { es: "/geo-vs-seo", en: "/en/geo-vs-seo", pt: "/pt/geo-vs-seo" } },
+    paths: { es: "/geo-vs-seo", en: "/en/geo-vs-seo" } },
   { id: "geo-para-shopify", type: "geo", indexable: true, prerender: true, priority: 0.8,
-    paths: { es: "/geo-para-shopify", en: "/en/geo-for-shopify", pt: "/pt/geo-para-shopify" } },
+    paths: { es: "/geo-para-shopify", en: "/en/geo-for-shopify" } },
   { id: "geo-para-woocommerce", type: "geo", indexable: true, prerender: true, priority: 0.8,
-    paths: { es: "/geo-para-woocommerce", en: "/en/geo-for-woocommerce", pt: "/pt/geo-para-woocommerce" } },
+    paths: { es: "/geo-para-woocommerce", en: "/en/geo-for-woocommerce" } },
   { id: "geo-para-vtex", type: "geo", indexable: true, prerender: true, priority: 0.8,
-    paths: { es: "/geo-para-vtex", en: "/en/geo-for-vtex", pt: "/pt/geo-para-vtex" } },
+    paths: { es: "/geo-para-vtex", en: "/en/geo-for-vtex" } },
   { id: "estudio-visibilidad-ia", type: "content", indexable: true, prerender: true, priority: 0.9, changefreq: "monthly",
     paths: {
       es: "/estudio-visibilidad-ia-ecommerce-hispano-2026",
       en: "/en/ai-visibility-study-hispanic-ecommerce-2026",
-      pt: "/pt/estudo-visibilidade-ia-ecommerce-hispano-2026",
     } },
   { id: "calculadora-visibilidad-ia", type: "tool", indexable: true, prerender: true, priority: 0.8,
     paths: {
-      es: "/herramientas/calculadora-visibilidad-ia",
+      // El evaluador vivía también en /herramientas/calculadora-visibilidad-ia (mismo
+      // contenido en dos URLs). Esa URL redirige aquí (vercel.json).
+      es: "/recursos/herramientas/evaluador-preparacion-ai-search",
       en: "/en/tools/ai-visibility-calculator",
-      pt: "/pt/ferramentas/calculadora-visibilidade-ia",
     } },
-  { id: "evaluador-preparacion-ai-search", type: "tool", indexable: true, prerender: true, priority: 0.8,
-    paths: { es: "/recursos/herramientas/evaluador-preparacion-ai-search" } },
 
 
 
 
   // ── Legal ─────────────────────────────────────────────────────────────
   { id: "terminos", type: "legal", indexable: true, prerender: true,
-    paths: { es: "/terminos", en: "/en/terms", pt: "/pt/termos" } },
+    paths: { es: "/terminos", en: "/en/terms" } },
   { id: "privacidad", type: "legal", indexable: true, prerender: true,
-    paths: { es: "/privacidad", en: "/en/privacy", pt: "/pt/privacidade" } },
+    paths: { es: "/privacidad", en: "/en/privacy" } },
   { id: "cookies", type: "legal", indexable: true, prerender: true,
-    paths: { es: "/cookies", en: "/en/cookies", pt: "/pt/cookies" } },
+    paths: { es: "/cookies", en: "/en/cookies" } },
 ];
 
 // ============================================================================

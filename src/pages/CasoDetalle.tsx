@@ -154,7 +154,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
     };
     return (
       <div className="fx-site min-h-screen">
-        <SEO title={`${title} — Ferova Agency`} description={dynamicCase.summary.slice(0, 155)} path={path} lang="es" type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Inicio', path: '/' }, { name: 'Casos de éxito', path: backPath }, { name: title, path }]} />
+        <SEO title={`${title} — Ferova`} description={dynamicCase.summary.slice(0, 155)} path={path} lang="es" type="article" jsonLd={articleLd} breadcrumbs={[{ name: 'Inicio', path: '/' }, { name: 'Casos de éxito', path: backPath }, { name: title, path }]} />
         <Header currentLang="es" />
         <main id="contenido-principal" className="pt-20">
           <DetailHero backPath={backPath} backLabel="Todos los casos" eyebrow={`${dynamicCase.sector}${dynamicCase.country ? ` · ${dynamicCase.country}` : ''}`} title={title} intro={dynamicCase.summary} />
@@ -239,7 +239,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
   return (
     <div className="fx-site min-h-screen">
       <SEO
-        title={`${caso.title} — Ferova Agency`}
+        title={`${caso.title} — Ferova`}
         description={seoDesc}
         path={detailPath}
         lang={lang}

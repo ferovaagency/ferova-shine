@@ -15,6 +15,7 @@
  * Search Console reporta 0 clics.
  */
 
+import { isRedirectedPath } from "./redirected-paths";
 import {
   BLOG_I18N_COLUMNS,
   BLOG_SITE_FILTER_REST,
@@ -278,6 +279,19 @@ export function buildBlogVariants(posts: BlogPostRow[], scope: string): BlogVari
         `se saneó al usarlas. La base NO se modifica.`,
     );
   }
+  // Artículos cuya URL redirige (retirados en vercel.json): fuera del sitemap,
+  // del prerender y del listado, y fuera de los alternates de su pareja.
+  const redirected = variants.filter((v) => isRedirectedPath(v.path));
+  if (redirected.length) {
+    console.warn(`[${scope}] ${redirected.length} artículos activos con URL redirigida, omitidos: ${redirected.map((v) => v.path).join(", ")}`);
+    for (let i = variants.length - 1; i >= 0; i--) if (isRedirectedPath(variants[i].path)) variants.splice(i, 1);
+    for (const v of variants) {
+      for (const l of Object.keys(v.alternates) as ("es" | "en")[]) {
+        if (isRedirectedPath(v.alternates[l]!)) v.alternates = Object.fromEntries(Object.entries(v.alternates).filter(([k]) => k !== l));
+      }
+    }
+  }
+
   console.log(
     `[${scope}] variantes de blog: ${variants.filter((v) => v.lang === "es").length} es, ` +
       `${variants.filter((v) => v.lang === "en").length} en.`,

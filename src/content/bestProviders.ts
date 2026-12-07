@@ -29,7 +29,7 @@ export const BEST_PROVIDERS = {
   path: "/en/best-white-label-seo-providers-for-ecommerce",
   metaTitle: "Best White Label SEO Providers for Ecommerce (2026)",
   metaDescription:
-    "A sourced comparison of white label SEO providers for agencies with ecommerce clients: focus, best fit and published pricing, with the source next to every claim.",
+    "A sourced comparison of white label SEO providers for agencies with ecommerce clients: focus, best fit and published pricing, with a source for every claim.",
   eyebrow: "Comparison · White label SEO · 2026",
   h1: "Best white label SEO providers for ecommerce agencies in 2026",
   lede:

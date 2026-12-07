@@ -51,7 +51,7 @@ const ToolLayout = (p: ToolLayoutProps) => {
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    provider: { "@type": "Organization", name: "Ferova Agency", url: SITE_ORIGIN },
+    provider: { "@type": "Organization", name: "Ferova", url: SITE_ORIGIN },
   };
   const faqLd = {
     "@context": "https://schema.org",

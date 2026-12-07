@@ -19,11 +19,11 @@ const T: Record<Lang, {
   cta: string; ctaSub: string;
 }> = {
   es: {
-    seoTitle: 'GEO para VTEX: citabilidad de IA para ecommerce enterprise LATAM | Ferova Agency',
-    seoDesc: 'GEO enterprise para operaciones VTEX en LATAM: catálogos grandes, VTEX IO, arquitectura headless y datos estructurados a escala.',
+    seoTitle: 'GEO para VTEX: que la IA cite tu ecommerce enterprise | Ferova',
+    seoDesc: 'GEO enterprise para tiendas VTEX en LATAM: catálogos grandes, VTEX IO, arquitectura headless y datos estructurados a escala para que la IA cite tu ecommerce.',
     eyebrow: 'GEO para VTEX · Enterprise',
     h1: 'GEO para operaciones VTEX',
-    answer: 'VTEX domina el ecommerce enterprise en LATAM, pero sus catálogos grandes y arquitecturas headless/VTEX IO requieren un enfoque distinto al de una tienda pequeña: automatización de Schema.org a nivel de miles de SKUs, no ediciones manuales. Ferova Agency implementa GEO a escala para operaciones VTEX, integrando con tu catálogo maestro y tu equipo técnico interno.',
+    answer: 'VTEX domina el ecommerce enterprise en LATAM. Sus catálogos grandes y arquitecturas headless/VTEX IO requieren un enfoque distinto al de una tienda pequeña: Schema.org automatizado para miles de SKUs, no ediciones manuales. Ferova implementa GEO a escala para operaciones VTEX, integrando con tu catálogo maestro y tu equipo técnico interno.',
     featuresTitle: 'Qué hacemos en tu operación VTEX',
     features: [
       { icon: Layers, title: 'Schema a escala', desc: 'Generación automatizada de JSON-LD Product/Offer conectada a tu catálogo maestro VTEX, no por SKU manual.' },
@@ -40,11 +40,11 @@ const T: Record<Lang, {
     cta: 'Agendar diagnóstico enterprise VTEX', ctaSub: 'Llamada de 30 minutos con tu equipo técnico y de marketing.',
   },
   pt: {
-    seoTitle: 'GEO para VTEX: citabilidade de IA para e-commerce enterprise LATAM | Ferova Agency',
+    seoTitle: 'GEO para VTEX: citabilidade de IA para e-commerce enterprise LATAM | Ferova',
     seoDesc: 'GEO enterprise para operações VTEX na LATAM: catálogos grandes, VTEX IO, arquitetura headless e dados estruturados em escala.',
     eyebrow: 'GEO para VTEX · Enterprise',
     h1: 'GEO para operações VTEX',
-    answer: 'A VTEX domina o e-commerce enterprise na LATAM, mas seus catálogos grandes e arquiteturas headless/VTEX IO exigem uma abordagem diferente da de uma loja pequena: automação de Schema.org em nível de milhares de SKUs, não edições manuais. A Ferova Agency implementa GEO em escala para operações VTEX, integrando com seu catálogo mestre e sua equipe técnica interna.',
+    answer: 'A VTEX domina o e-commerce enterprise na LATAM, mas seus catálogos grandes e arquiteturas headless/VTEX IO exigem uma abordagem diferente da de uma loja pequena: automação de Schema.org em nível de milhares de SKUs, não edições manuais. A Ferova implementa GEO em escala para operações VTEX, integrando com seu catálogo mestre e sua equipe técnica interna.',
     featuresTitle: 'O que fazemos na sua operação VTEX',
     features: [
       { icon: Layers, title: 'Schema em escala', desc: 'Geração automatizada de JSON-LD Product/Offer conectada ao seu catálogo mestre VTEX, não por SKU manual.' },
@@ -61,11 +61,11 @@ const T: Record<Lang, {
     cta: 'Agendar diagnóstico enterprise VTEX', ctaSub: 'Chamada de 30 minutos com sua equipe técnica e de marketing.',
   },
   en: {
-    seoTitle: 'GEO for VTEX: AI citability for enterprise LATAM e-commerce | Ferova Agency',
-    seoDesc: 'Enterprise GEO for VTEX operations in LATAM: large catalogs, VTEX IO, headless architecture and structured data at scale.',
+    seoTitle: 'GEO for VTEX: get AI to cite your enterprise store | Ferova',
+    seoDesc: 'Enterprise GEO for VTEX stores in LATAM: large catalogs, VTEX IO, headless architecture and structured data at scale so AI engines can cite your ecommerce.',
     eyebrow: 'GEO for VTEX · Enterprise',
     h1: 'GEO for VTEX operations',
-    answer: 'VTEX dominates enterprise e-commerce in LATAM, but its large catalogs and headless/VTEX IO architectures need a different approach than a small store: automated Schema.org at the scale of thousands of SKUs, not manual edits. Ferova Agency implements GEO at scale for VTEX operations, integrating with your master catalog and internal technical team.',
+    answer: 'VTEX dominates enterprise e-commerce in LATAM, but its large catalogs and headless/VTEX IO architectures need a different approach than a small store: automated Schema.org at the scale of thousands of SKUs, not manual edits. Ferova implements GEO at scale for VTEX operations, integrating with your master catalog and internal technical team.',
     featuresTitle: 'What we do on your VTEX operation',
     features: [
       { icon: Layers, title: 'Schema at scale', desc: 'Automated JSON-LD Product/Offer generation connected to your VTEX master catalog, not manual per-SKU edits.' },

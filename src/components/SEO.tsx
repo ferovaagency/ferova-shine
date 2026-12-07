@@ -1,5 +1,5 @@
 import { Helmet } from 'react-helmet-async';
-import { SITE_ORIGINS, LANGS, alternatesFor, type Lang } from '@/config/routes';
+import { SITE_ORIGINS, LANGS, alternatesFor, findRoute, type Lang } from '@/config/routes';
 
 /** Etiqueta hreflang emitida por idioma. `es` es el x-default. */
 const HREFLANG: Record<Lang, string> = { es: 'es', en: 'en', pt: 'pt' };
@@ -35,7 +35,7 @@ interface SEOProps {
 }
 
 /** Dominio único para los 3 idiomas (i18n por path). */
-const SITE_NAME = 'Ferova Agency';
+const SITE_NAME = 'Ferova';
 
 const LOCALES: Record<Lang, string> = {
   es: 'es_CO',
@@ -107,13 +107,18 @@ const SEO = ({
 
   const allBlocks = breadcrumbLd ? [breadcrumbLd, ...jsonLdBlocks] : jsonLdBlocks;
 
+  // Títulos de más de 60 caracteres se cortan en Google: se sacrifica la marca
+  // del final (" | Ferova" / " — Ferova") antes que la keyword.
+  const pageTitle =
+    title.length > 60 ? title.replace(/\s+[|—–-]\s+Ferova(?: Agency)?$/, '') : title;
+
   return (
     <Helmet htmlAttributes={{ lang }}>
-      <title>{title}</title>
+      <title>{pageTitle}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
 
-      {noindex ? (
+      {noindex || findRoute(path)?.route.indexable === false ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />

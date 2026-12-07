@@ -35,8 +35,8 @@ export interface Rung {
 export const WL_HERO = {
   eyebrow: "For agency owners · White label · Bogotá, Colombia",
   /** H1 partido en dos para el contraste tipográfico. Junto es el título literal. */
-  h1a: "White Label SEO for Agencies vs In-House SEO: Comparing ",
-  h1b: "Cost, Control, and Technical Risk",
+  h1a: "White Label SEO vs In-House SEO: ",
+  h1b: "Cost, Control and Risk",
   lede:
     "At some point, every agency owner runs the same mental calculation: keep hiring for SEO execution, or route the production work through a specialist you never put on payroll.",
   ctaPrimary: "Talk to me directly",

@@ -104,10 +104,10 @@ const Contacto = ({ lang = 'es' }: Props) => {
   const labelCls = "mb-2 block text-sm font-semibold text-[#1f1e2b]";
 
   const seo = lang === 'en'
-    ? { t: 'Contact — Ferova Agency', d: 'Tell us about your e-commerce project. We reply in under 24 hours via WhatsApp or email.', p: '/contact' }
+    ? { t: 'Contact — Ferova', d: 'Tell me what your agency needs: technical SEO by task, hour or month, audits or migrations. Get scope, price and availability by WhatsApp or email in 24 hours.', p: '/contact' }
     : lang === 'pt'
-    ? { t: 'Contato — Ferova Agency', d: 'Conte-nos sobre seu projeto de e-commerce. Respondemos em menos de 24 horas pelo WhatsApp ou e-mail.', p: '/pt/contato' }
-    : { t: 'Contacto — Ferova Agency', d: 'Cuéntanos sobre tu proyecto de e-commerce. Respondemos en menos de 24 horas por WhatsApp o email.', p: '/contacto' };
+    ? { t: 'Contato — Ferova', d: 'Conte-nos sobre seu projeto de e-commerce. Respondemos em menos de 24 horas pelo WhatsApp ou e-mail.', p: '/pt/contato' }
+    : { t: 'Contacto — Ferova', d: 'Cuéntanos sobre tu proyecto de e-commerce. Respondemos en menos de 24 horas por WhatsApp o email.', p: '/contacto' };
 
   const home = lang === 'en' ? { name: 'Home', path: '/en' } : lang === 'pt' ? { name: 'Início', path: '/pt' } : { name: 'Inicio', path: '/' };
   const crumbName = lang === 'en' ? 'Contact' : lang === 'pt' ? 'Contato' : 'Contacto';
@@ -121,7 +121,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
     inLanguage: lang,
     about: {
       '@type': 'Organization',
-      name: 'Ferova Agency',
+      name: 'Ferova',
       email: 'gerencia@seoparaecommerce.co',
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', url: WHATSAPP_URL, email: 'gerencia@seoparaecommerce.co' },
       address: { '@type': 'PostalAddress', streetAddress: 'Cra. 7 #158-78, North Point, Torre 2, Of. 1002', addressLocality: 'Bogotá', addressCountry: 'CO' },

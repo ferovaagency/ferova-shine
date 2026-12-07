@@ -156,6 +156,8 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
                 <img
                   src="https://cdn.techbehemoths.com/public/static/validation/tb-verified-logo.svg"
                   alt="TechBehemoths Verification"
+                  width={48}
+                  height={48}
                   loading="lazy"
                   className="h-12 w-auto"
                 />
@@ -184,7 +186,7 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
         </div>
 
         <div className="mt-12 border-t border-border/30 pt-8 flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-xs text-[#585665]">© {new Date().getFullYear()} Ferova Agency. {d.rights}</p>
+          <p className="text-xs text-[#585665]">© {new Date().getFullYear()} Ferova. {d.rights}</p>
           <LanguageSwitcher lang={locale} variant="footer" />
           <button onClick={() => window.dispatchEvent(new CustomEvent('open-cookie-settings'))} className="text-xs text-[#585665] hover:text-[#541014] underline">
             {locale === 'pt' ? 'Configurar cookies' : locale === 'en' ? 'Cookie settings' : 'Configurar cookies'}

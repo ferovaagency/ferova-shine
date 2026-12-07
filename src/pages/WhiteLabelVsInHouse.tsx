@@ -106,7 +106,7 @@ export default function WhiteLabelVsInHouse() {
     "@type": "Person",
     name: "María Fer Calderón",
     jobTitle: "Senior technical SEO consultant",
-    worksFor: { "@type": "Organization", name: "Ferova Agency" },
+    worksFor: { "@type": "Organization", name: "Ferova" },
     address: { "@type": "PostalAddress", addressLocality: "Bogotá", addressCountry: "CO" },
     sameAs: [LINKEDIN],
   };

@@ -23,7 +23,7 @@ const COPY = {
   es: {
     path: "/recursos",
     seoTitle: "Recursos SEO para agencias y ecommerce | Ferova",
-    seoDesc: "Guías y herramientas en español sobre SEO técnico, ecommerce, trabajo white label, migraciones y búsqueda con IA.",
+    seoDesc: "Guías y herramientas gratuitas sobre SEO técnico para agencias y ecommerce: auditorías, migraciones, trabajo en marca blanca y visibilidad en búsquedas con IA.",
     home: "Inicio", crumb: "Recursos",
     eyebrow: "Biblioteca para agencias",
     h1: "Recursos para vender, dirigir y entregar mejor el trabajo SEO.",
@@ -55,7 +55,7 @@ const COPY = {
   en: {
     path: "/en/resources",
     seoTitle: "SEO resources for agencies and ecommerce | Ferova",
-    seoDesc: "Guides and tools on technical SEO, ecommerce, white-label work, migrations and AI search.",
+    seoDesc: "Free guides and tools on technical SEO for agencies and ecommerce: audits, migrations, white label delivery and AI search visibility, from Ferova's practice.",
     home: "Home", crumb: "Resources",
     eyebrow: "A library for agencies",
     h1: "Resources to sell, run and deliver SEO work better.",
