@@ -8,6 +8,7 @@ import { HelmetProvider } from "react-helmet-async";
 import App from "./App";
 import { fetchDynamicSlugs } from "./prerender-content";
 import { getPrerenderPost, markPrerendering } from "./lib/prerender-store";
+import { LOCAL_POSTS } from "./content/localPosts";
 
 markPrerendering();
 import { decodeEntities } from "./lib/blog-i18n";
@@ -45,7 +46,7 @@ export async function prerender(data: { url: string }) {
   // el HTML saldría con el <title> de la home y sin <h1>. Pasa con slugs que
   // están en el listado editorial estático pero no tienen fila en blog_posts.
   const postMatch = BLOG_POST_URL.exec(data.url);
-  if (postMatch && !getPrerenderPost(postMatch[1] ?? "es", postMatch[2])) {
+  if (postMatch && !getPrerenderPost(postMatch[1] ?? "es", postMatch[2]) && !LOCAL_POSTS[postMatch[2]]) {
     console.warn(
       `[prerender] ${data.url}: sin datos de blog_posts. El HTML saldrá sin título ni H1 propios.`,
     );
@@ -115,6 +116,7 @@ export async function prerender(data: { url: string }) {
     const dynamic = await fetchDynamicSlugs();
     links = links ?? new Set<string>();
     dynamic.forEach((r) => links!.add(r));
+    Object.keys(LOCAL_POSTS).forEach((s) => links!.add(`/blog/${s}`));
   }
 
   const lang = data.url.startsWith("/en") ? "en" : data.url.startsWith("/pt") ? "pt" : "es";

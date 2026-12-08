@@ -38,6 +38,7 @@ import {
   EDITION_PATHS,
   CASO_IDS,
 } from "../src/lib/dynamic-content";
+import { LOCAL_POSTS } from "../src/content/localPosts";
 
 /** hreflang codes emitidos en el sitemap (coinciden con SEO.tsx). */
 const HREFLANG: Record<Lang, string> = { es: "es", en: "en", pt: "pt" };
@@ -190,6 +191,12 @@ export async function generateSitemap(opts: GenerateSitemapOptions = {}): Promis
         changefreq: "monthly",
       });
     }
+  }
+
+  // Artículos que viven en el repo (solo español).
+  for (const slug of Object.keys(LOCAL_POSTS)) {
+    const es = `/blog/${slug}`;
+    entries.push({ loc: es, alternates: { es }, priority: 0.7, changefreq: "monthly" });
   }
 
   // 3) Dinámico (blog + casos + newsletter). Si falla, revienta el build.

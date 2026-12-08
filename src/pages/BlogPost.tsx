@@ -8,6 +8,7 @@ import { getSupabase } from '@/integrations/supabase/lazy';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import SEO from '@/components/SEO';
 import { getPrerenderPost, isPrerendering } from '@/lib/prerender-store';
+import { LOCAL_POSTS } from '@/content/localPosts';
 import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, pickVariant, type BlogRowI18n } from '@/lib/blog-i18n';
 import { extractFaq, inlineImages, relatedSpecialties, splitForCta, withToc, wordCount } from '@/lib/article-landing';
 import { SITE_ORIGIN } from '@/config/routes';
@@ -115,7 +116,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const { slug } = useParams();
   // En build, el prerender ya dejó el post cargado (src/prerender-content.ts).
   // En el navegador esto es siempre null y el flujo es el de siempre.
-  const seeded = getPrerenderPost(lang, slug);
+  const seeded = getPrerenderPost(lang, slug) ?? (lang === 'es' && slug ? LOCAL_POSTS[slug] ?? null : null);
   const [dbPost, setDbPost] = useState<PostData | null>(seeded);
   const staticPostForSlug = slug ? staticPosts[lang]?.[slug] : null;
   // En el prerender, si el post no vino precargado es que no
@@ -133,7 +134,12 @@ const BlogPost = ({ lang = 'es' }: Props) => {
   const backLabel = lang === 'pt' ? 'Voltar ao blog' : lang === 'en' ? 'Back to blog' : 'Volver al blog';
 
   useEffect(() => {
-    if (seeded) return;
+    if (seeded) {
+      setDbPost(seeded);
+      setLoading(false);
+      setNotFound(false);
+      return;
+    }
     if (staticPost || !slug) {
       setLoading(false);
       if (!staticPost && !slug) setNotFound(true);

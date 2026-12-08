@@ -7,6 +7,7 @@ import Footer from "@/components/layout/Footer";
 import SEO from "@/components/SEO";
 import { getSupabase } from "@/integrations/supabase/lazy";
 import { SEO_CATEGORIES, SEO_EDITORIAL, type SeoEditorialItem } from "@/content/seoEditorial";
+import { LOCAL_POSTS } from "@/content/localPosts";
 import { trackEvent } from "@/lib/analytics";
 import { BLOG_SITE_ORIGINS } from "@/lib/blog-i18n";
 import { SITE_ORIGIN } from "@/config/routes";
@@ -69,6 +70,7 @@ export default function SeoBlog() {
 
   const allPosts = useMemo(() => {
     const merged = new Map<string, DbPost>();
+    Object.entries(LOCAL_POSTS).forEach(([slug, p]) => merged.set(slug, { slug, title: p.title, excerpt: p.meta_description || "", category: "Ecommerce SEO", readTime: readTime(p.content), publishedAt: p.published_at }));
     SEO_EDITORIAL.forEach((p) => merged.set(p.slug, p));
     dbPosts.forEach((p) => merged.set(p.slug, p));
     return [...merged.values()];
