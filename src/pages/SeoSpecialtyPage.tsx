@@ -162,6 +162,17 @@ export default function SeoSpecialtyPage({
           </div>
         </Section>
 
+        {content.reports && (
+          <Section tone={nextTone()}>
+            <div className="grid gap-6 sm:gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
+              <SectionHeading title={content.reports.title} />
+              <Panel>
+                <p className="fx-muted text-base sm:text-lg">{content.reports.body}</p>
+              </Panel>
+            </div>
+          </Section>
+        )}
+
         {content.longform && content.longform.length > 0 && (
           <Section tone={nextTone()} narrow>
             <div className="fx-prose">

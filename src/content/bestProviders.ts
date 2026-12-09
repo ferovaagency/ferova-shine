@@ -51,7 +51,7 @@ export const BEST_PROVIDERS = {
       consulted: "Nov 2026",
       bestFor: "Agencies with ecommerce clients that need senior technical SEO under their brand",
       focus: "Ecommerce and technical SEO: catalogue architecture, faceted navigation, migrations",
-      pricing: "USD 750 audit · USD 1,250/mo for 20 hours · USD 500/mo per site",
+      pricing: "USD 750 audit (up to 3 sites) · USD 1,250/mo for 20 hours · USD 500/mo per site",
       notes: [
         "Delivered by María Fernanda Calderón, Fractional SEO at Ferova.",
         "No long-term contracts and no setup fee; written guarantee on resellable deliverables.",
@@ -146,7 +146,7 @@ export const BEST_PROVIDERS = {
     {
       question: "How much does white label ecommerce SEO cost?",
       answer:
-        "Published prices vary widely and many providers only quote after a call. Ferova publishes a USD 750 audit, USD 1,250 a month for 20 senior hours and USD 500 a month per site. Map Ranking lists local SEO plans from USD 299 a month.",
+        "Published prices vary widely and many providers only quote after a call. Ferova publishes a USD 750 audit for up to 3 sites, USD 1,250 a month for 20 senior hours and USD 500 a month per site. Map Ranking lists local SEO plans from USD 299 a month.",
     },
     {
       question: "Is this list sponsored?",

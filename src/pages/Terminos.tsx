@@ -20,7 +20,7 @@ const sectionsEs = [
   ['12. Vigencia, terminación y entrega', 'La duración, renovación y preaviso son los indicados en la propuesta. Al terminar, cada parte pagará las obligaciones causadas. Ferova entregará los archivos y accesos incluidos en el alcance y podrá eliminar copias operativas cuando ya no exista obligación legal o contractual de conservarlas.'],
   ['13. Responsabilidad y terceros', 'Cada parte responde por sus propios actos y obligaciones. Ferova no controla caídas, cambios, bloqueos o decisiones de motores de búsqueda, CMS, hosting, analítica, pasarelas u otros terceros. Nada en estos términos excluye responsabilidades que legalmente no puedan limitarse ni los derechos de una persona que tenga la calidad legal de consumidor.'],
   ['14. Ley aplicable y solución directa', 'Se aplica la ley colombiana. Antes de acudir a la autoridad o jurisdicción competente, las partes procurarán resolver por escrito la controversia mediante negociación directa. La autoridad competente se determinará según la ley y el contrato específico.'],
-  ['15. Actualizaciones y contacto', 'La versión vigente se publica en esta página. Los cambios no alteran retroactivamente una propuesta ya aceptada, salvo acuerdo entre las partes o exigencia legal. Contacto: gerencia@seoparaecommerce.co, WhatsApp +1 (786) 578-7671 y Slack de Ferova.'],
+  ['15. Actualizaciones y contacto', 'La versión vigente se publica en esta página. Los cambios no alteran retroactivamente una propuesta ya aceptada, salvo acuerdo entre las partes o exigencia legal. Contacto: gerencia@seoparaecommerce.co, WhatsApp +1 (786) 689-4686 y Slack de Ferova.'],
 ];
 
 const sectionsEn = [
@@ -38,7 +38,7 @@ const sectionsEn = [
   ['12. Termination and handover', 'Term, renewal and notice follow the proposal. On termination, accrued fees remain due. Ferova supplies in-scope files and access and may delete operating copies once no legal or contractual retention duty remains.'],
   ['13. Liability and third parties', 'Each party remains responsible for its own acts. Ferova does not control outages, changes, bans or decisions by search engines, CMS, hosting, analytics, payment providers or other third parties. Nothing excludes liability or rights that cannot legally be limited.'],
   ['14. Governing law and direct resolution', 'Colombian law applies. Before seeking relief from a competent authority or court, the parties will attempt written good-faith negotiation. Jurisdiction is determined by applicable law and the specific contract.'],
-  ['15. Updates and contact', 'The current version appears on this page. Updates do not retroactively change an accepted proposal unless agreed or legally required. Contact: gerencia@seoparaecommerce.co, WhatsApp +1 (786) 578-7671, or Ferova Slack.'],
+  ['15. Updates and contact', 'The current version appears on this page. Updates do not retroactively change an accepted proposal unless agreed or legally required. Contact: gerencia@seoparaecommerce.co, WhatsApp +1 (786) 689-4686, or Ferova Slack.'],
 ];
 
 const Terminos = ({ lang = 'es' }: Props) => {
