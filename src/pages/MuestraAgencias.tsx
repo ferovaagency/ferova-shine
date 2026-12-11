@@ -20,7 +20,7 @@ import { logLead } from "@/lib/adminInbox";
  */
 
 /** Enlace del PDF. Cuando Marketing lo entregue, pegar aquí la URL (o /descargas/...pdf en public/). */
-export const MUESTRA_PDF_URL = "";
+export const MUESTRA_PDF_URL = "/descargas/paquete-muestra-seo-agencias.pdf";
 
 export const MUESTRA_SOURCE_ID = "muestra-agencias";
 
