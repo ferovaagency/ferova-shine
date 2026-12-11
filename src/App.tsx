@@ -59,6 +59,7 @@ import SeoNewsletter from "./pages/SeoNewsletter";
 import SeoEcommerceEs from "./pages/SeoEcommerceEs";
 import SeoCases from "./pages/SeoCases";
 import SeoResources from "./pages/SeoResources";
+import MuestraAgencias from "./pages/MuestraAgencias";
 import SeoBlog from "./pages/SeoBlog";
 import SeoContact from "./pages/SeoContact";
 
@@ -140,6 +141,7 @@ const AppRoutes = ({ hostLang }: { hostLang: "es" | "en" | "pt" }) => (
     <Route path="/admin/blog/:id/editar" element={<Suspense fallback={null}><AdminGuard><AdminBlogEditor /></AdminGuard></Suspense>} />
     <Route path="/admin/newsletter" element={<Suspense fallback={null}><AdminGuard><NewsletterAdminPage /></AdminGuard></Suspense>} />
     <Route path="/recursos" element={<SeoResources lang="es" />} />
+    <Route path="/recursos/paquete-muestra-agencias" element={<MuestraAgencias />} />
     <Route path="/resources" element={<SeoResources lang="en" />} />
     <Route path="/newsletter" element={<SeoNewsletter lang="es" />} />
     <Route path="/en/newsletter" element={<SeoNewsletter lang="en" />} />

@@ -10,6 +10,7 @@ import { toast } from "sonner";
 interface Lead {
   id: string;
   source: string;
+  source_id?: string | null;
   name: string | null;
   email: string | null;
   phone: string | null;
@@ -21,7 +22,7 @@ interface Lead {
   payload?: Record<string, unknown> | null;
 }
 
-type Filter = "all" | "contact" | "diagnostic" | "ai_advisor" | "newsletter" | "completed";
+type Filter = "all" | "contact" | "diagnostic" | "ai_advisor" | "newsletter" | "muestra-agencias" | "completed";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "Todos" },
@@ -29,6 +30,7 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: "diagnostic", label: "Diagnósticos" },
   { id: "ai_advisor", label: "Fera" },
   { id: "newsletter", label: "Newsletter" },
+  { id: "muestra-agencias", label: "Muestra agencias" },
   { id: "completed", label: "Completados" },
 ];
 
@@ -50,7 +52,9 @@ const AdminLeads = () => {
       // Por defecto la bandeja muestra pendientes; "Completados" invierte.
       if (filter === "completed") q = q.eq("status", "completed");
       else q = q.eq("status", "pending");
-      if (filter !== "all" && filter !== "completed") q = q.eq("source", filter);
+      // Recurso "Paquete de muestra para agencias": source "tool" + source_id.
+      if (filter === "muestra-agencias") q = q.eq("source", "tool").eq("source_id", "muestra-agencias");
+      else if (filter !== "all" && filter !== "completed") q = q.eq("source", filter);
 
       const { data, error } = await q;
       if (error) {
@@ -148,7 +152,7 @@ const AdminLeads = () => {
                     {l.email && <div className="break-all">{l.email}</div>}
                     {l.phone && <div className="admin-mono text-xs">{l.phone}</div>}
                   </td>
-                  <td><SourceBadge source={l.source} /></td>
+                  <td><SourceBadge source={l.source} sourceId={l.source_id} /></td>
                   <td><Chip tone={toneFor(l.status)}>{l.status === "completed" ? "Completado" : "Pendiente"}</Chip></td>
                   <td className="max-w-xs text-muted-foreground"><span className="line-clamp-2">{l.summary || "—"}</span></td>
                   <td>
@@ -177,7 +181,7 @@ const AdminLeads = () => {
           <div className="relative h-full w-full max-w-md overflow-y-auto bg-white shadow-[0_18px_48px_rgb(27_32_51_/_22%)] sm:m-3 sm:h-[calc(100%-1.5rem)] sm:rounded-2xl">
             <div className="sticky top-0 flex items-center justify-between border-b border-border bg-white px-5 py-4">
               <div className="flex items-center gap-2">
-                <SourceBadge source={selected.source} />
+                <SourceBadge source={selected.source} sourceId={selected.source_id} />
                 <span className="admin-mono text-xs text-muted-foreground">{fmt(selected.created_at)}</span>
               </div>
               <button type="button" onClick={() => setSelected(null)} aria-label="Cerrar" className="admin-icon-btn admin-icon-btn--plain"><X aria-hidden="true" /></button>
