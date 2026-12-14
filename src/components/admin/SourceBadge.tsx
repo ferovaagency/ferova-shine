@@ -9,7 +9,11 @@ const STYLES: Record<string, { label: string; tone: ChipTone }> = {
   tool: { label: "Herramienta", tone: "idle" },
 };
 
-export default function SourceBadge({ source }: { source: string }) {
+/** Recursos descargables que entran como "tool" con un source_id propio. */
+const RESOURCES: Record<string, string> = { "muestra-agencias": "Muestra agencias" };
+
+export default function SourceBadge({ source, sourceId }: { source: string; sourceId?: string | null }) {
+  if (source === "tool" && sourceId && RESOURCES[sourceId]) return <Chip tone="brand">{RESOURCES[sourceId]}</Chip>;
   const s = STYLES[source] ?? { label: source, tone: "idle" as ChipTone };
   return <Chip tone={s.tone}>{s.label}</Chip>;
 }

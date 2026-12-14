@@ -121,6 +121,8 @@ export const ROUTES: RouteDef[] = [
     paths: { es: "/blog", en: "/en/blog" } },
   { id: "recursos", type: "resource", indexable: true, prerender: true, priority: 0.7,
     paths: { es: "/recursos", en: "/en/resources" } },
+  { id: "paquete-muestra-agencias", type: "resource", indexable: true, prerender: true, priority: 0.6,
+    paths: { es: "/recursos/paquete-muestra-agencias" } },
   { id: "newsletter", type: "newsletter", indexable: true, prerender: true,
     paths: { es: "/newsletter", en: "/en/newsletter" } },
 

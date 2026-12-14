@@ -912,6 +912,19 @@
           "value": "SAMEORIGIN"
         }
       ]
+    },
+    {
+      "source": "/descargas/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Content-Disposition",
+          "value": "attachment"
+        }
+      ]
     }
   ]
 }

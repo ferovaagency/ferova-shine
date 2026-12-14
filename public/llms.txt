@@ -8,7 +8,7 @@ Trato directo con María Fer Calderón, que suma 7 años en SEO y marketing digi
 
 Tres formas de trabajar con Ferova. Sin contratos largos ni cuota de entrada. Los precios son lo que paga tu agencia; tú defines el precio de reventa a tu cliente.
 
-- Auditoría técnica: USD 750 por sitio. Auditoría técnica de un sitio, entregada bajo tu marca con un plan de acción priorizado.
+- Auditoría técnica: USD 750 hasta 3 sitios. Auditoría técnica de hasta 3 sitios de tu cartera, entregada bajo tu marca con un plan de acción priorizado.
 - Bloque de 20 horas: USD 1.250 al mes. Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes.
 - Por sitio, agencias nuevas: USD 500 al mes. SEO técnico continuo para el sitio de un cliente, para agencias que empiezan su primer proyecto conmigo.
 
@@ -79,6 +79,7 @@ Garantía por escrito: si el entregable no se puede revender a tu cliente tal cu
 - [Blog (EN)](https://seoparaecommerce.co/en/blog): Articles on SEO, ecommerce and AI search in English.
 - [Recursos](https://seoparaecommerce.co/recursos): Guías y herramientas sobre SEO técnico, ecommerce, trabajo white label, migraciones y búsqueda con IA.
 - [Resources (EN)](https://seoparaecommerce.co/en/resources): Guides and tools on technical SEO, ecommerce, white-label work, migrations and AI search.
+- [Paquete de muestra de SEO marca blanca para agencias](https://seoparaecommerce.co/recursos/paquete-muestra-agencias): PDF gratuito con ejemplos de entregables técnicos (auditoría priorizada y formato de reporte) que una agencia puede revisar antes de revender SEO en marca blanca.
 - [Newsletter de SEO técnico para agencias](https://seoparaecommerce.co/newsletter): Newsletter de María Fernanda Calderón, Fractional SEO en Ferova: SEO técnico, ecommerce y migraciones explicados para dueños de agencia.
 - [Technical SEO newsletter for agencies (EN)](https://seoparaecommerce.co/en/newsletter): Newsletter by María Fernanda Calderón, Fractional SEO at Ferova: technical SEO, ecommerce and migrations explained for agency owners.
 

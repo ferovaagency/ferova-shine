@@ -207,6 +207,13 @@ const ENTRIES: Record<string, Entry> = {
       en: "Guides and tools on technical SEO, ecommerce, white-label work, migrations and AI search.",
     },
   },
+  "paquete-muestra-agencias": {
+    section: "contenido",
+    title: { es: "Paquete de muestra de SEO marca blanca para agencias" },
+    desc: {
+      es: "PDF gratuito con ejemplos de entregables técnicos (auditoría priorizada y formato de reporte) que una agencia puede revisar antes de revender SEO en marca blanca.",
+    },
+  },
   newsletter: {
     section: "contenido",
     title: { es: "Newsletter de SEO técnico para agencias", en: "Technical SEO newsletter for agencies (EN)" },
