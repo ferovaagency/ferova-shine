@@ -13,6 +13,7 @@ import { NEWSLETTER_BODIES } from "@/content/newsletter-bodies";
  * prerenderizado trae el contenido y el schema Article.
  */
 const ORIGIN = "https://seoparaecommerce.co";
+const OG_IMAGE = `${ORIGIN}/brand/maria-fernanda-calderon-og.jpg`;
 const AUTHOR = "María Fernanda Calderón";
 
 /** Inline: solo enlaces [texto](url), que es lo único que usan las ediciones. */
@@ -52,13 +53,19 @@ export default function NewsletterEdition() {
     "@type": "Article",
     headline: edition.h1,
     description: edition.description,
+    image: OG_IMAGE,
     inLanguage: "es",
     datePublished: edition.date,
     dateModified: edition.date,
     mainEntityOfPage: `${ORIGIN}${path}`,
     url: `${ORIGIN}${path}`,
     author: { "@type": "Person", name: AUTHOR, jobTitle: "Fractional SEO" },
-    publisher: { "@type": "Organization", name: "Ferova" },
+    publisher: {
+      "@type": "Organization",
+      name: "SEO para eCommerce",
+      url: ORIGIN,
+      logo: { "@type": "ImageObject", url: `${ORIGIN}/favicon.png` },
+    },
   };
 
   return (
@@ -68,6 +75,7 @@ export default function NewsletterEdition() {
         description={edition.description}
         path={path}
         type="article"
+        image={OG_IMAGE}
         alternates={{ es: path }}
         jsonLd={[articleLd]}
         breadcrumbs={[

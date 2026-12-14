@@ -20,6 +20,7 @@
  *  Ahora el build se cae con el detalle del fallo.
  * ============================================================================
  */
+import { NEWSLETTER_EDITIONS } from "../src/content/newsletter-editions";
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
@@ -81,6 +82,7 @@ function renderUrl(e: UrlEntry): string {
       );
     }
   }
+  if (e.lastmod) lines.push(`    <lastmod>${e.lastmod}</lastmod>`);
   lines.push(`    <changefreq>${e.changefreq}</changefreq>`);
   lines.push(`    <priority>${e.priority.toFixed(1)}</priority>`);
   lines.push(`  </url>`);
@@ -145,7 +147,12 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
   // Ediciones del newsletter: viven en el repo (src/content/newsletter-editions.ts),
   // una URL /newsletter/:slug por edición, solo en español.
   for (const item of editions) {
-    entries.push({ loc: EDITION_PATHS.es(item.slug), priority: 0.6, changefreq: "monthly" });
+    entries.push({
+      loc: EDITION_PATHS.es(item.slug),
+      priority: 0.6,
+      changefreq: "monthly",
+      lastmod: NEWSLETTER_EDITIONS.find((x) => x.slug === item.slug)?.date,
+    });
   }
   console.log(
     `[sitemap] contenido dinámico: ${posts.length} filas de blog, ${cases.length} casos, ${editions.length} ediciones.`,

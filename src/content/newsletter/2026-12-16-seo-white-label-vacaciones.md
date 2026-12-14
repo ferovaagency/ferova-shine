@@ -89,7 +89,7 @@ Con esa lista al volver puedes comparar en minutos y saber si algo cambió mient
 
 ## Si no quieres dejar a nadie de turno
 
-Yo hago [cobertura SEO de vacaciones para agencias](https://seoparaecommerce.co/cobertura-seo-vacaciones) del 19 de diciembre de 2026 al 6 de enero de 2027.
+Yo hago [cobertura SEO de vacaciones para agencias](https://seoparaecommerce.co/cobertura-seo-vacaciones?utm_source=newsletter&utm_medium=email&utm_campaign=edicion1-2026-12-16) del 19 de diciembre de 2026 al 6 de enero de 2027.
 
 Cuesta USD 900 e incluye hasta 5 sitios.
 
@@ -101,7 +101,7 @@ Hago monitoreo diario, atiendo urgencias técnicas, ejecuto las tareas que dejes
 
 Antes de empezar dejamos el alcance por escrito, firmamos el acuerdo de confidencialidad y me pasas los accesos.
 
-Si lo tuyo es algo puntual, también trabajo [SEO por horas](https://seoparaecommerce.co/seo-por-horas) a USD 62,50 la hora.
+Si lo tuyo es algo puntual, también trabajo [SEO por horas](https://seoparaecommerce.co/seo-por-horas?utm_source=newsletter&utm_medium=email&utm_campaign=edicion1-2026-12-16) a USD 62,50 la hora.
 
 ## Tu lista para esta semana
 
