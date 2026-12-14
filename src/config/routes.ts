@@ -267,7 +267,6 @@ export function alternatesFor(path: string): Partial<Record<Lang, string>> | und
  * también empieza por /en/newsletter.
  */
 const DYNAMIC_PAIRS: { es: string; en: string }[] = [
-  { es: "/newsletter/edicion/", en: "/en/newsletter/edition/" },
   { es: "/casos-de-exito/", en: "/en/case-studies/" },
   { es: "/blog/", en: "/en/blog/" },
 ];

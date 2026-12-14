@@ -142,10 +142,11 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
       });
     }
   }
-  // Las ediciones no tienen página propia (vercel.json redirige
-  // /newsletter/edicion/:slug al home) y la vista no filtra por sitio: listarlas
-  // metía URLs que redirigen, incluso de ferova.com.co. El archivo vive en
-  // /newsletter, filtrado por site_origin.
+  // Ediciones del newsletter: viven en el repo (src/content/newsletter-editions.ts),
+  // una URL /newsletter/:slug por edición, solo en español.
+  for (const item of editions) {
+    entries.push({ loc: EDITION_PATHS.es(item.slug), priority: 0.6, changefreq: "monthly" });
+  }
   console.log(
     `[sitemap] contenido dinámico: ${posts.length} filas de blog, ${cases.length} casos, ${editions.length} ediciones.`,
   );

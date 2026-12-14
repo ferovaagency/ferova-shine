@@ -16,6 +16,7 @@
  */
 
 import { isRedirectedPath } from "./redirected-paths";
+import { NEWSLETTER_EDITIONS } from "../content/newsletter-editions";
 import {
   BLOG_I18N_COLUMNS,
   BLOG_SITE_FILTER_REST,
@@ -91,9 +92,7 @@ export const CASE_PATHS: Record<string, (slug: string) => string> = {
 };
 
 export const EDITION_PATHS: Record<string, (slug: string) => string> = {
-  es: (s) => `/newsletter/edicion/${s}`,
-  en: (s) => `/en/newsletter/edition/${s}`,
-  pt: (s) => `/pt/newsletter/edicao/${s}`,
+  es: (s) => `/newsletter/${s}`,
 };
 
 /**
@@ -170,7 +169,7 @@ export async function fetchDynamicContent(
   try {
     [posts, editions, cases] = await Promise.all([
       getJson<BlogPostRow[]>(blogUrl, headers, "blog_posts", scope),
-      getJson<{ slug: string }[]>(`${supabaseUrl}/rest/v1/newsletter_editions_public?select=slug`, headers, "newsletter_editions_public", scope),
+      Promise.resolve(NEWSLETTER_EDITIONS.map((e) => ({ slug: e.slug }))),
       getJson<{ slug: string }[]>(`${supabaseUrl}/rest/v1/case_studies_public?select=slug`, headers, "case_studies_public", scope),
     ]);
   } catch (err) {
