@@ -113,7 +113,7 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
                 <Mail className="h-4 w-4" /> gerencia@seoparaecommerce.co
               </a>
               <a href="https://wa.me/17866894686" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_button_clicked', { source: 'footer', label: 'phone_link' })} className="flex items-center gap-2 transition-colors hover:text-[#541014]">
-                <MessageCircle className="h-4 w-4" /> +1 (786) 578-7671
+                <MessageCircle className="h-4 w-4" /> +1 (786) 689-4686
               </a>
               <a href="https://ferovaagency.slack.com/team/U0BFL50JL4X" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 transition-colors hover:text-[#541014]">
                 <MessagesSquare className="h-4 w-4" /> Slack de Ferova
