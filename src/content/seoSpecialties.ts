@@ -37,6 +37,7 @@ export type SeoSpecialtyContent = {
     cta: { label: string; href: string };
   };
   /** Secciones de contenido largo: profundidad para posicionar y para la IA. */
+  reports?: { title: string; body: string };
   longform?: { heading: string; paragraphs: string[]; bullets?: string[] }[];
   faqs: { question: string; answer: string }[];
   /** Enlaces internos relacionados al cierre. Vacio = no se renderiza. */
@@ -80,7 +81,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       intro: "Tres formas de trabajar con Ferova. Sin contratos largos ni cuota de entrada. Los precios son lo que paga tu agencia; tú defines el precio de reventa a tu cliente.",
       serviceName: "SEO marca blanca para agencias",
       plans: [
-        { name: "Auditoría técnica", price: 750, unit: "por sitio", description: "Auditoría técnica de un sitio, entregada bajo tu marca con un plan de acción priorizado." },
+        { name: "Auditoría técnica", price: 750, unit: "hasta 3 sitios", description: "Auditoría técnica de hasta 3 sitios de tu cartera, entregada bajo tu marca con un plan de acción priorizado." },
         { name: "Bloque de 20 horas", price: 1250, unit: "al mes", description: "Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes." },
         { name: "Por sitio, agencias nuevas", price: 500, unit: "al mes", description: "SEO técnico continuo para el sitio de un cliente, para agencias que empiezan su primer proyecto conmigo." },
       ],
@@ -109,6 +110,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       note: "Fuentes: registros de ventas e informes de seguimiento compartidos por los clientes. Clientes anonimizados; los casos identificables solo se publican con autorización escrita.",
       cta: { label: "Ver el portafolio completo", href: "https://ferova.com.co/portafolio?lang=es" },
     },
+    reports: { title: "Reportes con tu logo", body: "Cada lunes recibes un reporte corto: qué se hizo, qué quedó pendiente y qué sigue. Cada mes, el reporte completo. Los ves en Notion o Looker Studio, con tu marca. Ferova no aparece." },
     longform: [
       {
         heading: "Por qué el SEO marca blanca para ecommerce es otro trabajo",
@@ -139,7 +141,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       { question: "¿Puedes trabajar bajo marca blanca total?", answer: "Sí. El modelo puede ser marca blanca total, soporte interno o participación visible ante el cliente, según lo que acordemos por escrito." },
       { question: "¿Firmas NDA?", answer: "Sí, antes de recibir cualquier dato o acceso del cliente. Puedo firmar el NDA de tu agencia o proponer uno." },
       { question: "¿Mi equipo puede revisar los entregables antes que el cliente?", answer: "Sí. Cada reporte llega primero a tu equipo. Lo revisas, pides cambios y decides cuándo se presenta. Nada llega a tu cliente sin tu aprobación." },
-      { question: "¿Cuánto cuesta?", answer: "La auditoría técnica de un sitio cuesta USD 750. El bloque de 20 horas, USD 1.250 al mes. El trabajo continuo por sitio para agencias nuevas, USD 500 al mes." },
+      { question: "¿Cuánto cuesta?", answer: "La auditoría técnica para agencias cuesta USD 750 por hasta 3 sitios. El bloque de 20 horas, USD 1.250 al mes. El trabajo continuo por sitio para agencias nuevas, USD 500 al mes." },
       { question: "¿Hay contrato largo o cuota de entrada?", answer: "No. En Ferova no pedimos contratos largos ni cobramos cuota de entrada. Pagas la auditoría, el bloque mensual o el sitio que contratas." },
       { question: "¿Cómo funciona la garantía?", answer: "Si el entregable no se puede revender a tu cliente tal cual, bajo tu marca, no se cobra. La garantía queda en el alcance escrito que firmamos antes de empezar." },
       { question: "¿Trabajas con Shopify y WooCommerce?", answer: "Sí, con ambas y con WordPress. Navegación facetada, variantes de producto, estructura de colecciones y categorías, y migraciones entre plataformas son el centro del trabajo." },
@@ -274,7 +276,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       intro: "Three ways to work with Ferova. No long-term contracts and no setup fee. All prices are what your agency pays; you set the resale price to your client.",
       serviceName: "White label SEO services",
       plans: [
-        { name: "Technical audit", price: 750, unit: "per site", description: "One-off technical audit of a single site, delivered under your brand with a prioritised action plan." },
+        { name: "Technical audit", price: 750, unit: "up to 3 sites", description: "One-off technical audit of up to 3 sites in your portfolio, delivered under your brand with a prioritised action plan." },
         { name: "20-hour block", price: 1250, unit: "per month", description: "Twenty senior hours a month for audits, architecture, migration work, fixes and reviews across your clients." },
         { name: "Per site, new agency partners", price: 500, unit: "per month", description: "Ongoing technical SEO for one client site, for agencies starting their first white label project with me." },
       ],
@@ -303,6 +305,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       note: "Sources: sales records and tracking reports shared by the clients. Clients anonymised; identifiable cases are only published with written authorisation.",
       cta: { label: "See the full portfolio", href: "https://ferova.com.co/portafolio?lang=en" },
     },
+    reports: { title: "Reports with your logo", body: "Every Monday you get a short report: what was done, what is pending and what comes next. Every month, the full report. You read them in Notion or Looker Studio, under your brand. Ferova is not mentioned." },
     longform: [
       {
         heading: "Why white label SEO for ecommerce is a different job",
@@ -357,7 +360,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       { question: "What does my client see?", answer: "Only your brand. Reports, documents and presentations carry your agency's logo and voice. I only appear in front of the client if you want me to." },
       { question: "Can my team review deliverables before the client sees them?", answer: "Yes. Every report goes to your team first. You review it, request changes and decide when it is presented. Nothing reaches your client without your approval." },
       { question: "Can you join client calls as part of our team?", answer: "Yes, if you want me visible. I can join calls under your agency's name, or stay fully behind the scenes and brief your account manager instead." },
-      { question: "How much do your white label SEO services cost?", answer: "A technical audit of one site is USD 750. A 20-hour monthly block is USD 1,250. Ongoing work on one site for new agency partners is USD 500 per month." },
+      { question: "How much do your white label SEO services cost?", answer: "A technical audit for agencies is USD 750 for up to 3 sites. A 20-hour monthly block is USD 1,250. Ongoing work on one site for new agency partners is USD 500 per month." },
       { question: "Is there a long-term contract or a setup fee?", answer: "No. Ferova doesn't require long-term contracts or charge a setup fee. You pay for the audit, the monthly block or the site you contract." },
       { question: "How does the guarantee work?", answer: "If a deliverable can't be resold to your client as-is, under your brand, you don't pay for it. The guarantee is part of the written scope we agree before starting." },
       { question: "Do you handle large catalogue migrations?", answer: "Yes. I've worked with catalogues of more than 14,000 products. For stores with hundreds of thousands of URLs, the brief sizes the work: inventory by template, rule-based URL mapping and redirects tested on staging before launch." },
@@ -539,7 +542,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
   pricing: {
     kicker: "PRECIOS",
     title: "Precios publicados. Sin llamada previa para conocer la cifra.",
-    intro: "La hora senior cuesta USD 62,50, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 por sitio) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
+    intro: "La hora senior cuesta USD 62,50, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 hasta 3 sitios) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
     serviceName: "SEO técnico por horas para agencias",
     // Precio por hora = bloque de 20 horas / 20 (USD 1.250 / 20 = USD 62,50).
     // Los paquetes menores mantienen el mismo valor por hora.
@@ -582,7 +585,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
   ],
   faqs: [
     { question: "¿Cuánto cuesta el SEO por horas?", answer: "La hora senior cuesta USD 62,50. Puedes contratar una hora suelta, un paquete de 5 horas (USD 312,50), uno de 10 horas (USD 625) o el bloque de 20 horas (USD 1.250 al mes)." },
-    { question: "¿Qué pasa si necesito una entrega cerrada en lugar de horas?", answer: "Para eso está la auditoría técnica, por USD 750 por sitio, o el trabajo continuo por sitio para agencias nuevas, por USD 500 al mes. Las condiciones están en la página de SEO marca blanca para agencias." },
+    { question: "¿Qué pasa si necesito una entrega cerrada en lugar de horas?", answer: "Para eso está la auditoría técnica, por USD 750 hasta 3 sitios, o el trabajo continuo por sitio para agencias nuevas, por USD 500 al mes. Las condiciones están en la página de SEO marca blanca para agencias." },
     { question: "¿Qué puedo pedir dentro del bloque de horas?", answer: "Auditorías, arquitectura de catálogos, migraciones, correcciones técnicas, revisiones antes de publicar y landing pages. Las horas se reparten entre tus clientes según las prioridades del mes." },
     { question: "¿Hay contrato largo o cuota de entrada?", answer: "No. En Ferova no pedimos contratos largos ni cobramos cuota de entrada. Pagas el bloque del mes que contratas." },
     { question: "¿Puedes trabajar en marca blanca?", answer: "Sí. Puede ser marca blanca total, soporte interno o participación visible ante el cliente, según lo que acordemos por escrito." },
