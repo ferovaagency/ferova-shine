@@ -1,5 +1,6 @@
 import { Link, useLocation } from "react-router-dom";
 import { alternatesForAnyPath, LANGS, type Lang } from "@/config/routes";
+import { isRedirectedPath } from "@/lib/redirected-paths";
 import { trackEvent } from "@/lib/analytics";
 
 const LABEL: Record<Lang, string> = { es: "ES", en: "EN", pt: "PT" };
@@ -37,7 +38,7 @@ export default function LanguageSwitcher({ lang, variant = "header", className =
   if (!alternates) return null;
 
   // Sólo mercados mantenidos (LANGS excluye pt, que es legado).
-  const available = LANGS.filter((l) => alternates[l]);
+  const available = LANGS.filter((l) => alternates[l] && !isRedirectedPath(alternates[l] as string));
   if (available.length < 2) return null;
 
   const isFooter = variant === "footer";

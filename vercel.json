@@ -2,6 +2,76 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/contact",
+      "destination": "/en/contact",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bigcommerce-seo-guide-to-ranking-your-store",
+      "destination": "/en/blog/bigcommerce-seo-guide-to-ranking-your-store",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ecommerce-seo-agency-how-to-choose-one",
+      "destination": "/en/blog/ecommerce-seo-agency-how-to-choose-one",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ecommerce-seo-expert-costs",
+      "destination": "/en/blog/ecommerce-seo-expert-costs",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "destination": "/en/blog/ecommerce-seo-expert-what-to-expect-before-hire",
+      "permanent": true
+    },
+    {
+      "source": "/blog/desarrollo-web-con-seo-desde-el-inicio",
+      "destination": "/blog/sitio-web-seo-integrado",
+      "permanent": true
+    },
+    {
+      "source": "/blog/web-profesional-seo-colombia",
+      "destination": "/blog/creacion-sitios-web-empresas-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/blog/experto-seo-ecommerce",
+      "destination": "/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ia-seo-ecommerce-2026",
+      "destination": "/blog/aeo-answer-engine-optimization-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seo-ecommerce-colombia-estrategia",
+      "destination": "/blog/seo-para-ecommerce-guia-completa-2026",
+      "permanent": true
+    },
+    {
+      "source": "/blog/seo-ecommerce-que-es",
+      "destination": "/blog/seo-para-ecommerce-guia-completa-2026",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/bigcommerce-seo-guia-completa-posicionar-tienda-google",
+      "destination": "/en/blog/bigcommerce-seo-guide-to-ranking-your-store",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ia-seo-ecommerce-2026",
+      "destination": "/en/blog/aeo-answer-engine-optimization-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/seo-ecommerce-colombia-estrategia",
+      "destination": "/en/blog/seo-para-ecommerce-guia-completa-2026",
+      "permanent": true
+    },
+    {
       "source": "/blog/costo-sitio-web-profesional-colombia-2",
       "destination": "/blog/costo-sitio-web-profesional-colombia",
       "permanent": true
@@ -891,7 +961,19 @@
       "destination": "/portafolio/index.html"
     },
     {
-      "source": "/(.*)",
+      "source": "/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/newsletter/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contacto-digital",
       "destination": "/index.html"
     }
   ],

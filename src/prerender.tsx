@@ -9,6 +9,7 @@ import App from "./App";
 import { fetchDynamicSlugs } from "./prerender-content";
 import { getPrerenderPost, markPrerendering } from "./lib/prerender-store";
 import { LOCAL_POSTS } from "./content/localPosts";
+import { isRedirectedPath } from "./lib/redirected-paths";
 
 markPrerendering();
 import { decodeEntities } from "./lib/blog-i18n";
@@ -38,6 +39,9 @@ type HelmetOut = {
 
 /** /blog/:slug y /en/blog/:slug — las únicas rutas de artículo que existen. */
 const BLOG_POST_URL = /^\/(?:(en)\/)?blog\/([^/]+)$/;
+
+/** Rutas con contenido dinámico: solo existen si hay fila en la base. */
+const DYNAMIC_PATH = /^\/(?:(?:en|pt)\/)?(?:blog|casos-de-exito|case-studies|casos-de-sucesso|newsletter)\/[^/]+$/;
 
 export async function prerender(data: { url: string }) {
   const helmetContext: Record<string, unknown> = {};
@@ -112,11 +116,28 @@ export async function prerender(data: { url: string }) {
   // propósito: si esto falla, el build TIENE que caerse. Antes quedaba dentro y
   // el catch se comía el error, así que un fallo de Supabase producía un sitio
   // completo sin artículos y con exit code 0.
+  const dynamic = await fetchDynamicSlugs();
+  const validDynamic = new Set<string>(dynamic);
+  Object.keys(LOCAL_POSTS).forEach((s) => validDynamic.add(`/blog/${s}`));
   if (data.url === "/") {
-    const dynamic = await fetchDynamicSlugs();
     links = links ?? new Set<string>();
-    dynamic.forEach((r) => links!.add(r));
-    Object.keys(LOCAL_POSTS).forEach((s) => links!.add(`/blog/${s}`));
+    validDynamic.forEach((r) => links!.add(r));
+  }
+
+  // Soft 404: el plugin prerenderiza TODO enlace interno que encuentra, así que
+  // un enlace a un slug que no existe (artículo retirado, borrador) acababa
+  // como un HTML con 200. Solo se siguen los enlaces que son páginas reales:
+  // las rutas dinámicas deben estar en blog_posts / casos / ediciones, y las
+  // rutas que vercel.json ya redirige no se prerenderizan.
+  if (links) {
+    links = new Set(
+      [...links].filter((href) => {
+        const path = href.split(/[?#]/)[0];
+        if (isRedirectedPath(path)) return false;
+        if (DYNAMIC_PATH.test(path)) return validDynamic.has(path);
+        return true;
+      }),
+    );
   }
 
   const lang = data.url.startsWith("/en") ? "en" : data.url.startsWith("/pt") ? "pt" : "es";

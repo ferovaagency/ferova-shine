@@ -11,7 +11,7 @@ import { getSupabase } from '@/integrations/supabase/lazy';
 import SEO from '@/components/SEO';
 import { BLOG_SITE_ORIGINS } from '@/lib/blog-i18n';
 import { SITE_ORIGIN } from '@/config/routes';
-import { CtaBand, FeraButton, FxLink, PageHero, Section } from '@/components/fx/primitives';
+import { CtaBand, FeraButton, FxLink, HeroLink, PageHero, Section } from '@/components/fx/primitives';
 
 interface Props { lang?: 'es' | 'en' | 'pt'; }
 
@@ -134,7 +134,7 @@ const Blog = ({ lang = 'es' }: Props) => {
       <ReadingProgress />
       <Header currentLang={lang} />
       <main id="contenido-principal" className="pt-20">
-        <PageHero eyebrow={lang === 'en' ? 'SEO · E-commerce · AI' : 'SEO · E-commerce · IA'} title="Blog" intro={ui.intro} breadcrumbs={breadcrumbs.slice(1)} lang={lang}>
+        <PageHero eyebrow={lang === 'en' ? 'SEO · E-commerce · AI' : 'SEO · E-commerce · IA'} title="Blog" intro={lang === 'en' ? <>This is where I write about what I check on an online store: indexing, category pages, product pages, speed, migrations and visibility in AI search. If you run an agency, see how <HeroLink to="/en/white-label-seo-for-agencies">white label SEO</HeroLink> works with me.</> : lang === 'es' ? <>Aquí escribo sobre lo que reviso en una tienda online: indexación, categorías, fichas de producto, velocidad, migraciones y visibilidad en buscadores con IA. Si tienes una tienda, empieza por la <HeroLink to="/blog/seo-para-ecommerce-guia-completa-2026">guía de SEO para ecommerce</HeroLink>. Si tienes una agencia, mira cómo trabajo <HeroLink to="/seo-para-agencias">SEO para agencias</HeroLink>.</> : ui.intro} breadcrumbs={breadcrumbs.slice(1)} lang={lang}>
           <label className="flex min-h-12 w-full max-w-md items-center gap-3 rounded-full border border-white/25 bg-white/10 px-5 sm:min-w-[28rem]">
             <Search aria-hidden="true" className="h-5 w-5 shrink-0 text-[#d3d0e4]" />
             <span className="sr-only">{ui.search}</span>
@@ -170,7 +170,7 @@ const Blog = ({ lang = 'es' }: Props) => {
                     <span className="flex flex-1 flex-col p-7">
                       <span className="fx-muted text-sm">{[post.category, post.date, post.readTime].join(' · ')}</span>
                       <span className="mt-2 text-xl font-semibold leading-snug" style={{ fontFamily: 'Poppins, system-ui, sans-serif' }}>{post.title}</span>
-                      {post.excerpt ? <span className="fx-muted mt-3 line-clamp-3 leading-relaxed">{post.excerpt}</span> : null}
+                      {post.excerpt ? <span className="fx-muted mt-3 line-clamp-2 leading-relaxed">{post.excerpt}</span> : null}
                       <span className="fx-muted mt-4 text-sm">{post.author}</span>
                       <span className="mt-auto pt-5 font-semibold text-[#541014] group-hover:underline">{ui.more} →</span>
                     </span>

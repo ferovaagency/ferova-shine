@@ -127,7 +127,10 @@ export default defineConfig(({ mode }) => {
       mode !== "development" && enablePrerender && vitePrerenderPlugin({
         renderTarget: "#root",
         prerenderScript: path.resolve(__dirname, "./src/prerender.tsx"),
-        additionalPrerenderRoutes: STATIC_ROUTES,
+        // /404.html se emite como archivo propio (el plugin escribe tal cual las rutas
+        // que terminan en .html): Vercel lo sirve con status 404 para toda ruta sin
+        // archivo. No está en el registro, así que no entra al sitemap.
+        additionalPrerenderRoutes: [...STATIC_ROUTES, "/404.html"],
       }),
     ].filter(Boolean),
     resolve: {

@@ -5,7 +5,7 @@ import Footer from "@/components/layout/Footer";
 import SEO from "@/components/SEO";
 import { SEO_EDITORIAL } from "@/content/seoEditorial";
 import { SITE_ORIGIN, type Lang } from "@/config/routes";
-import { CtaBand, Eyebrow, FeraButton, FxLink, IconTile, PageHero, Section, SectionHeading } from "@/components/fx/primitives";
+import { CtaBand, Eyebrow, FeraButton, FxLink, IconTile, HeroLink, PageHero, Section, SectionHeading } from "@/components/fx/primitives";
 
 /**
  * Página de recursos, la MISMA en los dos idiomas.
@@ -123,7 +123,7 @@ export default function SeoResources({ lang = "es" }: { lang?: Lang }) {
       <Header lang={lang} />
 
       <main id="contenido-principal" className="pt-20">
-        <PageHero eyebrow={t.eyebrow} title={t.h1} intro={t.lede} breadcrumbs={crumbs.slice(1)} lang={lang} />
+        <PageHero eyebrow={t.eyebrow} title={t.h1} intro={isEn ? <>Tools and material to check your store before paying anyone. Use them to find what is failing. If the result points to indexing or site structure, the next step is a <HeroLink to="/en/technical-seo-audit-services">technical SEO audit</HeroLink>.</> : <>Herramientas y material para revisar tu tienda antes de pagarle a alguien. Úsalos para saber qué está fallando. Si el resultado muestra un problema de indexación o de arquitectura, el siguiente paso es una <HeroLink to="/auditoria-seo-tecnica">auditoría SEO técnica</HeroLink>.</>} breadcrumbs={crumbs.slice(1)} lang={lang} />
 
         <Section>
           <Eyebrow>{t.exploreKicker}</Eyebrow>

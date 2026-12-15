@@ -104,7 +104,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
   const labelCls = "mb-2 block text-sm font-semibold text-[#1f1e2b]";
 
   const seo = lang === 'en'
-    ? { t: 'Contact — Ferova', d: 'Tell me what your agency needs: technical SEO by task, hour or month, audits or migrations. Get scope, price and availability by WhatsApp or email in 24 hours.', p: '/contact' }
+    ? { t: 'Contact — Ferova', d: 'Tell me what your agency needs: technical SEO by task, hour or month, audits or migrations. Get scope, price and availability by WhatsApp or email in 24 hours.', p: '/en/contact' }
     : lang === 'pt'
     ? { t: 'Contato — Ferova', d: 'Conte-nos sobre seu projeto de e-commerce. Respondemos em menos de 24 horas pelo WhatsApp ou e-mail.', p: '/pt/contato' }
     : { t: 'Contacto — Ferova', d: 'Cuéntanos sobre tu proyecto de e-commerce. Respondemos en menos de 24 horas por WhatsApp o email.', p: '/contacto' };

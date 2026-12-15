@@ -3,7 +3,7 @@ import Footer from "@/components/layout/Footer";
 import SEO from "@/components/SEO";
 import { CaseGrid } from "@/components/fx/CaseGrid";
 import { PORTFOLIO_CASES, portfolioUrl } from "@/data/portfolio";
-import { CheckList, CtaBand, FeraButton, FxLink, PageHero, Section, SectionHeading } from "@/components/fx/primitives";
+import { CheckList, CtaBand, FeraButton, FxLink, HeroLink, PageHero, Section, SectionHeading } from "@/components/fx/primitives";
 
 /**
  * /casos-de-exito: los casos son los MISMOS del portafolio de Ferova
@@ -47,7 +47,7 @@ export default function SeoCases() {
         <PageHero
           eyebrow="Portafolio de Ferova"
           title="Casos de éxito"
-          intro="Estos son los casos del portafolio de Ferova. Cada uno explica qué se hizo, cómo se midió y de dónde sale la cifra."
+          intro={<>Trabajos reales, con el problema que había y lo que se hizo. Si vas a cambiar de plataforma o de dominio, revisa también el servicio de <HeroLink to="/migraciones-seo">migraciones SEO</HeroLink>.</>}
           breadcrumbs={BREADCRUMBS.slice(1)}
         />
 

@@ -11,7 +11,7 @@ import { LOCAL_POSTS } from "@/content/localPosts";
 import { trackEvent } from "@/lib/analytics";
 import { BLOG_SITE_ORIGINS } from "@/lib/blog-i18n";
 import { SITE_ORIGIN } from "@/config/routes";
-import { CtaBand, FeraButton, FxLink, PageHero, Section } from "@/components/fx/primitives";
+import { CtaBand, FeraButton, FxLink, HeroLink, PageHero, Section } from "@/components/fx/primitives";
 
 type DbPost = Pick<SeoEditorialItem, "slug" | "title" | "excerpt" | "category" | "readTime"> & { publishedAt?: string; cover?: string };
 
@@ -42,7 +42,7 @@ function PostCard({ post }: { post: DbPost }) {
       <span className="flex flex-1 flex-col p-7">
         <span className="fx-muted text-sm">{[label, post.publishedAt ? formatDate(post.publishedAt) : null, post.readTime].filter(Boolean).join(" · ")}</span>
         <span className="mt-2 text-xl font-semibold leading-snug" style={{ fontFamily: "Poppins, system-ui, sans-serif" }}>{post.title}</span>
-        <span className="fx-muted mt-3 line-clamp-3 leading-relaxed">{post.excerpt}</span>
+        <span className="fx-muted mt-3 line-clamp-2 leading-relaxed">{post.excerpt}</span>
         <span className="mt-auto pt-5 font-semibold text-[#541014] group-hover:underline">Leer análisis →</span>
       </span>
     </Link>
@@ -107,7 +107,7 @@ export default function SeoBlog() {
         <PageHero
           eyebrow="Archivo editorial"
           title="SEO explicado con método, contexto y evidencia."
-          intro="Contenido mantenido por intención. Cada nueva pieza debe aportar experiencia, datos, código, capturas, análisis o una metodología reutilizable."
+          intro={<>Aquí escribo sobre lo que reviso en una tienda online: indexación, categorías, fichas de producto, velocidad, migraciones y visibilidad en buscadores con IA. Si tienes una tienda, empieza por la <HeroLink to="/blog/seo-para-ecommerce-guia-completa-2026">guía de SEO para ecommerce</HeroLink>. Si tienes una agencia, mira cómo trabajo <HeroLink to="/seo-para-agencias">SEO para agencias</HeroLink>.</>}
           breadcrumbs={BREADCRUMBS.slice(1)}
         >
           <label className="flex min-h-12 w-full max-w-md items-center gap-3 rounded-full border border-white/25 bg-white/10 px-5 sm:min-w-[28rem]">

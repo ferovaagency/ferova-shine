@@ -4,7 +4,7 @@ import { Target, BarChart3, ShoppingCart, Rocket } from 'lucide-react';
 import SEO from '@/components/SEO';
 import { CaseGrid } from '@/components/fx/CaseGrid';
 import { PORTFOLIO_CASES, portfolioUrl } from '@/data/portfolio';
-import { CtaBand, FeraButton, FxLink, PageHero, Section, SectionHeading } from '@/components/fx/primitives';
+import { CtaBand, FeraButton, FxLink, HeroLink, PageHero, Section, SectionHeading } from '@/components/fx/primitives';
 
 interface Props { lang?: 'es' | 'en' | 'pt'; }
 
@@ -163,7 +163,7 @@ const CasosDeExito = ({ lang = 'es' }: Props) => {
       <SEO title={c.t} description={c.d} path={c.p} lang={lang} breadcrumbs={crumbs} jsonLd={itemList} />
       <Header currentLang={lang} />
       <main id="contenido-principal" className="pt-20">
-        <PageHero eyebrow={c.eyebrow} title={c.h1} intro={c.intro} breadcrumbs={crumbs.slice(1)} lang={lang} />
+        <PageHero eyebrow={c.eyebrow} title={c.h1} intro={lang === 'en' ? <>Real projects: what was wrong and what was done about it. If you are changing platform or domain, see <HeroLink to="/en/seo-migration-services">SEO migration services</HeroLink>.</> : lang === 'es' ? <>Trabajos reales, con el problema que había y lo que se hizo. Si vas a cambiar de plataforma o de dominio, revisa también el servicio de <HeroLink to="/migraciones-seo">migraciones SEO</HeroLink>.</> : c.intro} breadcrumbs={crumbs.slice(1)} lang={lang} />
 
         <Section>
           <SectionHeading eyebrow={c.kicker} title={c.title} />

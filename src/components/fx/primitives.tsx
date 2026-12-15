@@ -179,6 +179,15 @@ export function Breadcrumbs({ items, lang = "es" }: { items: { name: string; pat
   );
 }
 
+/** Enlace dentro del texto del héroe oscuro: claro y subrayado para que se lea sobre el índigo. */
+export function HeroLink({ to, children }: { to: string; children: ReactNode }) {
+  return (
+    <Link to={to} className="font-semibold text-white underline underline-offset-4 hover:text-[#d3d0e4]">
+      {children}
+    </Link>
+  );
+}
+
 /** Héroe interior: índigo con retícula, centrado (como las páginas de ferova.com.co). */
 export function PageHero({
   eyebrow,
