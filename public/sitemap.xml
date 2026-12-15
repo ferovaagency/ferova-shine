@@ -515,13 +515,7 @@
     <priority>0.7</priority>
   </url>
 
-  <url>
-    <loc>https://seoparaecommerce.co/blog/manychat-para-tiendas-online</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/manychat-para-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/manychat-para-tiendas-online"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+
 
   <url>
     <loc>https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas</loc>

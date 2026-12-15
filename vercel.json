@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/manychat-para-tiendas-online",
+      "destination": "/blog/brevo-para-tiendas-online",
+      "permanent": true
+    },
+    {
       "source": "/blog/costo-sitio-web-profesional-colombia-2",
       "destination": "/blog/costo-sitio-web-profesional-colombia",
       "permanent": true
