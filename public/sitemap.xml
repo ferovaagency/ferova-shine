@@ -256,6 +256,14 @@
   </url>
 
   <url>
+    <loc>https://seoparaecommerce.co/geo/seo-tecnico-para-agencias</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/geo/seo-tecnico-para-agencias"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/geo/seo-tecnico-para-agencias"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
     <loc>https://seoparaecommerce.co/que-es-geo</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/que-es-geo"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/what-is-geo"/>
@@ -516,9 +524,17 @@
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/blog/manychat-para-tiendas-online</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/manychat-para-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/manychat-para-tiendas-online"/>
+    <loc>https://seoparaecommerce.co/blog/que-es-el-seo-tecnico</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/que-es-el-seo-tecnico"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/que-es-el-seo-tecnico"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://seoparaecommerce.co/blog/auditoria-seo-tecnica-tienda-online</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/auditoria-seo-tecnica-tienda-online"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/auditoria-seo-tecnica-tienda-online"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

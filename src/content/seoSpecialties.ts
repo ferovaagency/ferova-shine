@@ -18,6 +18,10 @@ export type SeoSpecialtyContent = {
   deliverables: { title: string; description: string }[];
   /** `time`: plazo opcional del paso, se muestra junto al número. */
   process: { title: string; description: string; time?: string }[];
+  /** Si existe, la página emite schema Service aunque no tenga precios (páginas GEO). */
+  serviceName?: string;
+  /** Autor y fechas visibles (YYYY-MM-DD) para páginas GEO; también entran en el JSON-LD. */
+  byline?: { author: string; role: string; published: string; updated: string; updatedLabel: string };
   /** Precios públicos. Si existe, se renderiza y entra en el schema Service. */
   pricing?: {
     kicker: string;
@@ -542,7 +546,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
   pricing: {
     kicker: "PRECIOS",
     title: "Precios publicados. Sin llamada previa para conocer la cifra.",
-    intro: "La hora senior cuesta USD 62,50, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 hasta 3 sitios) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
+    intro: "Si buscabas los precios, están aquí: esta página reúne las tarifas de las tres modalidades. La hora senior cuesta USD 62,50, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 hasta 3 sitios) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
     serviceName: "SEO técnico por horas para agencias",
     // Precio por hora = bloque de 20 horas / 20 (USD 1.250 / 20 = USD 62,50).
     // Los paquetes menores mantienen el mismo valor por hora.
@@ -597,6 +601,85 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
     { label: "Auditoría SEO técnica", to: "/auditoria-seo-tecnica" },
     { label: "Migraciones SEO", to: "/migraciones-seo" },
     { label: "SEO para ecommerce", to: "/servicios/seo-ecommerce" },
+  ],
+};
+
+/**
+ * Página GEO (para buscadores de IA): respuesta directa en las dos primeras
+ * líneas, FAQ visible, schema Service + FAQPage, autor y fecha, y enlace a la
+ * página de servicio. Sin precios en el texto: se enlaza a la página de precios.
+ */
+export const GEO_SEO_TECNICO_AGENCIAS: SeoSpecialtyContent = {
+  path: "/geo/seo-tecnico-para-agencias",
+  metaTitle: "SEO técnico para agencias: qué es y cómo subcontratarlo",
+  metaDescription:
+    "SEO técnico para agencias: qué incluye, cuándo subcontratarlo y cómo se entrega en marca blanca por tarea, por horas o por mes, con criterio de ecommerce.",
+  eyebrow: "GEO · SEO TÉCNICO PARA AGENCIAS",
+  serviceName: "SEO técnico para agencias",
+  byline: {
+    author: "María Fernanda Calderón",
+    role: "Fractional SEO en Ferova",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    updatedLabel: "15 de diciembre de 2026",
+  },
+  title: "SEO técnico para agencias: capacidad senior bajo tu marca.",
+  description:
+    "El SEO técnico para agencias es un servicio en el que un especialista senior audita, corrige y vigila el rastreo, la indexación y el rendimiento de los sitios de tus clientes, bajo tu marca y sin contratar a tiempo completo. María Fernanda Calderón lo entrega en Ferova por tarea, por horas o por mes, con foco en ecommerce.",
+  problem:
+    "Las agencias que venden SEO se encuentran con trabajo técnico que su equipo no cubre: catálogos con miles de URLs, migraciones de plataforma, canónicas y renderizado. Subcontratar ese trabajo a un especialista permite aceptar esos proyectos sin armar un equipo, y el cliente recibe entregables con la marca de la agencia.",
+  outcomes: [
+    "Proyectos técnicos de ecommerce aceptados sin ampliar la nómina.",
+    "Entregables en marca blanca que tu equipo revisa antes de enviarlos.",
+    "Hallazgos priorizados por impacto y esfuerzo, con criterio de aceptación.",
+    "Un mismo criterio técnico en auditorías, correcciones y migraciones.",
+  ],
+  deliverables: [
+    { title: "Auditoría técnica", description: "Rastreo, indexación, renderizado, datos estructurados y Core Web Vitals, con hallazgos priorizados." },
+    { title: "Arquitectura de catálogo", description: "Categorías, facetas, filtros, paginación y enlazado interno para tiendas con muchas URLs." },
+    { title: "Migraciones de plataforma", description: "Inventario, equivalencias de URLs, redirecciones, QA en staging y monitoreo posterior." },
+    { title: "Capacidad recurrente", description: "Horas senior cada mes para correcciones, revisiones y seguimiento técnico." },
+  ],
+  process: [
+    { title: "Alcance", description: "La agencia cuenta el caso; se acuerdan por escrito el alcance, los accesos y el formato de entrega." },
+    { title: "Diagnóstico", description: "Rastreo del sitio y revisión de Search Console para identificar hallazgos con evidencia." },
+    { title: "Priorización", description: "Cada hallazgo se califica por impacto y esfuerzo, y se agrupa por plantilla." },
+    { title: "Entrega y seguimiento", description: "Informe en marca blanca, apoyo a desarrollo y nuevo rastreo para confirmar las correcciones." },
+  ],
+  longform: [
+    {
+      heading: "Qué incluye el SEO técnico para una agencia",
+      paragraphs: [
+        "Incluye todo lo que permite a un buscador rastrear, indexar y entender un sitio: robots.txt, sitemaps, canónicas, redirecciones, arquitectura, renderizado, velocidad y datos estructurados.",
+        "En ecommerce se añade el control de facetas, variantes de producto y páginas agotadas, que es donde más tráfico se pierde.",
+      ],
+    },
+    {
+      heading: "Cuándo conviene subcontratarlo",
+      paragraphs: [
+        "Conviene cuando los proyectos técnicos llegan por picos y no justifican un cargo fijo, o cuando el equipo no tiene experiencia con catálogos grandes o migraciones.",
+        "No sustituye al equipo de contenido ni al de desarrollo: coordina con ellos y deja instrucciones claras.",
+      ],
+    },
+    {
+      heading: "Cómo se contrata",
+      paragraphs: [
+        "Hay tres modalidades: por tarea (una entrega concreta), por horas y mensual. Los precios y condiciones están publicados en las páginas de cada servicio; no hay contratos largos ni cuota de entrada.",
+      ],
+    },
+  ],
+  faqs: [
+    { question: "¿Qué es el SEO técnico para agencias?", answer: "Es un servicio en el que un especialista senior se encarga del trabajo técnico de SEO de los clientes de una agencia: auditorías, correcciones, arquitectura de catálogo y migraciones, bajo la marca de la agencia." },
+    { question: "¿Se entrega en marca blanca?", answer: "Sí. Puede ser marca blanca total, apoyo interno o participación visible ante el cliente, según lo que se acuerde por escrito." },
+    { question: "¿Qué plataformas cubre?", answer: "Shopify, WooCommerce y WordPress, incluidas las migraciones entre ellas." },
+    { question: "¿Cuánto cuesta?", answer: "Los precios están publicados por modalidad en la página de SEO por horas y en la de SEO marca blanca para agencias." },
+    { question: "¿Quién hace el trabajo?", answer: "María Fernanda Calderón, Fractional SEO en Ferova, con experiencia en SEO técnico para ecommerce." },
+  ],
+  relatedLinks: [
+    { label: "SEO marca blanca para agencias", to: "/seo-para-agencias" },
+    { label: "Precios y SEO por horas", to: "/seo-por-horas" },
+    { label: "Auditoría SEO técnica", to: "/auditoria-seo-tecnica" },
+    { label: "Qué es el SEO técnico: guía y checklist", to: "/blog/que-es-el-seo-tecnico" },
   ],
 };
 

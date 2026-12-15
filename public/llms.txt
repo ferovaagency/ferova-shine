@@ -28,6 +28,7 @@ Precios publicados para agencias: auditoría técnica USD 750 hasta 3 sitios; bl
 
 - [¿Qué es GEO?](https://seoparaecommerce.co/que-es-geo): Definición de Generative Engine Optimization y sus pilares.
 - [GEO vs SEO](https://seoparaecommerce.co/geo-vs-seo): Diferencias de objetivo, canal, señales y métricas.
+- [SEO técnico para agencias](https://seoparaecommerce.co/geo/seo-tecnico-para-agencias): Qué es, cuándo subcontratarlo y cómo se entrega en marca blanca.
 - [GEO para Shopify](https://seoparaecommerce.co/geo-para-shopify): Datos estructurados y feeds para tiendas Shopify.
 - [GEO para WooCommerce](https://seoparaecommerce.co/geo-para-woocommerce): Schema para tiendas WordPress y WooCommerce.
 - [GEO para VTEX](https://seoparaecommerce.co/geo-para-vtex): GEO para operaciones VTEX en Latinoamérica.

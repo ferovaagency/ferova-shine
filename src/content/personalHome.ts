@@ -70,11 +70,11 @@ const ES: PersonalHomeContent = {
   seoTitle: "María Fer · SEO técnico y web para agencias | Ferova",
   seoDesc:
     "SEO técnico senior para agencias: auditorías, migraciones y SEO para ecommerce en marca blanca. Trabaja con María Fer por tarea, por horas o capacidad mensual.",
-  heroEyebrow: "Tu aliada técnica para agencias",
+  heroEyebrow: "SEO técnico para ecommerce y agencias",
   heroTitleA: "Soy María Fer. Me sumo a tu equipo para resolver ",
-  heroTitleEm: "SEO y web.",
+  heroTitleEm: "el SEO técnico de tu ecommerce.",
   heroLede:
-    "Trabajo contigo por tarea, horas o mes. Aporto criterio técnico, implementación y entregas documentadas para que tu agencia conserve el control.",
+    "Trabajo con agencias y con tiendas online por tarea, horas o mes. Aporto criterio técnico, implementación y entregas documentadas para que tu agencia conserve el control.",
   heroCta: "Cuéntame tu proyecto",
   heroLink: "Conoce mi trabajo",
   heroAssurance: "Colaboración directa · White label disponible",
@@ -89,17 +89,17 @@ const ES: PersonalHomeContent = {
     task: {
       title: "Resolvamos una entrega concreta.",
       copy: "Una auditoría, una landing o el QA de una migración. Definimos alcance y criterios de aceptación antes de empezar.",
-      items: ["Entregable definido", "Alcance y precio acordados", "Documentación y revisión"],
+      items: ["Auditoría técnica desde USD 750 (hasta 3 sitios)", "Alcance y precio acordados antes de empezar", "Otras tareas: cotización en 24 h"],
     },
     hours: {
       title: "Activa apoyo cuando el backlog cambia.",
       copy: "Priorizamos tareas de SEO, mantenimiento web o implementación dentro de un bloque de horas acordado.",
-      items: ["Prioridades compartidas", "Registro de tareas y horas", "Flexibilidad dentro del alcance"],
+      items: ["Hora senior USD 62,50", "Paquetes de 5, 10 o 20 horas", "Registro de tareas y horas"],
     },
     monthly: {
       title: "Demos continuidad a tus entregas.",
       copy: "Acordamos capacidad recurrente para proyectos que necesitan seguimiento y producción durante el mes.",
-      items: ["Disponibilidad acordada", "Seguimiento de prioridades", "Entregas documentadas"],
+      items: ["Bloque de 20 horas: USD 1.250 al mes", "Por sitio: USD 500 al mes (agencias nuevas)", "Sin contratos largos"],
     },
   },
   modeCta: (m) => `Quiero conversar sobre ${m}`,
@@ -109,7 +109,7 @@ const ES: PersonalHomeContent = {
     "Me integro al trabajo de tu agencia para convertir necesidades técnicas en entregas que puedas revisar y presentar a tu cliente.",
     "Antes de empezar acordamos prioridades, accesos, alcance y forma de colaboración. Durante el proyecto, las decisiones quedan documentadas.",
   ],
-  aboutLink: "Hablemos de tu próxima entrega",
+  aboutLink: "Conoce más sobre mí",
   faqEyebrow: "Preguntas frecuentes",
   faqTitle: "Antes de trabajar juntas, puedes preguntarme esto.",
   faqs: [
@@ -121,7 +121,7 @@ const ES: PersonalHomeContent = {
   contactEyebrow: "El siguiente proyecto",
   contactTitle: "Cuéntame qué necesitas resolver.",
   contactLede: "Empecemos por el trabajo. La modalidad la definimos a partir del alcance real.",
-  contactCta: "Abrir Fera y conversar",
+  contactCta: "Cuéntame tu proyecto",
   cases: {
     redesign: {
       embedSrc: "/case-stories/redisenio-web.html?embed=1",
@@ -203,11 +203,11 @@ const EN: PersonalHomeContent = {
   seoTitle: "María Fer · Senior technical SEO for agencies | Ferova",
   seoDesc:
     "Technical SEO for agencies from María Fer, Fractional SEO at Ferova: judgement, implementation and documented deliverables by task, hour or month, white label.",
-  heroEyebrow: "Your technical partner for agencies",
+  heroEyebrow: "Technical SEO for ecommerce and agencies",
   heroTitleA: "I'm María Fer. I join your team to resolve ",
-  heroTitleEm: "SEO and web.",
+  heroTitleEm: "technical ecommerce SEO.",
   heroLede:
-    "I work with you by task, by hours or by the month. I bring technical judgement, implementation and documented deliverables, so your agency keeps control of the account.",
+    "I work with agencies and online stores by task, by hours or by the month. I bring technical judgement, implementation and documented deliverables, so your agency keeps control of the account.",
   heroCta: "Tell me about your project",
   heroLink: "See my work",
   heroAssurance: "Direct collaboration · White label available",
@@ -222,17 +222,17 @@ const EN: PersonalHomeContent = {
     task: {
       title: "Let's resolve one defined deliverable.",
       copy: "An audit, a landing page, or the QA of a migration. We agree scope and acceptance criteria before anything starts.",
-      items: ["Defined deliverable", "Scope and price agreed up front", "Documentation and review"],
+      items: ["Technical audit from USD 750 (up to 3 sites)", "Scope and price agreed up front", "Other tasks: quote within 24 h"],
     },
     hours: {
       title: "Turn on support when the backlog shifts.",
       copy: "We prioritise SEO, web maintenance or implementation tasks inside an agreed block of hours.",
-      items: ["Shared priorities", "Task and hour log", "Flexibility within the scope"],
+      items: ["Senior hour: USD 62.50", "Packs of 5, 10 or 20 hours", "Task and hour log"],
     },
     monthly: {
       title: "Keep your deliveries moving.",
       copy: "We agree recurring capacity for projects that need follow-through and production across the month.",
-      items: ["Agreed availability", "Priorities tracked", "Documented deliveries"],
+      items: ["20-hour block: USD 1,250 per month", "Per site: USD 500 per month (new agencies)", "No long contracts"],
     },
   },
   modeCta: (m) => `Let's talk about working ${m}`,
@@ -242,7 +242,7 @@ const EN: PersonalHomeContent = {
     "I plug into your agency's work and turn technical needs into deliverables you can review and put in front of your client.",
     "Before we start we agree priorities, access, scope and how we collaborate. During the project, decisions are documented as we go.",
   ],
-  aboutLink: "Let's talk about your next delivery",
+  aboutLink: "More about me",
   faqEyebrow: "Frequent questions",
   faqTitle: "Before we work together, you can ask me this.",
   faqs: [
