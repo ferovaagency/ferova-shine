@@ -65,12 +65,12 @@ export default function SeoSpecialtyPage({
     format: (value: number) =>
       new Intl.NumberFormat(locale, Number.isInteger(value) ? { maximumFractionDigits: 0 } : { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(value),
   };
-  const serviceLd = content.pricing
+  const serviceLd = content.pricing || content.serviceName
     ? {
         "@context": "https://schema.org",
         "@type": "Service",
-        name: content.pricing.serviceName,
-        serviceType: content.pricing.serviceName,
+        name: content.pricing?.serviceName ?? content.serviceName,
+        serviceType: content.pricing?.serviceName ?? content.serviceName,
         description: content.description,
         url: `https://seoparaecommerce.co${content.path}`,
         areaServed: "Worldwide",
@@ -79,15 +79,31 @@ export default function SeoSpecialtyPage({
           name: "María Fernanda Calderón",
           url: `https://seoparaecommerce.co${en ? "/en/about-me" : "/sobre-nosotros"}`,
         },
-        offers: content.pricing.plans.map((plan) => ({
-          "@type": "Offer",
-          name: plan.name,
-          description: plan.description,
-          price: plan.price,
-          priceCurrency: "USD",
-        })),
+        ...(content.pricing
+          ? {
+              offers: content.pricing.plans.map((plan) => ({
+                "@type": "Offer",
+                name: plan.name,
+                description: plan.description,
+                price: plan.price,
+                priceCurrency: "USD",
+              })),
+            }
+          : {}),
       }
     : null;
+  const pageLd = content.byline
+    ? {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: content.title,
+        url: `https://seoparaecommerce.co${content.path}`,
+        datePublished: content.byline.published,
+        dateModified: content.byline.updated,
+        author: { "@type": "Person", name: content.byline.author, jobTitle: content.byline.role },
+      }
+    : null;
+  const jsonLd = [serviceLd, pageLd, faqLd].filter(Boolean);
 
   const contactPath = en ? "/en/contact" : "/contacto";
   const crumbs = [{ name: content.eyebrow, path: content.path }];
@@ -104,7 +120,7 @@ export default function SeoSpecialtyPage({
         path={content.path}
         lang={lang}
         image={content.ogImage}
-        jsonLd={serviceLd ? [serviceLd, faqLd] : faqLd}
+        jsonLd={jsonLd}
         breadcrumbs={[{ name: ui.home, path: en ? "/en" : "/" }, ...crumbs]}
       />
       <Header lang={lang} />
@@ -119,6 +135,11 @@ export default function SeoSpecialtyPage({
 
         <Section tone={nextTone()}>
           <SectionHeading eyebrow={ui.problemKicker} title={ui.problemTitle} intro={content.problem} />
+          {content.byline && (
+            <p className="fx-muted mt-6 text-sm">
+              Por {content.byline.author}, {content.byline.role} · Actualizado el <time dateTime={content.byline.updated}>{content.byline.updatedLabel}</time>
+            </p>
+          )}
         </Section>
 
         <Section tone={nextTone()}>

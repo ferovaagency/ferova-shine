@@ -171,6 +171,8 @@ export const ROUTES: RouteDef[] = [
     paths: { es: "/sobre-nosotros", en: "/en/about-me" } },
 
   // ── Clúster GEO ───────────────────────────────────────────────────────
+  { id: "geo-seo-tecnico-agencias", type: "geo", indexable: true, prerender: true, priority: 0.8,
+    paths: { es: "/geo/seo-tecnico-para-agencias" } },
   { id: "que-es-geo", type: "geo", indexable: true, prerender: true, priority: 0.9,
     paths: { es: "/que-es-geo", en: "/en/what-is-geo" } },
   { id: "geo-vs-seo", type: "geo", indexable: true, prerender: true, priority: 0.9,

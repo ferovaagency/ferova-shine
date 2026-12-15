@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, MapPin, Instagram, Linkedin, Facebook, Youtube, MessageCircle, MessagesSquare } from 'lucide-react';
+import { Mail, MapPin, Instagram, Linkedin, Facebook, Youtube, MessageCircle } from 'lucide-react';
 import { useAnalytics } from '@/hooks/useAnalytics';
 import { trackEvent } from '@/lib/analytics';
 import LanguageSwitcher from '@/components/layout/LanguageSwitcher';
@@ -115,9 +115,6 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
               <a href="https://wa.me/17866894686" target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_button_clicked', { source: 'footer', label: 'phone_link' })} className="flex items-center gap-2 transition-colors hover:text-[#541014]">
                 <MessageCircle className="h-4 w-4" /> +1 (786) 689-4686
               </a>
-              <a href="https://ferovaagency.slack.com/team/U0BFL50JL4X" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 transition-colors hover:text-[#541014]">
-                <MessagesSquare className="h-4 w-4" /> Slack de Ferova
-              </a>
               <div className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 flex-shrink-0" />
                 <span>
@@ -130,7 +127,6 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
             <div className="mt-4 flex flex-wrap gap-3">
               {([
                 { Icon: MessageCircle, name: 'whatsapp', url: 'https://wa.me/17866894686' },
-                { Icon: MessagesSquare, name: 'slack', url: 'https://ferovaagency.slack.com/team/U0BFL50JL4X' },
                 { Icon: Linkedin, name: 'linkedin', url: 'https://www.linkedin.com/in/maria-fer-calderon/' },
                 { Icon: Instagram, name: 'instagram', url: 'https://www.instagram.com/mafe.ferova/' },
                 { Icon: Facebook, name: 'facebook', url: 'https://www.facebook.com/mafecalderon.SEO' },
