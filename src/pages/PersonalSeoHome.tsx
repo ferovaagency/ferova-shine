@@ -203,7 +203,7 @@ export default function PersonalSeoHome({ lang = "es" }: { lang?: Lang }) {
                 {c.aboutParagraphs.map((p) => <p key={p}>{p}</p>)}
               </div>
               <div className="mt-8 flex flex-wrap gap-3">
-                <FxLink to={en ? "/en/about-me" : "/sobre-nosotros"}>{c.aboutLink}</FxLink>
+                <FxLink to={en ? "/en/contact" : "/contacto"}>{c.aboutLink}</FxLink>
               </div>
             </div>
           </div>
