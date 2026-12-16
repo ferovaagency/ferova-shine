@@ -87,7 +87,8 @@ function renderUrl(e: UrlEntry): string {
     }
   }
   // Nunca una fecha futura: Google descarta el lastmod de un sitemap que miente.
-  const today = new Date().toISOString().slice(0, 10);
+  // Fecha de hoy en Bogotá (UTC-5): con toISOString() un build después de las 19:00 ya daba el día siguiente.
+  const today = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
   const lastmod = e.lastmod && e.lastmod.slice(0, 10) > today ? today : e.lastmod;
   if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
   lines.push(`    <changefreq>${e.changefreq}</changefreq>`);
