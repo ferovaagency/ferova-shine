@@ -2,13 +2,118 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/en/blog/agencia-de-ecommerce-colombia",
+      "destination": "/en/blog/colombia-ecommerce-agency",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/aumentar-ventas-ecommerce-sin-publicidad",
+      "destination": "/en/blog/increase-ecommerce-sales-without-ads",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/chat-ia-ventas-automatizar-e-commerce",
+      "destination": "/en/blog/ai-sales-chat-automate-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/como-encontrar-palabras-clave-ecommerce",
+      "destination": "/en/blog/how-to-find-ecommerce-keywords",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/core-web-vitals-ecommerce-ventas-2025",
+      "destination": "/en/blog/core-web-vitals-ecommerce-sales",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/costo-sitio-web-profesional-colombia",
+      "destination": "/en/blog/professional-website-cost-colombia",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/divi-vs-elementor-tienda-online-wordpress",
+      "destination": "/en/blog/divi-vs-elementor-wordpress-online-store",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/ecommerce-agency-agencia-especializada-tiendas",
+      "destination": "/en/blog/ecommerce-agency-specialized-online-stores",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/intencion-busqueda-ecommerce-clientes-compran",
+      "destination": "/en/blog/ecommerce-search-intent-buyers",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/podcasts-seo-transcripciones-indexables-google",
+      "destination": "/en/blog/podcast-seo-indexable-transcripts-google",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/seo-para-ecommerce-guia-completa-2026",
+      "destination": "/en/blog/ecommerce-seo-complete-guide-2026",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/seo-para-tiendas-online",
+      "destination": "/en/blog/seo-for-online-stores",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/seo-tecnico-tiendas-online",
+      "destination": "/en/blog/technical-seo-online-stores",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/sitio-web-seo-integrado",
+      "destination": "/en/blog/website-with-built-in-seo",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/trafico-sin-ventas-tienda-diagnostico-solucion",
+      "destination": "/en/blog/store-traffic-no-sales-diagnosis",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/webapps-vs-wordpress-codigo-limpio-ventas",
+      "destination": "/en/blog/web-apps-vs-wordpress-clean-code-sales",
+      "permanent": true
+    },
+    {
+      "source": "/en/case-studies/google-ads-arcos-desinfeccion",
+      "destination": "/en/case-studies/google-ads-disinfection-arches",
+      "permanent": true
+    },
+    {
+      "source": "/en/case-studies/ecommerce-cableado-estructurado",
+      "destination": "/en/case-studies/structured-cabling-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/en/case-studies/ecommerce-mascotas",
+      "destination": "/en/case-studies/pet-store-ecommerce",
+      "permanent": true
+    },
+    {
+      "source": "/en/case-studies/cliente-tecnologia-migracion-web-app",
+      "destination": "/en/case-studies/tech-client-web-app-migration",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog/clientes-seo-vacaciones",
+      "destination": "/en/blog/seo-clients-over-the-holidays-checklist",
+      "permanent": true
+    },
+    {
       "source": "/blog/costo-sitio-web-profesional-colombia-2",
       "destination": "/blog/costo-sitio-web-profesional-colombia",
       "permanent": true
     },
     {
       "source": "/en/blog/costo-sitio-web-profesional-colombia-2",
-      "destination": "/en/blog/costo-sitio-web-profesional-colombia",
+      "destination": "/en/blog/professional-website-cost-colombia",
       "permanent": true
     },
     {

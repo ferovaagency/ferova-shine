@@ -10,6 +10,7 @@ import { getCaseCms } from '@/integrations/supabase/lazy';
 import { SITE_ORIGIN } from '@/config/routes';
 import { CtaBand, FeraButton, FxLink, Panel, Section } from '@/components/fx/primitives';
 import { PORTFOLIO_CASES, portfolioUrl } from '@/data/portfolio';
+import { caseIdFromEn, enCaseSlug } from '@/content/en-slugs';
 
 interface Props { lang?: 'es' | 'en' | 'pt'; }
 
@@ -30,7 +31,9 @@ function DetailHero({ backPath, backLabel, eyebrow, title, intro }: { backPath: 
 }
 
 const CasoDetalle = ({ lang = 'es' }: Props) => {
-  const { id } = useParams();
+  const { id: urlId } = useParams();
+  // /en/case-studies/<slug-en> → id del caso (src/content/en-slugs.ts).
+  const id = lang === 'en' && urlId ? caseIdFromEn(urlId) : urlId;
   const [dynamicCase, setDynamicCase] = useState<{ slug: string; client_public_name: string | null; sector: string; country: string | null; summary: string; challenge: string; diagnosis: string; intervention: string; learnings: string; limitations: string | null; result_highlights: CaseResultHighlight[] } | null>(null);
   const [cmsChecked, setCmsChecked] = useState(lang !== 'es');
   const cases = casesData[lang];
@@ -55,7 +58,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
     const copy = portfolioCase.copy[l];
     const name = portfolioCase.name[l];
     const listPath = lang === 'en' ? '/en/case-studies' : lang === 'pt' ? '/pt/casos-de-sucesso' : '/casos-de-exito';
-    const path = `${listPath}/${portfolioCase.id}`;
+    const path = `${listPath}/${lang === 'en' ? enCaseSlug(portfolioCase.id) : portfolioCase.id}`;
     const caseUrl = portfolioUrl(l, portfolioCase.id);
     const articleLd = {
       '@context': 'https://schema.org',
@@ -83,7 +86,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
           type="article"
           image={portfolioCase.image}
           jsonLd={articleLd}
-          alternates={{ es: `/casos-de-exito/${portfolioCase.id}`, en: `/en/case-studies/${portfolioCase.id}` }}
+          alternates={{ es: `/casos-de-exito/${portfolioCase.id}`, en: `/en/case-studies/${enCaseSlug(portfolioCase.id)}` }}
           breadcrumbs={[{ name: lang === 'en' ? 'Home' : lang === 'pt' ? 'Início' : 'Inicio', path: lang === 'en' ? '/en' : lang === 'pt' ? '/pt' : '/' }, { name: listName, path: listPath }, { name, path }]}
         />
         <Header currentLang={lang} />
@@ -218,7 +221,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
     );
   }
 
-  const detailPath = lang === 'en' ? `/en/case-studies/${caso.id}` : lang === 'pt' ? `/pt/casos-de-sucesso/${caso.id}` : `/casos-de-exito/${caso.id}`;
+  const detailPath = lang === 'en' ? `/en/case-studies/${enCaseSlug(caso.id)}` : lang === 'pt' ? `/pt/casos-de-sucesso/${caso.id}` : `/casos-de-exito/${caso.id}`;
   const listPath = lang === 'en' ? '/en/case-studies' : lang === 'pt' ? '/pt/casos-de-sucesso' : '/casos-de-exito';
   const seoDesc = (caso.challenge || '').slice(0, 155);
   const articleLd = {
@@ -245,6 +248,7 @@ const CasoDetalle = ({ lang = 'es' }: Props) => {
         lang={lang}
         type="article"
         jsonLd={articleLd}
+        alternates={{ es: `/casos-de-exito/${caso.id}`, en: `/en/case-studies/${enCaseSlug(caso.id)}` }}
         breadcrumbs={[{ name: lang === 'en' ? 'Home' : lang === 'pt' ? 'Início' : 'Inicio', path: lang === 'en' ? '/en' : lang === 'pt' ? '/pt' : '/' }, { name: listName, path: listPath }, { name: caso.title, path: detailPath }]}
       />
       <Header currentLang={lang} />

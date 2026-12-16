@@ -201,6 +201,7 @@
   <url>
     <loc>https://seoparaecommerce.co/en/map-ranking-alternative</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/map-ranking-alternative"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/map-ranking-alternative"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -208,6 +209,7 @@
   <url>
     <loc>https://seoparaecommerce.co/en/best-white-label-seo-providers-for-ecommerce</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/best-white-label-seo-providers-for-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/best-white-label-seo-providers-for-ecommerce"/>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -215,6 +217,7 @@
   <url>
     <loc>https://seoparaecommerce.co/en/white-label-seo-vs-in-house</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/white-label-seo-vs-in-house"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/white-label-seo-vs-in-house"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -438,16 +441,16 @@
   <url>
     <loc>https://seoparaecommerce.co/casos-de-exito/google-ads-arcos-desinfeccion</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/google-ads-arcos-desinfeccion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/google-ads-arcos-desinfeccion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/google-ads-disinfection-arches"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/google-ads-arcos-desinfeccion"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/case-studies/google-ads-arcos-desinfeccion</loc>
+    <loc>https://seoparaecommerce.co/en/case-studies/google-ads-disinfection-arches</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/google-ads-arcos-desinfeccion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/google-ads-arcos-desinfeccion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/google-ads-disinfection-arches"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/google-ads-arcos-desinfeccion"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -456,16 +459,16 @@
   <url>
     <loc>https://seoparaecommerce.co/casos-de-exito/ecommerce-cableado-estructurado</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-cableado-estructurado"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/ecommerce-cableado-estructurado"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/structured-cabling-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-cableado-estructurado"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/case-studies/ecommerce-cableado-estructurado</loc>
+    <loc>https://seoparaecommerce.co/en/case-studies/structured-cabling-ecommerce</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-cableado-estructurado"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/ecommerce-cableado-estructurado"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/structured-cabling-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-cableado-estructurado"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -474,16 +477,16 @@
   <url>
     <loc>https://seoparaecommerce.co/casos-de-exito/ecommerce-mascotas</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-mascotas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/ecommerce-mascotas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/pet-store-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-mascotas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/case-studies/ecommerce-mascotas</loc>
+    <loc>https://seoparaecommerce.co/en/case-studies/pet-store-ecommerce</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-mascotas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/ecommerce-mascotas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/pet-store-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/ecommerce-mascotas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -492,16 +495,16 @@
   <url>
     <loc>https://seoparaecommerce.co/casos-de-exito/cliente-tecnologia-migracion-web-app</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/cliente-tecnologia-migracion-web-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/cliente-tecnologia-migracion-web-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/tech-client-web-app-migration"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/cliente-tecnologia-migracion-web-app"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/case-studies/cliente-tecnologia-migracion-web-app</loc>
+    <loc>https://seoparaecommerce.co/en/case-studies/tech-client-web-app-migration</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/casos-de-exito/cliente-tecnologia-migracion-web-app"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/cliente-tecnologia-migracion-web-app"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/case-studies/tech-client-web-app-migration"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/casos-de-exito/cliente-tecnologia-migracion-web-app"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -526,16 +529,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/web-apps-vs-wordpress-clean-code-sales"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/webapps-vs-wordpress-codigo-limpio-ventas</loc>
+    <loc>https://seoparaecommerce.co/en/blog/web-apps-vs-wordpress-clean-code-sales</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/web-apps-vs-wordpress-clean-code-sales"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/webapps-vs-wordpress-codigo-limpio-ventas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -544,16 +547,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/trafico-sin-ventas-tienda-diagnostico-solucion</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/store-traffic-no-sales-diagnosis"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/trafico-sin-ventas-tienda-diagnostico-solucion</loc>
+    <loc>https://seoparaecommerce.co/en/blog/store-traffic-no-sales-diagnosis</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/store-traffic-no-sales-diagnosis"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/trafico-sin-ventas-tienda-diagnostico-solucion"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -562,16 +565,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/intencion-busqueda-ecommerce-clientes-compran</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/intencion-busqueda-ecommerce-clientes-compran"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/intencion-busqueda-ecommerce-clientes-compran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-search-intent-buyers"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/intencion-busqueda-ecommerce-clientes-compran"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/intencion-busqueda-ecommerce-clientes-compran</loc>
+    <loc>https://seoparaecommerce.co/en/blog/ecommerce-search-intent-buyers</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/intencion-busqueda-ecommerce-clientes-compran"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/intencion-busqueda-ecommerce-clientes-compran"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-search-intent-buyers"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/intencion-busqueda-ecommerce-clientes-compran"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -598,16 +601,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/como-encontrar-palabras-clave-ecommerce</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/como-encontrar-palabras-clave-ecommerce"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/como-encontrar-palabras-clave-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/how-to-find-ecommerce-keywords"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/como-encontrar-palabras-clave-ecommerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/como-encontrar-palabras-clave-ecommerce</loc>
+    <loc>https://seoparaecommerce.co/en/blog/how-to-find-ecommerce-keywords</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/como-encontrar-palabras-clave-ecommerce"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/como-encontrar-palabras-clave-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/how-to-find-ecommerce-keywords"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/como-encontrar-palabras-clave-ecommerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -616,16 +619,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/ecommerce-agency-agencia-especializada-tiendas</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/ecommerce-agency-agencia-especializada-tiendas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-agency-agencia-especializada-tiendas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-agency-specialized-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/ecommerce-agency-agencia-especializada-tiendas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/ecommerce-agency-agencia-especializada-tiendas</loc>
+    <loc>https://seoparaecommerce.co/en/blog/ecommerce-agency-specialized-online-stores</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/ecommerce-agency-agencia-especializada-tiendas"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-agency-agencia-especializada-tiendas"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-agency-specialized-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/ecommerce-agency-agencia-especializada-tiendas"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -634,16 +637,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/divi-vs-elementor-tienda-online-wordpress</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/divi-vs-elementor-tienda-online-wordpress"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/divi-vs-elementor-tienda-online-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/divi-vs-elementor-wordpress-online-store"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/divi-vs-elementor-tienda-online-wordpress"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/divi-vs-elementor-tienda-online-wordpress</loc>
+    <loc>https://seoparaecommerce.co/en/blog/divi-vs-elementor-wordpress-online-store</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/divi-vs-elementor-tienda-online-wordpress"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/divi-vs-elementor-tienda-online-wordpress"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/divi-vs-elementor-wordpress-online-store"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/divi-vs-elementor-tienda-online-wordpress"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -652,16 +655,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/aumentar-ventas-ecommerce-sin-publicidad</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/increase-ecommerce-sales-without-ads"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/aumentar-ventas-ecommerce-sin-publicidad</loc>
+    <loc>https://seoparaecommerce.co/en/blog/increase-ecommerce-sales-without-ads</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/increase-ecommerce-sales-without-ads"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/aumentar-ventas-ecommerce-sin-publicidad"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -670,16 +673,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/seo-tecnico-tiendas-online</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-tecnico-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-tecnico-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/technical-seo-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-tecnico-tiendas-online"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/seo-tecnico-tiendas-online</loc>
+    <loc>https://seoparaecommerce.co/en/blog/technical-seo-online-stores</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-tecnico-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-tecnico-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/technical-seo-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-tecnico-tiendas-online"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -688,16 +691,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/core-web-vitals-ecommerce-ventas-2025</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/core-web-vitals-ecommerce-ventas-2025"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-ventas-2025"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-sales"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/core-web-vitals-ecommerce-ventas-2025"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-ventas-2025</loc>
+    <loc>https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-sales</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/core-web-vitals-ecommerce-ventas-2025"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-ventas-2025"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/core-web-vitals-ecommerce-sales"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/core-web-vitals-ecommerce-ventas-2025"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -706,16 +709,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/chat-ia-ventas-automatizar-e-commerce</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/chat-ia-ventas-automatizar-e-commerce"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/chat-ia-ventas-automatizar-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ai-sales-chat-automate-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/chat-ia-ventas-automatizar-e-commerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/chat-ia-ventas-automatizar-e-commerce</loc>
+    <loc>https://seoparaecommerce.co/en/blog/ai-sales-chat-automate-ecommerce</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/chat-ia-ventas-automatizar-e-commerce"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/chat-ia-ventas-automatizar-e-commerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ai-sales-chat-automate-ecommerce"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/chat-ia-ventas-automatizar-e-commerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -724,16 +727,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/podcasts-seo-transcripciones-indexables-google</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/podcasts-seo-transcripciones-indexables-google"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/podcasts-seo-transcripciones-indexables-google"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/podcast-seo-indexable-transcripts-google"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/podcasts-seo-transcripciones-indexables-google"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/podcasts-seo-transcripciones-indexables-google</loc>
+    <loc>https://seoparaecommerce.co/en/blog/podcast-seo-indexable-transcripts-google</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/podcasts-seo-transcripciones-indexables-google"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/podcasts-seo-transcripciones-indexables-google"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/podcast-seo-indexable-transcripts-google"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/podcasts-seo-transcripciones-indexables-google"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -760,16 +763,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/sitio-web-seo-integrado</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/sitio-web-seo-integrado"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/sitio-web-seo-integrado"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/website-with-built-in-seo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/sitio-web-seo-integrado"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/sitio-web-seo-integrado</loc>
+    <loc>https://seoparaecommerce.co/en/blog/website-with-built-in-seo</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/sitio-web-seo-integrado"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/sitio-web-seo-integrado"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/website-with-built-in-seo"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/sitio-web-seo-integrado"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -778,16 +781,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/agencia-de-ecommerce-colombia</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/agencia-de-ecommerce-colombia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/agencia-de-ecommerce-colombia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/colombia-ecommerce-agency"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/agencia-de-ecommerce-colombia"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/agencia-de-ecommerce-colombia</loc>
+    <loc>https://seoparaecommerce.co/en/blog/colombia-ecommerce-agency</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/agencia-de-ecommerce-colombia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/agencia-de-ecommerce-colombia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/colombia-ecommerce-agency"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/agencia-de-ecommerce-colombia"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -796,16 +799,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/costo-sitio-web-profesional-colombia</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/costo-sitio-web-profesional-colombia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/costo-sitio-web-profesional-colombia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/professional-website-cost-colombia"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/costo-sitio-web-profesional-colombia"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/costo-sitio-web-profesional-colombia</loc>
+    <loc>https://seoparaecommerce.co/en/blog/professional-website-cost-colombia</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/costo-sitio-web-profesional-colombia"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/costo-sitio-web-profesional-colombia"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/professional-website-cost-colombia"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/costo-sitio-web-profesional-colombia"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -813,6 +816,9 @@
 
   <url>
     <loc>https://seoparaecommerce.co/blog/cuanto-cuesta-un-experto-seo-ecommerce</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/cuanto-cuesta-un-experto-seo-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-costs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/cuanto-cuesta-un-experto-seo-ecommerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -820,16 +826,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/seo-para-ecommerce-guia-completa-2026</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-para-ecommerce-guia-completa-2026"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-para-ecommerce-guia-completa-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-complete-guide-2026"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-para-ecommerce-guia-completa-2026"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/seo-para-ecommerce-guia-completa-2026</loc>
+    <loc>https://seoparaecommerce.co/en/blog/ecommerce-seo-complete-guide-2026</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-para-ecommerce-guia-completa-2026"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-para-ecommerce-guia-completa-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-complete-guide-2026"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-para-ecommerce-guia-completa-2026"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -838,16 +844,16 @@
   <url>
     <loc>https://seoparaecommerce.co/blog/seo-para-tiendas-online</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-para-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-para-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-for-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-para-tiendas-online"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://seoparaecommerce.co/en/blog/seo-para-tiendas-online</loc>
+    <loc>https://seoparaecommerce.co/en/blog/seo-for-online-stores</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/seo-para-tiendas-online"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-para-tiendas-online"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-for-online-stores"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/seo-para-tiendas-online"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -855,60 +861,85 @@
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/bigcommerce-seo-guide-to-ranking-your-store</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/bigcommerce-seo-guide-to-ranking-your-store"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/blog/bigcommerce-seo-guide-to-ranking-your-store"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-costs</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/cuanto-cuesta-un-experto-seo-ecommerce"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-costs"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/cuanto-cuesta-un-experto-seo-ecommerce"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/blog/mantenimiento-web-y-seo-diciembre</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/mantenimiento-web-y-seo-diciembre"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/mantenimiento-web-y-seo-diciembre"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-what-to-expect-before-hire"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-what-to-expect-before-hire</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-expert-what-to-expect-before-hire"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/experto-seo-ecommerce-que-hace-y-cuando-contratarlo"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/ecommerce-seo-agency-how-to-choose-one</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-agency-how-to-choose-one"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/blog/ecommerce-seo-agency-how-to-choose-one"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/blog/clientes-seo-vacaciones</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/clientes-seo-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-clients-over-the-holidays-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/clientes-seo-vacaciones"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/seo-clients-over-the-holidays-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/blog/clientes-seo-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/seo-clients-over-the-holidays-checklist"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/blog/clientes-seo-vacaciones"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/en/blog/outsource-seo-holidays</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://seoparaecommerce.co/en/blog/outsource-seo-holidays"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/en/blog/outsource-seo-holidays"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://seoparaecommerce.co/newsletter/2026-12-16-seo-white-label-vacaciones</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://seoparaecommerce.co/newsletter/2026-12-16-seo-white-label-vacaciones"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://seoparaecommerce.co/newsletter/2026-12-16-seo-white-label-vacaciones"/>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

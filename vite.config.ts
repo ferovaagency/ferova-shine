@@ -111,6 +111,61 @@ function feraRulesPlugin(): Plugin {
   };
 }
 
+/**
+ * El <noscript> de index.html está en español y se copia a todas las rutas
+ * prerenderizadas. En /en se sustituye por su versión en inglés al terminar el
+ * build (las páginas /en no deben servir un bloque en otro idioma).
+ */
+const NOSCRIPT_EN = `<noscript>
+      <header>
+        <a href="/en" aria-label="Ferova — Home">Ferova</a>
+        <nav aria-label="Main navigation">
+          <a href="/en/white-label-seo-for-agencies">White-label SEO for agencies</a>
+          <a href="/en/case-studies">Case studies</a>
+          <a href="/en/blog">Blog</a>
+          <a href="/en/contact">Contact</a>
+        </nav>
+      </header>
+      <main>
+        <p><strong>Senior white-label SEO capacity for agencies</strong></p>
+        <p>
+          Technical SEO, migrations and ecommerce SEO delivered under the agency's brand or as a visible specialist.
+        </p>
+        <p>
+          This site needs JavaScript for the full interactive experience. The main content is still available above.
+        </p>
+      </main>
+    </noscript>`;
+
+function noscriptEnPlugin(): Plugin {
+  let outDir = "dist";
+  return {
+    name: "ferova-noscript-en",
+    apply: "build",
+    configResolved(c) {
+      outDir = path.resolve(c.root, c.build.outDir);
+    },
+    closeBundle() {
+      const dir = path.join(outDir, "en");
+      if (!fs.existsSync(dir)) return;
+      let n = 0;
+      const walk = (d: string) => {
+        for (const f of fs.readdirSync(d, { withFileTypes: true })) {
+          const p = path.join(d, f.name);
+          if (f.isDirectory()) walk(p);
+          else if (f.name.endsWith(".html")) {
+            const html = fs.readFileSync(p, "utf8");
+            const next = html.replace(/<noscript>\s*<header>[\s\S]*?<\/noscript>/, NOSCRIPT_EN);
+            if (next !== html) { fs.writeFileSync(p, next); n++; }
+          }
+        }
+      };
+      walk(dir);
+      console.log(`[noscript-en] ${n} páginas /en con noscript en inglés.`);
+    },
+  };
+}
+
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
@@ -129,6 +184,7 @@ export default defineConfig(({ mode }) => {
         prerenderScript: path.resolve(__dirname, "./src/prerender.tsx"),
         additionalPrerenderRoutes: STATIC_ROUTES,
       }),
+      mode !== "development" && noscriptEnPlugin(),
     ].filter(Boolean),
     resolve: {
       alias: {

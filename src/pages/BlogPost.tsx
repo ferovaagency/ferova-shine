@@ -12,6 +12,7 @@ import { LOCAL_POSTS } from '@/content/localPosts';
 import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, pickVariant, type BlogRowI18n } from '@/lib/blog-i18n';
 import { extractFaq, inlineImages, relatedSpecialties, splitForCta, withToc, wordCount } from '@/lib/article-landing';
 import { SITE_ORIGIN } from '@/config/routes';
+import { blogRowSlugFromEn, enBlogSlug } from '@/content/en-slugs';
 import { CtaBand, FxLink, openFera as openFeraChat } from '@/components/fx/primitives';
 
 interface Props { lang?: 'es' | 'en' | 'pt'; }
@@ -113,7 +114,10 @@ const estimateReadTime = (text: string) => {
 };
 
 const BlogPost = ({ lang = 'es' }: Props) => {
-  const { slug } = useParams();
+  const { slug: urlSlug } = useParams();
+  // /en/blog/<slug-en> publica la variante inglesa de la fila <slug-es>
+  // (src/content/en-slugs.ts): datos y alternates se buscan por el slug de la fila.
+  const slug = lang === 'en' && urlSlug ? blogRowSlugFromEn(urlSlug) : urlSlug;
   // En build, el prerender ya dejó el post cargado (src/prerender-content.ts).
   // En el navegador esto es siempre null y el flujo es el de siempre.
   const seeded = getPrerenderPost(lang, slug) ?? (lang === 'es' && slug ? LOCAL_POSTS[slug] ?? null : null);
@@ -183,7 +187,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
             published_at: row!.published_at,
             updated_at: row!.updated_at,
             alternates: hasEn
-              ? { es: `/blog/${slug}`, en: `/en/blog/${slug}` }
+              ? { es: `/blog/${slug}`, en: `/en/blog/${enBlogSlug(slug!)}` }
               : { es: `/blog/${slug}` },
           });
         }
@@ -236,7 +240,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
         <SEO
           title={lang === 'pt' ? 'Artigo não encontrado | Ferova' : lang === 'en' ? 'Article not found | Ferova' : 'Artículo no encontrado | Ferova'}
           description={lang === 'en' ? 'This article does not exist or has moved.' : 'Este artículo no existe o cambió de dirección.'}
-          path={`${blogBase}/${slug ?? ''}`}
+          path={`${blogBase}/${urlSlug ?? ''}`}
           lang={lang}
           noindex
         />
@@ -258,7 +262,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
 
   // Render static post
   if (staticPost) {
-    const postPath = `${blogBase}/${slug}`;
+    const postPath = `${blogBase}/${urlSlug}`;
     const articleLd = {
       '@context': 'https://schema.org', '@type': 'Article',
       headline: staticPost.title, author: { '@type': 'Person', name: staticPost.author || 'Maria Calderon' },
@@ -324,7 +328,7 @@ const BlogPost = ({ lang = 'es' }: Props) => {
     { day: 'numeric', month: 'short', year: 'numeric' }
   );
 
-  const postPath = `${blogBase}/${slug}`;
+  const postPath = `${blogBase}/${urlSlug}`;
   // Mantiene el título entre 30 y 60 caracteres, incluyendo la marca
   const buildSeoTitle = (raw: string) => {
     const brand = ' — Ferova';

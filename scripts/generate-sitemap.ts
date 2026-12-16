@@ -61,6 +61,7 @@ interface UrlEntry {
   alternates?: Partial<Record<Lang, string>>;
   priority: number;
   changefreq: string;
+  lastmod?: string;
 }
 
 function renderUrl(e: UrlEntry): string {
@@ -75,15 +76,20 @@ function renderUrl(e: UrlEntry): string {
         )}"/>`,
       );
     }
-    if (e.alternates.es) {
+    // x-default: el español; si la página no tiene español, el inglés (igual que SEO.tsx).
+    const xDefault = e.alternates.es ? ("es" as const) : e.alternates.en ? ("en" as const) : undefined;
+    if (xDefault) {
       lines.push(
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(
-          abs(e.alternates.es, "es"),
+          abs(e.alternates[xDefault]!, xDefault),
         )}"/>`,
       );
     }
   }
-  if (e.lastmod) lines.push(`    <lastmod>${e.lastmod}</lastmod>`);
+  // Nunca una fecha futura: Google descarta el lastmod de un sitemap que miente.
+  const today = new Date().toISOString().slice(0, 10);
+  const lastmod = e.lastmod && e.lastmod.slice(0, 10) > today ? today : e.lastmod;
+  if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
   lines.push(`    <changefreq>${e.changefreq}</changefreq>`);
   lines.push(`    <priority>${e.priority.toFixed(1)}</priority>`);
   lines.push(`  </url>`);
@@ -119,13 +125,12 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
 
   // Blog: una fila por artículo con sus traducciones en columnas _en. Cuando la
   // traducción existe, ES y EN son el mismo artículo en dos idiomas, así que sí
-  // les corresponde hreflang recíproco. Cuando no existe, se lista solo el ES y
-  // sin alternates: no se inventa una equivalencia que no está.
+  // les corresponde hreflang recíproco. Cuando no existe, la URL declara solo su
+  // propio idioma + x-default (lo mismo que emite SEO.tsx en el <head>).
   for (const variant of buildBlogVariants(posts, "sitemap")) {
-    const reciprocos = Object.keys(variant.alternates).length > 1;
     entries.push({
       loc: variant.path,
-      alternates: reciprocos ? variant.alternates : undefined,
+      alternates: variant.alternates,
       priority: 0.7,
       changefreq: "monthly",
     });
@@ -150,6 +155,7 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
   for (const item of editions) {
     entries.push({
       loc: EDITION_PATHS.es(item.slug),
+      alternates: { es: EDITION_PATHS.es(item.slug) },
       priority: 0.6,
       changefreq: "monthly",
       lastmod: NEWSLETTER_EDITIONS.find((x) => x.slug === item.slug)?.date,

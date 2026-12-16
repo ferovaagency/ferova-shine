@@ -28,6 +28,8 @@
  * ============================================================================
  */
 
+import { blogRowSlugFromEn, caseIdFromEn, enBlogSlug, enCaseSlug } from "../content/en-slugs";
+
 export type Lang = "es" | "en" | "pt";
 /** Mercados públicos mantenidos: español e inglés. Portugués queda como legado fuera del SEO. */
 export const LANGS: Lang[] = ["es", "en"];
@@ -266,9 +268,10 @@ export function alternatesFor(path: string): Partial<Record<Lang, string>> | und
  * El orden importa: el prefijo más largo primero, porque /en/newsletter/edition
  * también empieza por /en/newsletter.
  */
-const DYNAMIC_PAIRS: { es: string; en: string }[] = [
-  { es: "/casos-de-exito/", en: "/en/case-studies/" },
-  { es: "/blog/", en: "/en/blog/" },
+// Los slugs ingleses pueden diferir del español (src/content/en-slugs.ts).
+const DYNAMIC_PAIRS: { es: string; en: string; toEn: (s: string) => string; toEs: (s: string) => string }[] = [
+  { es: "/casos-de-exito/", en: "/en/case-studies/", toEn: enCaseSlug, toEs: caseIdFromEn },
+  { es: "/blog/", en: "/en/blog/", toEn: enBlogSlug, toEs: blogRowSlugFromEn },
 ];
 
 /**
@@ -285,11 +288,11 @@ export function alternatesForAnyPath(path: string): Partial<Record<Lang, string>
   for (const pair of DYNAMIC_PAIRS) {
     if (p.startsWith(pair.en)) {
       const slug = p.slice(pair.en.length);
-      if (slug) return { es: pair.es + slug, en: p };
+      if (slug) return { es: pair.es + pair.toEs(slug), en: p };
     }
     if (p.startsWith(pair.es)) {
       const slug = p.slice(pair.es.length);
-      if (slug) return { es: p, en: pair.en + slug };
+      if (slug) return { es: p, en: pair.en + pair.toEn(slug) };
     }
   }
   return undefined;

@@ -15,8 +15,9 @@
  * Search Console reporta 0 clics.
  */
 
-import { isRedirectedPath } from "./redirected-paths";
+import { isRedirectedPath, redirectTarget } from "./redirected-paths";
 import { NEWSLETTER_EDITIONS } from "../content/newsletter-editions";
+import { enBlogSlug, enCaseSlug } from "../content/en-slugs";
 import {
   BLOG_I18N_COLUMNS,
   BLOG_SITE_FILTER_REST,
@@ -82,12 +83,12 @@ export const CASO_IDS = [
  */
 export const BLOG_PATHS: Record<string, (slug: string) => string> = {
   es: (s) => `/blog/${s}`,
-  en: (s) => `/en/blog/${s}`,
+  en: (s) => `/en/blog/${enBlogSlug(s)}`,
 };
 
 export const CASE_PATHS: Record<string, (slug: string) => string> = {
   es: (s) => `/casos-de-exito/${s}`,
-  en: (s) => `/en/case-studies/${s}`,
+  en: (s) => `/en/case-studies/${enCaseSlug(s)}`,
   pt: (s) => `/pt/casos-de-sucesso/${s}`,
 };
 
@@ -289,6 +290,19 @@ export function buildBlogVariants(posts: BlogPostRow[], scope: string): BlogVari
         if (isRedirectedPath(v.alternates[l]!)) v.alternates = Object.fromEntries(Object.entries(v.alternates).filter(([k]) => k !== l));
       }
     }
+  }
+
+  // Parejas declaradas por redirección: si /en/blog/<slug-es> redirige (301) a
+  // un artículo inglés que sí existe como fila propia, ambos son la misma pieza
+  // en dos idiomas y se enlazan con hreflang recíproco.
+  const byPath = new Map(variants.map((v) => [v.path, v]));
+  for (const es of variants) {
+    if (es.lang !== "es" || es.alternates.en) continue;
+    const target = redirectTarget(`/en/blog/${es.slug}`);
+    const en = target ? byPath.get(target) : undefined;
+    if (!en || en.lang !== "en" || en.alternates.es) continue;
+    es.alternates = { ...es.alternates, en: en.path };
+    en.alternates = { ...en.alternates, es: es.path };
   }
 
   console.log(
