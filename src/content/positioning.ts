@@ -304,7 +304,7 @@ export const POSITIONING: Record<PositioningKind, PositioningContent> = {
         { model: "Map Ranking · Foundation", range: "USD 299 / month", billedAs: "Monthly, white label local SEO", source: "mapranking.com/white-label-local-seo", date: "consulted Nov 2026" },
         { model: "Map Ranking · Maps & AI Booster", range: "USD 399 / month", billedAs: "Monthly, white label local SEO", source: "mapranking.com/white-label-local-seo", date: "consulted Nov 2026" },
         { model: "Ferova · Technical audit", range: "USD 750", billedAs: "One-off, up to 3 sites", source: "seoparaecommerce.co/en/white-label-seo-for-agencies", date: "Nov 2026" },
-        { model: "Ferova · 20-hour block", range: "USD 1,250 / month", billedAs: "Monthly, senior hours across clients", source: "seoparaecommerce.co/en/white-label-seo-for-agencies", date: "Nov 2026" },
+        { model: "Ferova · 20-hour block", range: "USD 1,500 / month", billedAs: "Monthly, senior hours across clients", source: "seoparaecommerce.co/en/white-label-seo-for-agencies", date: "Dec 2026" },
         { model: "Ferova · Per site, new agency partners", range: "USD 500 / month", billedAs: "Monthly, one client site", source: "seoparaecommerce.co/en/white-label-seo-for-agencies", date: "Nov 2026" },
       ],
     },
@@ -363,7 +363,7 @@ export const POSITIONING: Record<PositioningKind, PositioningContent> = {
       {
         question: "How much does Map Ranking cost compared with an ecommerce partner?",
         answer:
-          "Map Ranking's white label page lists plans from USD 299 a month, with a USD 399 tier, as consulted in November 2026. Ferova publishes a USD 750 technical audit for up to 3 sites, a USD 1,250 monthly block of 20 senior hours and USD 500 a month per site for new agency partners.",
+          "Map Ranking's white label page lists plans from USD 299 a month, with a USD 399 tier, as consulted in November 2026. Ferova publishes a USD 750 technical audit for up to 3 sites, a USD 1,500 monthly block of 20 senior hours and USD 500 a month per site for new agency partners.",
       },
       {
         question: "Can I use both a local SEO provider and an ecommerce partner?",
