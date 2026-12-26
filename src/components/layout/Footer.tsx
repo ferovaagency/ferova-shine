@@ -104,7 +104,7 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
             <Link to={locale === 'pt' ? '/pt' : locale === 'en' ? '/en' : '/'}>
               <span className="personal-footer-wordmark leading-none">
                   <span className="block font-display text-xl font-bold tracking-[0.08em] text-[#1f1e2b]">MARÍA FER</span>
-                  <span className="mt-2 block text-[10px] font-medium uppercase tracking-[0.22em] text-[#2f2d56] font-mono">SEO técnico · Ferova</span>
+                  <span className="mt-2 block text-[10px] font-medium uppercase tracking-[0.22em] text-[#2f2d56] font-mono">{locale === 'en' ? 'Technical SEO · Ferova' : locale === 'pt' ? 'SEO técnico · Ferova' : 'SEO técnico · Ferova'}</span>
                 </span>
             </Link>
             <p className="mt-3 max-w-xs text-sm text-[#585665]">{d.tagline}</p>
@@ -116,13 +116,13 @@ const Footer = ({ currentLang, lang }: FooterProps) => {
                 <MessageCircle className="h-4 w-4" /> +1 (786) 689-4686
               </a>
               <a href="https://ferovaagency.slack.com/team/U0BFL50JL4X" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 transition-colors hover:text-[#541014]">
-                <MessagesSquare className="h-4 w-4" /> Slack de Ferova
+                <MessagesSquare className="h-4 w-4" /> {locale === 'en' ? 'Ferova on Slack' : locale === 'pt' ? 'Slack da Ferova' : 'Slack de Ferova'}
               </a>
               <div className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 flex-shrink-0" />
                 <span>
                   North Point, Torre 2, Of. 1002 · Cra. 7 #158-78, Bogotá
-                  <span className="block text-xs">{locale === 'en' ? 'Visits by appointment' : locale === 'pt' ? 'Visitas com agendamento' : 'Visitas con cita previa'} · Colombia · Brasil · Estados Unidos</span>
+                  <span className="block text-xs">{locale === 'en' ? 'Visits by appointment' : locale === 'pt' ? 'Visitas com agendamento' : 'Visitas con cita previa'} · {locale === 'en' ? 'Colombia · Brazil · United States' : locale === 'pt' ? 'Colômbia · Brasil · Estados Unidos' : 'Colombia · Brasil · Estados Unidos'}</span>
                   <a href="https://share.google/SuMRS9Yzv1Od4d3iK" target="_blank" rel="noopener noreferrer" className="block text-xs underline hover:text-[#541014]">{locale === 'en' ? 'View on Google Maps' : locale === 'pt' ? 'Ver no Google Maps' : 'Ver en Google Maps'} ↗</a>
                 </span>
               </div>

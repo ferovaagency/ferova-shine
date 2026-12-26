@@ -16,3 +16,12 @@ export const REDIRECTED_PATHS: ReadonlySet<string> = new Set(
 );
 
 export const isRedirectedPath = (path: string) => REDIRECTED_PATHS.has(path.replace(/\/$/, "") || "/");
+
+const REDIRECT_TARGETS: ReadonlyMap<string, string> = new Map(
+  (vercel.redirects as { source: string; destination: string }[])
+    .filter((r) => !r.source.includes(":") && !r.source.includes("("))
+    .map((r) => [r.source, r.destination]),
+);
+
+/** Destino del 301 exacto de un path, o undefined si no redirige. */
+export const redirectTarget = (path: string) => REDIRECT_TARGETS.get(path.replace(/\/$/, "") || "/");

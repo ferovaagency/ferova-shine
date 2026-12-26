@@ -32,18 +32,18 @@ const Privacidad = ({ lang = 'es' }: Props) => {
     url: `https://seoparaecommerce.co${path}`,
     inLanguage: en ? 'en' : 'es',
     version: '2.0',
-    dateModified: '2026-08-08',
+    dateModified: '2026-12-14',
     publisher: { '@type': 'Organization', name: 'Ferova' },
   };
   return <div className="fx-site min-h-screen">
     <SEO title={en ? 'Privacy and AI transparency | Ferova' : 'Privacidad y transparencia de IA | Ferova'} description={en ? 'How Ferova handles personal data, optional cookies and information sent through Fera.' : 'Cómo Ferova trata datos personales, cookies opcionales y la información enviada a Fera.'} path={path} lang={en ? 'en' : 'es'} noindex={lang === 'pt'} jsonLd={pageLd} breadcrumbs={[{ name: en ? 'Home' : 'Inicio', path: en ? '/en' : '/' }, ...crumbs]} />
     <Header lang={en ? 'en' : 'es'} />
     <main id="contenido-principal" className="pt-20">
-      <PageHero align="left" eyebrow={en ? 'Version 2.1 · November 27, 2026' : 'Versión 2.1 · 27 de noviembre de 2026'} title={title} intro={en ? 'This page explains, in practical terms, what we collect, why we use it, which providers help us and how you can exercise your rights.' : 'Esta página explica, de forma práctica, qué recopilamos, para qué lo usamos, qué proveedores intervienen y cómo puedes ejercer tus derechos.'} breadcrumbs={crumbs} lang={en ? 'en' : 'es'} />
+      <PageHero align="left" eyebrow={en ? 'Version 2.1 · December 14, 2026' : 'Versión 2.1 · 14 de diciembre de 2026'} title={title} intro={en ? 'This page explains, in practical terms, what we collect, why we use it, which providers help us and how you can exercise your rights.' : 'Esta página explica, de forma práctica, qué recopilamos, para qué lo usamos, qué proveedores intervienen y cómo puedes ejercer tus derechos.'} breadcrumbs={crumbs} lang={en ? 'en' : 'es'} />
       <Section narrow>
         <article className="fx-prose">
           <h2 className="!mt-0">{en ? '1. Controller and contact' : '1. Responsable y contacto'}</h2>
-          <p>{en ? 'María Fernanda Calderón Pinilla, trading as Ferova Agency, NIT 1000502437-0. Calle 74 #15-80, Bogotá D.C., Colombia.' : 'María Fernanda Calderón Pinilla, persona natural comerciante que opera como Ferova Agency, NIT 1000502437-0. Calle 74 #15-80, Bogotá D.C., Colombia.'}<br />Email: <a href="mailto:gerencia@seoparaecommerce.co">gerencia@seoparaecommerce.co</a> · WhatsApp: <a href="https://wa.me/17866894686">+1 786 689 4686</a>.</p>
+          <p>{en ? 'María Fernanda Calderón Osorio, natural person, trading as Ferova. NIT 1000502437-0. Address: Carrera 7 # 156-78, Torre 2, Oficina 1004, Bogotá, Colombia.' : 'María Fernanda Calderón Osorio, persona natural, que opera bajo la marca Ferova. NIT 1000502437-0. Domicilio: Carrera 7 # 156-78, Torre 2, Oficina 1004, Bogotá, Colombia.'}<br />Email: <a href="mailto:Gerencia@seoparaecommerce.co">Gerencia@seoparaecommerce.co</a> · WhatsApp: <a href="https://wa.me/17866894686">+1 786 689 4686</a>.</p>
 
           <h2>{en ? '2. Legal framework' : '2. Marco aplicable'}</h2>
           <p>{en ? 'We apply Colombian Law 1581 of 2012 and its regulatory rules. Where the GDPR applies, we also observe Regulation (EU) 2016/679, applicable ePrivacy rules and the AI transparency duties relevant to this service.' : 'Aplicamos la Ley 1581 de 2012 y sus normas reglamentarias en Colombia. Cuando corresponda, también observamos el Reglamento (UE) 2016/679, las reglas ePrivacy y los deberes de transparencia de IA aplicables al servicio.'}</p>

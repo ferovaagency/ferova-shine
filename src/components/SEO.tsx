@@ -75,12 +75,12 @@ const SEO = ({
   // reales — nunca adivinando prefijos (evita canonicals cruzados o rotos).
   const altMap = alternates ?? alternatesFor(path);
   const altLangs = altMap ? LANGS.filter((l) => altMap[l]) : [];
-  // Con un solo idioma no hay alternativa que declarar: un hreflang que solo se
-  // apunta a sí mismo es inválido para Google, así que no se emite ninguno.
+  // Con un solo idioma se declara ese idioma + x-default, igual que el sitemap
+  // (scripts/generate-sitemap.ts): head y sitemap deben coincidir.
   // x-default es el español; si la página no tiene español, el inglés.
   const defaultLang: Lang | undefined = altLangs.includes('es') ? 'es' : altLangs.includes('en') ? 'en' : altLangs[0];
   const hreflangs =
-    altMap && altLangs.length > 1
+    altMap && altLangs.length >= 1
       ? altLangs.map((l) => ({
           code: HREFLANG[l],
           href: toAbsolute(altMap[l] as string, l),

@@ -5,6 +5,8 @@ import SEO from "@/components/SEO";
 import { FeraNewsletterSignup } from "@/components/newsletter/FeraNewsletterSignup";
 import { CheckList, PageHero, Panel, Section, SectionHeading } from "@/components/fx/primitives";
 import { getSupabase } from "@/integrations/supabase/lazy";
+import { Link } from "react-router-dom";
+import { NEWSLETTER_EDITIONS } from "@/content/newsletter-editions";
 
 /**
  * /newsletter y /en/newsletter — newsletter de María Fernanda Calderón para
@@ -135,7 +137,26 @@ export default function SeoNewsletter({ lang = "es" }: { lang?: "es" | "en" }) {
           </div>
         </Section>
 
-        {editions.length ? (
+        {lang === "es" && NEWSLETTER_EDITIONS.length ? (
+          <Section tone="surface">
+            <SectionHeading title={t.archiveTitle} />
+            <ul className="mt-10 grid gap-5 md:grid-cols-2">
+              {NEWSLETTER_EDITIONS.map((e) => (
+                <li key={e.slug}>
+                  <Panel className="h-full">
+                    <p className="text-xs uppercase tracking-[.16em]" style={{ fontFamily: '"IBM Plex Mono", ui-monospace, monospace' }}>
+                      {t.editionLabel(e.number)} · <time dateTime={e.date}>{e.dateLabel}</time>
+                    </p>
+                    <h3 className="mt-3 text-xl leading-snug md:text-2xl">
+                      <Link to={`/newsletter/${e.slug}`} className="underline-offset-4 hover:underline">{e.title}</Link>
+                    </h3>
+                    <p className="fx-muted mt-3 text-sm leading-relaxed">{e.description}</p>
+                  </Panel>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        ) : editions.length ? (
           <Section tone="surface">
             <SectionHeading title={t.archiveTitle} />
             <ul className="mt-10 grid gap-5 md:grid-cols-2">

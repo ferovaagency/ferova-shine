@@ -149,7 +149,7 @@ export default function Header({ currentLang, lang }: HeaderProps) {
         <Link to={homeHref} className="flex shrink-0 flex-col leading-none" onClick={() => setOpen(false)}>
           <span className="text-lg font-bold tracking-[0.1em]" style={{ fontFamily: "Poppins, system-ui, sans-serif" }}>MARÍA FER</span>
           <span className="mt-1.5 text-[0.62rem] font-medium uppercase tracking-[0.2em]" style={{ color: "#2f2d56", fontFamily: "'IBM Plex Mono', monospace" }}>
-            SEO técnico · Ferova
+            {locale === "en" ? "Technical SEO · Ferova" : "SEO técnico · Ferova"}
           </span>
         </Link>
 

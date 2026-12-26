@@ -20,6 +20,7 @@
  *  Ahora el build se cae con el detalle del fallo.
  * ============================================================================
  */
+import { NEWSLETTER_EDITIONS } from "../src/content/newsletter-editions";
 import { writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
@@ -38,6 +39,7 @@ import {
   EDITION_PATHS,
   CASO_IDS,
 } from "../src/lib/dynamic-content";
+import { LOCAL_POSTS } from "../src/content/localPosts";
 
 /** hreflang codes emitidos en el sitemap (coinciden con SEO.tsx). */
 const HREFLANG: Record<Lang, string> = { es: "es", en: "en", pt: "pt" };
@@ -59,6 +61,7 @@ interface UrlEntry {
   alternates?: Partial<Record<Lang, string>>;
   priority: number;
   changefreq: string;
+  lastmod?: string;
 }
 
 function renderUrl(e: UrlEntry): string {
@@ -73,14 +76,21 @@ function renderUrl(e: UrlEntry): string {
         )}"/>`,
       );
     }
-    if (e.alternates.es) {
+    // x-default: el español; si la página no tiene español, el inglés (igual que SEO.tsx).
+    const xDefault = e.alternates.es ? ("es" as const) : e.alternates.en ? ("en" as const) : undefined;
+    if (xDefault) {
       lines.push(
         `    <xhtml:link rel="alternate" hreflang="x-default" href="${xmlEscape(
-          abs(e.alternates.es, "es"),
+          abs(e.alternates[xDefault]!, xDefault),
         )}"/>`,
       );
     }
   }
+  // Nunca una fecha futura: Google descarta el lastmod de un sitemap que miente.
+  // Fecha de hoy en Bogotá (UTC-5): con toISOString() un build después de las 19:00 ya daba el día siguiente.
+  const today = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);
+  const lastmod = e.lastmod && e.lastmod.slice(0, 10) > today ? today : e.lastmod;
+  if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
   lines.push(`    <changefreq>${e.changefreq}</changefreq>`);
   lines.push(`    <priority>${e.priority.toFixed(1)}</priority>`);
   lines.push(`  </url>`);
@@ -116,13 +126,12 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
 
   // Blog: una fila por artículo con sus traducciones en columnas _en. Cuando la
   // traducción existe, ES y EN son el mismo artículo en dos idiomas, así que sí
-  // les corresponde hreflang recíproco. Cuando no existe, se lista solo el ES y
-  // sin alternates: no se inventa una equivalencia que no está.
+  // les corresponde hreflang recíproco. Cuando no existe, la URL declara solo su
+  // propio idioma + x-default (lo mismo que emite SEO.tsx en el <head>).
   for (const variant of buildBlogVariants(posts, "sitemap")) {
-    const reciprocos = Object.keys(variant.alternates).length > 1;
     entries.push({
       loc: variant.path,
-      alternates: reciprocos ? variant.alternates : undefined,
+      alternates: variant.alternates,
       priority: 0.7,
       changefreq: "monthly",
     });
@@ -142,10 +151,17 @@ async function fetchDynamic(supabaseUrl?: string, supabaseKey?: string): Promise
       });
     }
   }
-  // Las ediciones no tienen página propia (vercel.json redirige
-  // /newsletter/edicion/:slug al home) y la vista no filtra por sitio: listarlas
-  // metía URLs que redirigen, incluso de ferova.com.co. El archivo vive en
-  // /newsletter, filtrado por site_origin.
+  // Ediciones del newsletter: viven en el repo (src/content/newsletter-editions.ts),
+  // una URL /newsletter/:slug por edición, solo en español.
+  for (const item of editions) {
+    entries.push({
+      loc: EDITION_PATHS.es(item.slug),
+      alternates: { es: EDITION_PATHS.es(item.slug) },
+      priority: 0.6,
+      changefreq: "monthly",
+      lastmod: NEWSLETTER_EDITIONS.find((x) => x.slug === item.slug)?.date,
+    });
+  }
   console.log(
     `[sitemap] contenido dinámico: ${posts.length} filas de blog, ${cases.length} casos, ${editions.length} ediciones.`,
   );
@@ -190,6 +206,12 @@ export async function generateSitemap(opts: GenerateSitemapOptions = {}): Promis
         changefreq: "monthly",
       });
     }
+  }
+
+  // Artículos que viven en el repo (solo español).
+  for (const slug of Object.keys(LOCAL_POSTS)) {
+    const es = `/blog/${slug}`;
+    entries.push({ loc: es, alternates: { es }, priority: 0.7, changefreq: "monthly" });
   }
 
   // 3) Dinámico (blog + casos + newsletter). Si falla, revienta el build.

@@ -47,14 +47,14 @@ export const PORTFOLIO_CASES: PortfolioCase[] = [
     image: `${FEROVA}/portafolio/allforall/home-desktop.webp`,
     copy: {
       es: {
-        stat: "0 → ventas",
+        stat: "Ventas online",
         statLabel: "de un WordPress sin tráfico a ventas web y por WhatsApp",
         sector: "Comercio electrónico de tecnología · Colombia",
         summary: "Una tienda nueva, construida desde cero, con inventario y precios sincronizados con el local físico.",
         stack: "React · Supabase · Openpay · IA",
       },
       en: {
-        stat: "0 → sales",
+        stat: "Online sales",
         statLabel: "from a WordPress store with no traffic to web and WhatsApp sales",
         sector: "Technology e-commerce · Colombia",
         summary: "A new store, built from scratch, with inventory and prices synced to the physical shop.",

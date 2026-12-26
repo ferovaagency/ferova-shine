@@ -56,6 +56,7 @@ import BestProvidersPage from "./pages/BestProvidersPage";
 import WhiteLabelVsInHouse from "./pages/WhiteLabelVsInHouse";
 import SeoAbout from "./pages/SeoAbout";
 import SeoNewsletter from "./pages/SeoNewsletter";
+import NewsletterEdition from "./pages/NewsletterEdition";
 import SeoEcommerceEs from "./pages/SeoEcommerceEs";
 import SeoCases from "./pages/SeoCases";
 import SeoResources from "./pages/SeoResources";
@@ -144,6 +145,7 @@ const AppRoutes = ({ hostLang }: { hostLang: "es" | "en" | "pt" }) => (
     <Route path="/recursos/paquete-muestra-agencias" element={<MuestraAgencias />} />
     <Route path="/resources" element={<SeoResources lang="en" />} />
     <Route path="/newsletter" element={<SeoNewsletter lang="es" />} />
+    <Route path="/newsletter/:slug" element={<NewsletterEdition />} />
     <Route path="/en/newsletter" element={<SeoNewsletter lang="en" />} />
     <Route path="/sobre-nosotros" element={<SeoAbout lang="es" />} />
     <Route path="/en/about-me" element={<SeoAbout lang="en" />} />
