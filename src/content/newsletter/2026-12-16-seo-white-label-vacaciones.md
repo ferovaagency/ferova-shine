@@ -101,7 +101,7 @@ Hago monitoreo diario, atiendo urgencias técnicas, ejecuto las tareas que dejes
 
 Antes de empezar dejamos el alcance por escrito, firmamos el acuerdo de confidencialidad y me pasas los accesos.
 
-Si lo tuyo es algo puntual, también trabajo [SEO por horas](https://seoparaecommerce.co/seo-por-horas?utm_source=newsletter&utm_medium=email&utm_campaign=edicion1-2026-12-16) a USD 62,50 la hora.
+Si lo tuyo es algo puntual, también trabajo [SEO por horas](https://seoparaecommerce.co/seo-por-horas?utm_source=newsletter&utm_medium=email&utm_campaign=edicion1-2026-12-16) a USD 75 la hora.
 
 ## Tu lista para esta semana
 

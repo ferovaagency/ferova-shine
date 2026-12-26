@@ -82,7 +82,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       serviceName: "SEO marca blanca para agencias",
       plans: [
         { name: "Auditoría técnica", price: 750, unit: "hasta 3 sitios", description: "Auditoría técnica de hasta 3 sitios de tu cartera, entregada bajo tu marca con un plan de acción priorizado." },
-        { name: "Bloque de 20 horas", price: 1250, unit: "al mes", description: "Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes." },
+        { name: "Bloque de 20 horas", price: 1500, unit: "al mes", description: "Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes." },
         { name: "Por sitio, agencias nuevas", price: 500, unit: "al mes", description: "SEO técnico continuo para el sitio de un cliente, para agencias que empiezan su primer proyecto conmigo." },
       ],
       guarantee: "Garantía por escrito: si el entregable no se puede revender a tu cliente tal cual, bajo tu marca, no se cobra.",
@@ -141,7 +141,7 @@ const ES: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       { question: "¿Puedes trabajar bajo marca blanca total?", answer: "Sí. El modelo puede ser marca blanca total, soporte interno o participación visible ante el cliente, según lo que acordemos por escrito." },
       { question: "¿Firmas NDA?", answer: "Sí, antes de recibir cualquier dato o acceso del cliente. Puedo firmar el NDA de tu agencia o proponer uno." },
       { question: "¿Mi equipo puede revisar los entregables antes que el cliente?", answer: "Sí. Cada reporte llega primero a tu equipo. Lo revisas, pides cambios y decides cuándo se presenta. Nada llega a tu cliente sin tu aprobación." },
-      { question: "¿Cuánto cuesta?", answer: "La auditoría técnica para agencias cuesta USD 750 por hasta 3 sitios. El bloque de 20 horas, USD 1.250 al mes. El trabajo continuo por sitio para agencias nuevas, USD 500 al mes." },
+      { question: "¿Cuánto cuesta?", answer: "La auditoría técnica para agencias cuesta USD 750 por hasta 3 sitios. El bloque de 20 horas, USD 1.500 al mes. El trabajo continuo por sitio para agencias nuevas, USD 500 al mes." },
       { question: "¿Hay contrato largo o cuota de entrada?", answer: "No. En Ferova no pedimos contratos largos ni cobramos cuota de entrada. Pagas la auditoría, el bloque mensual o el sitio que contratas." },
       { question: "¿Cómo funciona la garantía?", answer: "Si el entregable no se puede revender a tu cliente tal cual, bajo tu marca, no se cobra. La garantía queda en el alcance escrito que firmamos antes de empezar." },
       { question: "¿Trabajas con Shopify y WooCommerce?", answer: "Sí, con ambas y con WordPress. Navegación facetada, variantes de producto, estructura de colecciones y categorías, y migraciones entre plataformas son el centro del trabajo." },
@@ -277,7 +277,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       serviceName: "White label SEO services",
       plans: [
         { name: "Technical audit", price: 750, unit: "up to 3 sites", description: "One-off technical audit of up to 3 sites in your portfolio, delivered under your brand with a prioritised action plan." },
-        { name: "20-hour block", price: 1250, unit: "per month", description: "Twenty senior hours a month for audits, architecture, migration work, fixes and reviews across your clients." },
+        { name: "20-hour block", price: 1500, unit: "per month", description: "Twenty senior hours a month for audits, architecture, migration work, fixes and reviews across your clients." },
         { name: "Per site, new agency partners", price: 500, unit: "per month", description: "Ongoing technical SEO for one client site, for agencies starting their first white label project with me." },
       ],
       guarantee: "Written guarantee: if a deliverable can't be resold to your client as-is, under your brand, you don't pay for it.",
@@ -360,7 +360,7 @@ const EN: Record<SeoSpecialtyKind, SeoSpecialtyContent> = {
       { question: "What does my client see?", answer: "Only your brand. Reports, documents and presentations carry your agency's logo and voice. I only appear in front of the client if you want me to." },
       { question: "Can my team review deliverables before the client sees them?", answer: "Yes. Every report goes to your team first. You review it, request changes and decide when it is presented. Nothing reaches your client without your approval." },
       { question: "Can you join client calls as part of our team?", answer: "Yes, if you want me visible. I can join calls under your agency's name, or stay fully behind the scenes and brief your account manager instead." },
-      { question: "How much do your white label SEO services cost?", answer: "A technical audit for agencies is USD 750 for up to 3 sites. A 20-hour monthly block is USD 1,250. Ongoing work on one site for new agency partners is USD 500 per month." },
+      { question: "How much do your white label SEO services cost?", answer: "A technical audit for agencies is USD 750 for up to 3 sites. A 20-hour monthly block is USD 1,500. Ongoing work on one site for new agency partners is USD 500 per month." },
       { question: "Is there a long-term contract or a setup fee?", answer: "No. Ferova doesn't require long-term contracts or charge a setup fee. You pay for the audit, the monthly block or the site you contract." },
       { question: "How does the guarantee work?", answer: "If a deliverable can't be resold to your client as-is, under your brand, you don't pay for it. The guarantee is part of the written scope we agree before starting." },
       { question: "Do you handle large catalogue migrations?", answer: "Yes. I've worked with catalogues of more than 14,000 products. For stores with hundreds of thousands of URLs, the brief sizes the work: inventory by template, rule-based URL mapping and redirects tested on staging before launch." },
@@ -514,11 +514,11 @@ export const SEO_SPECIALTIES: Record<Lang, Record<SeoSpecialtyKind, SeoSpecialty
  */
 export const SEO_HOURS_ES: SeoSpecialtyContent = {
   path: "/seo-por-horas",
-  metaTitle: "SEO por horas para agencias: USD 62,50 la hora | Ferova",
+  metaTitle: "SEO por horas para agencias: USD 75 la hora | Ferova",
   eyebrow: "SEO POR HORAS · PARA AGENCIAS",
   title: "SEO por horas para agencias: capacidad senior sin sumar un cargo.",
   description:
-    "SEO técnico por horas para agencias: USD 62,50 la hora y paquetes de 5, 10 y 20 horas para auditorías, migraciones y correcciones, todo en marca blanca.",
+    "SEO técnico por horas para agencias: USD 75 la hora y paquetes de 5, 10 y 20 horas para auditorías, migraciones y correcciones, todo bajo marca blanca.",
   problem:
     "Un SEO técnico de tiempo completo no se justifica cuando los proyectos llegan por picos: una migración este mes, dos auditorías el siguiente. Las horas sueltas de alguien que no conoce a tus clientes terminan en entregables que tu equipo no puede explicar. Un bloque mensual de horas te da capacidad senior estable, con el mismo criterio en todos tus proyectos, sin contratar.",
   outcomes: [
@@ -542,15 +542,15 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
   pricing: {
     kicker: "PRECIOS",
     title: "Precios publicados. Sin llamada previa para conocer la cifra.",
-    intro: "La hora senior cuesta USD 62,50, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 hasta 3 sitios) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
+    intro: "La hora senior cuesta USD 75, el mismo valor del bloque de 20 horas. Contratas la hora suelta o un paquete según lo que necesite tu agencia. Para una entrega cerrada también está la auditoría técnica (USD 750 hasta 3 sitios) o el trabajo continuo por sitio (USD 500 al mes). Sin contratos largos ni cuota de entrada.",
     serviceName: "SEO técnico por horas para agencias",
-    // Precio por hora = bloque de 20 horas / 20 (USD 1.250 / 20 = USD 62,50).
+    // Precio por hora = bloque de 20 horas / 20 (USD 1.500 / 20 = USD 75).
     // Los paquetes menores mantienen el mismo valor por hora.
     plans: [
-      { name: "1 hora", price: 62.5, unit: "por hora", description: "Para una consulta técnica, una revisión puntual o resolver una duda concreta de un cliente." },
-      { name: "Paquete de 5 horas", price: 312.5, unit: "por paquete", description: "Para una tarea acotada: revisar redirecciones, corregir errores de indexación o auditar una plantilla." },
-      { name: "Paquete de 10 horas", price: 625, unit: "por paquete", description: "Para varias tareas en un mes o el acompañamiento técnico de un proyecto." },
-      { name: "Bloque de 20 horas", price: 1250, unit: "al mes", description: "Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes." },
+      { name: "1 hora", price: 75, unit: "por hora", description: "Para una consulta técnica, una revisión puntual o resolver una duda concreta de un cliente." },
+      { name: "Paquete de 5 horas", price: 375, unit: "por paquete", description: "Para una tarea acotada: revisar redirecciones, corregir errores de indexación o auditar una plantilla." },
+      { name: "Paquete de 10 horas", price: 750, unit: "por paquete", description: "Para varias tareas en un mes o el acompañamiento técnico de un proyecto." },
+      { name: "Bloque de 20 horas", price: 1500, unit: "al mes", description: "Veinte horas senior al mes para auditorías, arquitectura, migraciones, correcciones y revisiones entre tus clientes." },
     ],
     guarantee: "Garantía por escrito: si el entregable no se puede revender a tu cliente tal cual, bajo tu marca, no se cobra.",
     currencyNote: "Precios en dólares estadounidenses (USD), facturados en USD.",
@@ -584,7 +584,7 @@ export const SEO_HOURS_ES: SeoSpecialtyContent = {
     },
   ],
   faqs: [
-    { question: "¿Cuánto cuesta el SEO por horas?", answer: "La hora senior cuesta USD 62,50. Puedes contratar una hora suelta, un paquete de 5 horas (USD 312,50), uno de 10 horas (USD 625) o el bloque de 20 horas (USD 1.250 al mes)." },
+    { question: "¿Cuánto cuesta el SEO por horas?", answer: "La hora senior cuesta USD 75. Puedes contratar una hora suelta, un paquete de 5 horas (USD 375), uno de 10 horas (USD 750) o el bloque de 20 horas (USD 1.500 al mes)." },
     { question: "¿Qué pasa si necesito una entrega cerrada en lugar de horas?", answer: "Para eso está la auditoría técnica, por USD 750 hasta 3 sitios, o el trabajo continuo por sitio para agencias nuevas, por USD 500 al mes. Las condiciones están en la página de SEO marca blanca para agencias." },
     { question: "¿Qué puedo pedir dentro del bloque de horas?", answer: "Auditorías, arquitectura de catálogos, migraciones, correcciones técnicas, revisiones antes de publicar y landing pages. Las horas se reparten entre tus clientes según las prioridades del mes." },
     { question: "¿Hay contrato largo o cuota de entrada?", answer: "No. En Ferova no pedimos contratos largos ni cobramos cuota de entrada. Pagas el bloque del mes que contratas." },
