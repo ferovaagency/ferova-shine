@@ -339,7 +339,7 @@ const SeoEcommerce = ({ lang = 'es' }: Props) => {
                 title={lang === 'es' ? 'Posicionamiento SEO / AIO Mensual' : lang === 'pt' ? 'Posicionamento SEO / AIO Mensal' : 'Monthly SEO / AIO Positioning'}
               />
               <p className="fx-muted mt-5 text-lg">
-                {lang === 'es' ? 'Plan único · mínimo 6 meses de contrato.' : lang === 'pt' ? 'Plano único · mínimo 6 meses de contrato.' : 'Single plan · 6-month minimum contract.'}
+                {lang === 'es' ? 'Plan único.' : lang === 'pt' ? 'Plano único.' : 'Single plan.'}
               </p>
             </div>
             <Panel>
