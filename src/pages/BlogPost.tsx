@@ -9,7 +9,7 @@ import { useAnalytics } from '@/hooks/useAnalytics';
 import SEO from '@/components/SEO';
 import { getPrerenderPost, isPrerendering } from '@/lib/prerender-store';
 import { LOCAL_POSTS } from '@/content/localPosts';
-import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, pickVariant, type BlogRowI18n } from '@/lib/blog-i18n';
+import { BLOG_I18N_COLUMNS, BLOG_SITE_ORIGINS, isEnglishRow, pickPageVariant, type BlogRowI18n } from '@/lib/blog-i18n';
 import { extractFaq, inlineImages, relatedSpecialties, splitForCta, withToc, wordCount } from '@/lib/article-landing';
 import { SITE_ORIGIN } from '@/config/routes';
 import { blogRowSlugFromEn, enBlogSlug } from '@/content/en-slugs';
@@ -166,13 +166,13 @@ const BlogPost = ({ lang = 'es' }: Props) => {
           .lte('published_at', new Date().toISOString())
           .limit(1);
 
-        const row = data?.[0] as (BlogRowI18n & { author: string; category: string; created_at: string; cover_image: string | null; keyword: string | null; published_at: string | null; updated_at: string | null }) | undefined;
-        const variant = row ? pickVariant(row, lang === 'en' ? 'en' : 'es') : null;
+        const row = data?.[0] as (BlogRowI18n & { language: string | null; author: string; category: string; created_at: string; cover_image: string | null; keyword: string | null; published_at: string | null; updated_at: string | null }) | undefined;
+        const variant = row ? pickPageVariant(row, lang === 'en' ? 'en' : 'es') : null;
 
         if (error || !variant) {
           setNotFound(true);
         } else {
-          const hasEn = Boolean(pickVariant(row!, 'en'));
+          const hasEn = Boolean(pickPageVariant(row!, 'en'));
           setDbPost({
             title: variant.title,
             author: row!.author,
@@ -186,10 +186,13 @@ const BlogPost = ({ lang = 'es' }: Props) => {
             keyword: row!.keyword,
             published_at: row!.published_at,
             updated_at: row!.updated_at,
-            alternates: hasEn
+            alternates: isEnglishRow(row!)
+              ? { en: `/en/blog/${enBlogSlug(slug!)}` }
+              : hasEn
               ? { es: `/blog/${slug}`, en: `/en/blog/${enBlogSlug(slug!)}` }
               : { es: `/blog/${slug}` },
           });
+          setNotFound(false);
         }
       } catch {
         setNotFound(true);

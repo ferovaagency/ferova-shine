@@ -10,8 +10,6 @@ import { fetchDynamicSlugs } from "./prerender-content";
 import { getPrerenderPost, markPrerendering } from "./lib/prerender-store";
 import { LOCAL_POSTS } from "./content/localPosts";
 import { blogRowSlugFromEn } from "./content/en-slugs";
-
-markPrerendering();
 import { decodeEntities } from "./lib/blog-i18n";
 import "./index.css";
 
@@ -41,6 +39,10 @@ type HelmetOut = {
 const BLOG_POST_URL = /^\/(?:(en)\/)?blog\/([^/]+)$/;
 
 export async function prerender(data: { url: string }) {
+  // Dentro de la función y no al importar: este módulo puede acabar en el mismo
+  // bundle que carga el navegador, y la marca suelta dejaba los artículos en
+  // "Artículo no encontrado".
+  markPrerendering();
   const helmetContext: Record<string, unknown> = {};
 
   // Aviso (no error) cuando se va a prerenderizar un artículo sin datos cargados:
