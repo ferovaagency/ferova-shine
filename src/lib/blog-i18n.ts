@@ -111,6 +111,22 @@ export function pickVariant(row: BlogRowI18n, lang: "es" | "en"): BlogVariant | 
   };
 }
 
+/** La fila es un artículo escrito en inglés: su texto está en las columnas base. */
+export function isEnglishRow(row: { language?: string | null }): boolean {
+  return (row.language || "es").toLowerCase() === "en";
+}
+
+/**
+ * Variante que pinta la página de un artículo. Igual que pickVariant, pero las
+ * filas con `language = 'en'` traen el inglés en las columnas base, no en las _en.
+ */
+export function pickPageVariant(
+  row: BlogRowI18n & { language?: string | null },
+  lang: "es" | "en",
+): BlogVariant | null {
+  return pickVariant(row, lang === "en" && isEnglishRow(row) ? "es" : lang);
+}
+
 /**
  * Sitios cuyos artículos publica ESTE repo.
  *
