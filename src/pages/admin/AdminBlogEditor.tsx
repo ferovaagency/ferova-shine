@@ -21,6 +21,10 @@ export default function AdminBlogEditor() {
   const isLegacy = Boolean(id?.startsWith("legacy--"));
   const inputRef = useRef<HTMLInputElement>(null);
   const [form, setForm] = useState<FormState>(emptyForm);
+  // Versión en inglés guardada en la misma fila (content_en), que es la que sirve
+  // /en/blog. Va fuera de `form` y solo se guarda si cambió: null = la fila no trae.
+  const [contentEn, setContentEn] = useState<string | null>(null);
+  const [savedContentEn, setSavedContentEn] = useState<string | null>(null);
   const [ideas, setIdeas] = useState("");
   const [loading, setLoading] = useState(Boolean(id));
   const [saving, setSaving] = useState(false);
@@ -44,9 +48,13 @@ export default function AdminBlogEditor() {
       return;
     }
     void (async () => {
-      const { data, error } = await supabase.from("blog_posts").select("id,title,slug,excerpt,content,meta_title,meta_description,category,keyword,cover_image,author,language,active,published_at").eq("id", id).single();
+      const { data, error } = await supabase.from("blog_posts").select("id,title,slug,excerpt,content,meta_title,meta_description,category,keyword,cover_image,author,language,active,published_at,content_en").eq("id", id).single();
       if (error || !data) toast.error("No fue posible cargar el artículo.");
-      else setForm({ title: data.title, slug: data.slug, excerpt: data.excerpt ?? "", content: data.content, meta_title: data.meta_title ?? "", meta_description: data.meta_description ?? "", category: data.category ?? "", keyword: data.keyword ?? "", cover_image: data.cover_image ?? "", author: data.author ?? "Ferova Agency", language: data.language as BlogLanguage, active: data.active, published_at: new Date(data.published_at).toISOString().slice(0, 16) });
+      else {
+        const english = data.language === "es" && data.content_en?.trim() ? data.content_en : null;
+        setContentEn(english); setSavedContentEn(english);
+        setForm({ title: data.title, slug: data.slug, excerpt: data.excerpt ?? "", content: data.content, meta_title: data.meta_title ?? "", meta_description: data.meta_description ?? "", category: data.category ?? "", keyword: data.keyword ?? "", cover_image: data.cover_image ?? "", author: data.author ?? "Ferova Agency", language: data.language as BlogLanguage, active: data.active, published_at: new Date(data.published_at).toISOString().slice(0, 16) });
+      }
       setLoading(false);
     })();
   }, [id, isLegacy]);
@@ -88,10 +96,12 @@ export default function AdminBlogEditor() {
   const save = async (event: FormEvent) => {
     event.preventDefault();
     if (!form.title.trim() || !form.slug.trim() || !form.content.trim()) return toast.error("Título, slug y contenido son obligatorios.");
+    const englishChanged = contentEn !== null && contentEn !== savedContentEn;
+    if (englishChanged && !htmlToText(contentEn).trim()) return toast.error("La versión en inglés no puede quedar vacía.");
     setSaving(true);
-    const payload = { ...form, slug: slugify(form.slug), excerpt: form.excerpt || null, meta_title: form.meta_title || null, meta_description: form.meta_description || null, category: form.category || null, keyword: form.keyword || null, cover_image: form.cover_image || null, published_at: new Date(form.published_at).toISOString(), updated_at: new Date().toISOString() };
+    const payload = { ...form, ...(englishChanged ? { content_en: contentEn } : {}), slug: slugify(form.slug), excerpt: form.excerpt || null, meta_title: form.meta_title || null, meta_description: form.meta_description || null, category: form.category || null, keyword: form.keyword || null, cover_image: form.cover_image || null, published_at: new Date(form.published_at).toISOString(), updated_at: new Date().toISOString() };
     const result = id && !isLegacy ? await supabase.from("blog_posts").update(payload).eq("id", id).select("id").single() : await supabase.from("blog_posts").insert(payload).select("id").single();
-    if (result.error) toast.error(result.error.message); else { toast.success(form.active ? "Artículo publicado y actualizado." : "Borrador guardado."); navigate(`/admin/blog/${result.data.id}/editar`, { replace: !id }); }
+    if (result.error) toast.error(result.error.message); else { setSavedContentEn(contentEn); toast.success(form.active ? "Artículo publicado y actualizado." : "Borrador guardado."); navigate(`/admin/blog/${result.data.id}/editar`, { replace: !id }); }
     setSaving(false);
   };
 
@@ -113,6 +123,8 @@ export default function AdminBlogEditor() {
         <section className="admin-card"><h2 className="admin-card__title flex items-center gap-2"><Sparkles className="h-4 w-4 text-[#c0930e]" aria-hidden="true" /> Asistente de redacción</h2><p className="admin-sub mt-1">Genera contenido directamente en el idioma elegido; no traduce otro artículo. Necesita título, keyword e ideas.</p><textarea rows={4} aria-label="Ideas principales para el generador" className={fieldClass} value={ideas} onChange={(e) => setIdeas(e.target.value)} placeholder="Ideas, enfoque y datos que debe incluir" /><button type="button" onClick={generate} disabled={generating} className="admin-btn admin-btn--ghost mt-3">{generating ? <Loader2 className="animate-spin" aria-hidden="true" /> : <Sparkles aria-hidden="true" />} Generar borrador</button></section>
 
         <section className="admin-card"><div className="flex flex-wrap items-baseline justify-between gap-2"><h2 className="admin-card__title">Contenido *</h2><span className="admin-mono text-xs text-muted-foreground">{wordCount} palabras</span></div><p className="admin-sub mt-1">Escribe y da formato visualmente; no necesitas usar HTML. Usa H2 para secciones y H3 dentro de ellas.</p><RichTextEditor value={form.content} onChange={(value) => update("content", value)} /></section>
+
+        {contentEn !== null && <section className="admin-card"><h2 className="admin-card__title">Contenido en inglés</h2><p className="admin-sub mt-1">Es el texto que se publica en /en/blog para este mismo artículo. No cambia la versión en español.</p><RichTextEditor label="Contenido en inglés" value={contentEn} onChange={setContentEn} /></section>}
 
         <section className="admin-card"><h2 className="admin-card__title">SEO y vista en Google</h2><p className="admin-sub mt-1">Opcional. Si lo dejas vacío, se usarán el título y el extracto.</p><div className="mt-4 space-y-4">
           <Field label="Meta title" count={`${len(form.meta_title)}/60`} over={len(form.meta_title) > 60}><input maxLength={70} className={fieldClass} value={form.meta_title} onChange={(e) => update("meta_title", e.target.value)} /></Field>
