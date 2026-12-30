@@ -29,17 +29,18 @@ export function CaseGrid({ lang = "es" }: { lang?: "es" | "en" | "pt" }) {
                   {copy.stat}
                 </span>
               )}
+              {" "}
               <span className="flex flex-1 flex-col p-7 sm:p-9">
-                <span className="fx-muted text-sm">{copy.sector}</span>
+                <span className="fx-muted text-sm">{copy.sector}</span>{" "}
                 <span className="mt-1 text-2xl font-semibold" style={{ fontFamily: "Poppins, system-ui, sans-serif" }}>
                   {item.name[l]}
-                </span>
+                </span>{" "}
                 <span className="mt-4 text-3xl font-semibold text-[#541014]" style={{ fontFamily: "Poppins, system-ui, sans-serif" }}>
                   {copy.stat}
-                </span>
-                <span className="fx-muted text-sm">{copy.statLabel}</span>
-                <span className="mt-4 leading-relaxed">{copy.summary}</span>
-                <span className="fx-muted mt-3 font-mono text-xs tracking-wide">{copy.stack}</span>
+                </span>{" "}
+                <span className="fx-muted text-sm">{copy.statLabel}</span>{" "}
+                <span className="mt-4 leading-relaxed">{copy.summary}</span>{" "}
+                <span className="fx-muted mt-3 font-mono text-xs tracking-wide">{copy.stack}</span>{" "}
                 <span className="mt-auto pt-6 font-semibold text-[#541014] group-hover:underline">
                   {l === "en" ? "See the case" : "Ver el caso"} →
                 </span>

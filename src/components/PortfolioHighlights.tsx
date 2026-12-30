@@ -21,10 +21,10 @@ export default function PortfolioHighlights({ lang = "es" }: { lang?: Lang }) {
       <div className="portfolio-grid">
         {highlights[lang].map((item, index) => (
           <a className="portfolio-tile" href={href + "#" + item.id} key={item.id}>
-            <small>0{index + 1} / 04</small>
-            <h3>{item.name}</h3>
-            <strong>{item.value}</strong>
-            <p>{item.desc}</p>
+            <small>0{index + 1} / 04</small>{" "}
+            <h3>{item.name}</h3>{" "}
+            <strong>{item.value}</strong>{" "}
+            <p>{item.desc}</p>{" "}
             <span>{view} <ArrowUpRight aria-hidden="true" size={15} /></span>
           </a>
         ))}
