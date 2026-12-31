@@ -8,6 +8,7 @@ import { Input } from "@/components/ui/input";
 import { CheckList, PageHero, Panel, Section, SectionHeading } from "@/components/fx/primitives";
 import { SEO_HOURS_ES } from "@/content/seoSpecialties";
 import { logLead } from "@/lib/adminInbox";
+import { CampoTrampa, useSenalesFormulario } from "@/components/CampoTrampa";
 
 /**
  * /recursos/paquete-muestra-agencias — recurso gratis "Paquete de muestra para
@@ -47,6 +48,8 @@ export default function MuestraAgencias() {
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">("idle");
 
+  const { trampa, leerSenales } = useSenalesFormulario();
+
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     const cleanEmail = email.trim();
@@ -62,7 +65,7 @@ export default function MuestraAgencias() {
       email: cleanEmail.slice(0, 254),
       company: agency.trim().slice(0, 200),
       summary: "Descargó el paquete de muestra para agencias (SEO marca blanca)",
-      payload: { fuente: MUESTRA_SOURCE_ID, pagina: PATH, consentimiento_datos: true },
+      payload: { fuente: MUESTRA_SOURCE_ID, pagina: PATH, consentimiento_datos: true, ...leerSenales() },
     });
     setStatus("done");
   };
@@ -128,7 +131,8 @@ export default function MuestraAgencias() {
                   </p>
                 </div>
               ) : (
-                <form onSubmit={(e) => void submit(e)} className="mt-6 grid gap-4" noValidate>
+                <form onSubmit={(e) => void submit(e)} className="relative mt-6 grid gap-4" noValidate>
+                  <CampoTrampa inputRef={trampa} />
                   <label className="block text-sm font-semibold" htmlFor={`${id}-name`}>
                     Nombre
                     <Input id={`${id}-name`} className="mt-2" autoComplete="name" required maxLength={120} value={name} onChange={(e) => setName(e.target.value)} />
