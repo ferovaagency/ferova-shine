@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Home, Inbox, Trophy, FileText, ExternalLink, LogOut, Newspaper } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { BLOG_SITE_ORIGINS } from "@/lib/blog-i18n";
+import { contarPendientes } from "@/lib/adminInbox";
 
 type CountKey = "leads" | "casos" | "blog";
 type Counts = Partial<Record<CountKey, number>>;
@@ -31,11 +32,7 @@ export function useAdminNav() {
       const next: Counts = {};
       // Leads pendientes (tabla admin_inbox — puede no existir aún).
       try {
-        const { count, error } = await (supabase as any)
-          .from("admin_inbox")
-          .select("*", { count: "exact", head: true })
-          .eq("status", "pending");
-        if (!error && typeof count === "number") next.leads = count;
+        next.leads = await contarPendientes();
       } catch { /* tabla aún no creada */ }
       // Blogs en borrador (blog_posts.active = false).
       try {

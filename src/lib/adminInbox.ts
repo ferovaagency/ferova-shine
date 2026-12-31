@@ -1,4 +1,5 @@
 import { getSupabase } from "@/integrations/supabase/lazy";
+import { motivoSpam } from "@/lib/spam";
 
 /**
  * Registro en la bandeja unificada del admin (tabla `admin_inbox`).
@@ -50,4 +51,17 @@ export async function logLead(input: LogLeadInput): Promise<void> {
   } catch {
     /* tabla aún no creada o red caída — no bloquear al usuario */
   }
+}
+
+/** Por qué una fila de `admin_inbox` parece spam, o `null` si parece normal. */
+export const motivoSpamLead = (l: { name?: string | null; company?: string | null; summary?: string | null; payload?: Record<string, unknown> | null }) =>
+  motivoSpam({ nombre: l.name, empresa: l.company, mensaje: l.payload?.message ?? l.summary, detalle: l.payload });
+
+/** Solicitudes pendientes sin contar lo que parece spam. */
+export async function contarPendientes(): Promise<number> {
+  const supabase = await getSupabase();
+  const { data, error } = await (supabase as any)
+    .from("admin_inbox").select("name,company,summary,payload").eq("status", "pending").limit(1000);
+  if (error) throw error;
+  return (data ?? []).filter((l: Parameters<typeof motivoSpamLead>[0]) => !motivoSpamLead(l)).length;
 }

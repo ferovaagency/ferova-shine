@@ -5,6 +5,7 @@ import AdminLayout from "@/components/admin/AdminLayout";
 import { supabase } from "@/integrations/supabase/client";
 import { caseCms } from "@/integrations/supabase/cms-types";
 import { BLOG_SITE_ORIGINS } from "@/lib/blog-i18n";
+import { contarPendientes } from "@/lib/adminInbox";
 
 type Counts = { pending: number | null; drafts: number | null; cases: number | null };
 
@@ -14,13 +15,13 @@ export default function AdminDashboard() {
   useEffect(() => {
     let active = true;
     void Promise.all([
-      (supabase as any).from("admin_inbox").select("*", { count: "exact", head: true }).eq("status", "pending"),
+      contarPendientes().catch(() => null),
       supabase.from("blog_posts").select("*", { count: "exact", head: true }).eq("active", false).in("site_origin", [...BLOG_SITE_ORIGINS]),
       caseCms.from("case_studies").select("*", { count: "exact", head: true }).neq("status", "archived"),
     ]).then(([leads, posts, cases]) => {
       if (!active) return;
       setCounts({
-        pending: leads.error ? null : leads.count ?? 0,
+        pending: leads ?? null,
         drafts: posts.error ? null : posts.count ?? 0,
         cases: cases.error ? null : cases.count ?? 0,
       });

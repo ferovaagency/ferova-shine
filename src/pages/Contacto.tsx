@@ -6,6 +6,7 @@ import SEO from '@/components/SEO';
 import { trackEvent } from '@/lib/analytics';
 import { logLead } from '@/lib/adminInbox';
 import { PageHero, Section } from '@/components/fx/primitives';
+import { CampoTrampa, useSenalesFormulario } from '@/components/CampoTrampa';
 
 const WHATSAPP_URL = 'https://wa.me/17866894686';
 
@@ -15,6 +16,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
   const [formData, setFormData] = useState({ name: '', email: '', website: '', country: '', budget: '', message: '', consent: false });
   const [sending, setSending] = useState(false);
   const [sent, setSent] = useState(false);
+  const { trampa, leerSenales } = useSenalesFormulario();
 
   const t = lang === 'es' ? {
     title: 'Hablemos de tu proyecto',
@@ -63,6 +65,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.consent) return;
+    const senales = leerSenales();
     setSending(true);
 
     // Entrega fiable del mensaje completo por WhatsApp (no hay sink de servidor;
@@ -92,6 +95,7 @@ const Contacto = ({ lang = 'es' }: Props) => {
         website: formData.website, country: formData.country, budget: formData.budget,
         message: formData.message, lang,
         page: typeof window !== 'undefined' ? window.location.pathname : undefined,
+        ...senales,
       },
     });
     trackEvent('lead_submitted', { source: 'contact_form', lang });
@@ -153,7 +157,8 @@ const Contacto = ({ lang = 'es' }: Props) => {
                 </a>
               </div>
             ) : (
-            <form onSubmit={handleSubmit} className="fx-light space-y-5 rounded-[1.25rem] bg-white p-6 shadow-[0_24px_60px_rgb(47_45_86/13%)] sm:p-8 md:p-10 lg:col-span-3">
+            <form onSubmit={handleSubmit} className="fx-light relative space-y-5 rounded-[1.25rem] bg-white p-6 shadow-[0_24px_60px_rgb(47_45_86/13%)] sm:p-8 md:p-10 lg:col-span-3">
+              <CampoTrampa inputRef={trampa} />
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
                   <label htmlFor="contact-name" className={labelCls}>{t.name}</label>

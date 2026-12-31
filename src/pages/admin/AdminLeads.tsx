@@ -5,6 +5,8 @@ import SourceBadge from "@/components/admin/SourceBadge";
 import { Chip, toneFor } from "@/components/admin/Chip";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
+import { motivoSpamLead } from "@/lib/adminInbox";
+import { sinSenales } from "@/lib/spam";
 
 /** Fila de la bandeja unificada admin_inbox. */
 interface Lead {
@@ -22,7 +24,7 @@ interface Lead {
   payload?: Record<string, unknown> | null;
 }
 
-type Filter = "all" | "contact" | "diagnostic" | "ai_advisor" | "newsletter" | "muestra-agencias" | "completed";
+type Filter = "all" | "contact" | "diagnostic" | "ai_advisor" | "newsletter" | "muestra-agencias" | "completed" | "spam";
 
 const FILTERS: { id: Filter; label: string }[] = [
   { id: "all", label: "Todos" },
@@ -32,6 +34,7 @@ const FILTERS: { id: Filter; label: string }[] = [
   { id: "newsletter", label: "Newsletter" },
   { id: "muestra-agencias", label: "Muestra agencias" },
   { id: "completed", label: "Completados" },
+  { id: "spam", label: "Posible spam" },
 ];
 
 const AdminLeads = () => {
@@ -54,7 +57,7 @@ const AdminLeads = () => {
       else q = q.eq("status", "pending");
       // Recurso "Paquete de muestra para agencias": source "tool" + source_id.
       if (filter === "muestra-agencias") q = q.eq("source", "tool").eq("source_id", "muestra-agencias");
-      else if (filter !== "all" && filter !== "completed") q = q.eq("source", filter);
+      else if (filter !== "all" && filter !== "completed" && filter !== "spam") q = q.eq("source", filter);
 
       const { data, error } = await q;
       if (error) {
@@ -63,7 +66,9 @@ const AdminLeads = () => {
         setLeads([]);
       } else {
         setTableMissing(false);
-        setLeads((data as unknown as Lead[]) ?? []);
+        // Lo que parece spam solo se ve en su propio filtro. No se borra.
+        const filas = (data as unknown as Lead[]) ?? [];
+        setLeads(filter === "completed" ? filas : filas.filter((l) => (motivoSpamLead(l) !== null) === (filter === "spam")));
       }
     } catch {
       setTableMissing(true);
@@ -124,7 +129,7 @@ const AdminLeads = () => {
       ) : leads.length === 0 ? (
         <div className="admin-empty">
           <InboxIcon className="mx-auto mb-4 h-9 w-9 opacity-60" aria-hidden="true" />
-          {filter === "completed" ? "No hay registros completados." : "Todo al día. No hay leads pendientes."}
+          {filter === "completed" ? "No hay registros completados." : filter === "spam" ? "No hay mensajes apartados como spam." : "Todo al día. No hay leads pendientes."}
         </div>
       ) : (
         <div className="admin-table-wrap">
@@ -154,7 +159,7 @@ const AdminLeads = () => {
                   </td>
                   <td><SourceBadge source={l.source} sourceId={l.source_id} /></td>
                   <td><Chip tone={toneFor(l.status)}>{l.status === "completed" ? "Completado" : "Pendiente"}</Chip></td>
-                  <td className="max-w-xs text-muted-foreground"><span className="line-clamp-2">{l.summary || "—"}</span></td>
+                  <td className="max-w-xs text-muted-foreground"><span className="line-clamp-2">{l.summary || "—"}</span>{filter === "spam" && <span className="mt-1 block text-xs">Apartado: {motivoSpamLead(l)}</span>}</td>
                   <td>
                     <div className="flex items-center justify-end gap-2">
                       <button type="button" onClick={() => setSelected(l)} className="admin-btn admin-btn--ghost admin-btn--sm">
@@ -205,11 +210,11 @@ const AdminLeads = () => {
                 </div>
               )}
 
-              {selected.payload && Object.keys(selected.payload).length > 0 && (
+              {selected.payload && Object.keys(sinSenales(selected.payload)).length > 0 && (
                 <div>
                   <p className="mb-2 text-xs font-bold uppercase tracking-wide text-muted-foreground">Detalle</p>
                   <dl className="space-y-2 rounded-xl bg-[#f7f8fc] p-3">
-                    {Object.entries(selected.payload).map(([k, v]) => (
+                    {Object.entries(sinSenales(selected.payload)).map(([k, v]) => (
                       <div key={k} className="text-sm">
                         <dt className="admin-mono inline text-xs text-muted-foreground">{k}: </dt>
                         <dd className="inline break-words">{typeof v === "object" ? JSON.stringify(v) : String(v)}</dd>
